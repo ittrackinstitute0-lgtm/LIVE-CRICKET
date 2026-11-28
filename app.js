@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "India",
       "short": "IND",
       "flag": "🇮🇳",
-      "score": "116/6 *",
+      "score": "168/8 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: New Zealand 356/10  v India 116/6 *"
+        "desc": "Match update: New Zealand 356/10  v India 168/8 *"
       }
     ],
     "playingXI": {
@@ -114,14 +114,14 @@ const MATCHES_DATA = [
   {
     "id": "live_2",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "T20I",
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Sudur Paschim Province Under-19s",
-      "short": "SUD",
+      "name": "Brisbane Heat Women",
+      "short": "BRI",
       "flag": "🏏",
-      "score": "68/10",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -129,23 +129,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Karnali Province Under-19s",
-      "short": "KAR",
+      "name": "Perth Scorchers Women",
+      "short": "PER",
       "flag": "🏏",
-      "score": "67/10 *",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Sudur Paschim Province Under-19s",
-    "currentBatting": "Karnali Province Under-19s",
-    "situation": "Live in progress: Sudur Paschim Province Under-19s vs Karnali Province Under-19s",
+    "battingFirst": "Brisbane Heat Women",
+    "currentBatting": "Perth Scorchers Women",
+    "situation": "Live in progress: Brisbane Heat Women vs Perth Scorchers Women",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Sudur Paschim Province Under-19s vs Karnali Province Under-19s underway",
+    "toss": "Brisbane Heat Women vs Perth Scorchers Women underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -183,7 +183,215 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Sudur Paschim Province Under-19s 68/10  v Karnali Province Under-19s 67/10 *"
+        "desc": "Match update: Brisbane Heat Women v Perth Scorchers Women"
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "Brisbane Heat Women Squad Player 1",
+        "Brisbane Heat Women Squad Player 2",
+        "Brisbane Heat Women Squad Player 3",
+        "Brisbane Heat Women Squad Player 4",
+        "Brisbane Heat Women Squad Player 5",
+        "Brisbane Heat Women Squad Player 6",
+        "Brisbane Heat Women Squad Player 7",
+        "Brisbane Heat Women Squad Player 8",
+        "Brisbane Heat Women Squad Player 9",
+        "Brisbane Heat Women Squad Player 10",
+        "Brisbane Heat Women Squad Player 11"
+      ],
+      "away": [
+        "Perth Scorchers Women Squad Player 1",
+        "Perth Scorchers Women Squad Player 2",
+        "Perth Scorchers Women Squad Player 3",
+        "Perth Scorchers Women Squad Player 4",
+        "Perth Scorchers Women Squad Player 5",
+        "Perth Scorchers Women Squad Player 6",
+        "Perth Scorchers Women Squad Player 7",
+        "Perth Scorchers Women Squad Player 8",
+        "Perth Scorchers Women Squad Player 9",
+        "Perth Scorchers Women Squad Player 10",
+        "Perth Scorchers Women Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_3",
+    "tournament": "International Tour & Series 2026",
+    "format": "ODI",
+    "status": "upcoming",
+    "featured": false,
+    "teamHome": {
+      "name": "Kowloon Cricket Club",
+      "short": "KOW",
+      "flag": "🏏",
+      "score": "In Progress",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Hong Kong Cricket Club",
+      "short": "HON",
+      "flag": "🏏",
+      "score": "In Progress",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "Kowloon Cricket Club",
+    "currentBatting": "Hong Kong Cricket Club",
+    "situation": "Live in progress: Kowloon Cricket Club vs Hong Kong Cricket Club",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "Kowloon Cricket Club vs Hong Kong Cricket Club underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: Kowloon Cricket Club v Hong Kong Cricket Club"
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "Kowloon Cricket Club Squad Player 1",
+        "Kowloon Cricket Club Squad Player 2",
+        "Kowloon Cricket Club Squad Player 3",
+        "Kowloon Cricket Club Squad Player 4",
+        "Kowloon Cricket Club Squad Player 5",
+        "Kowloon Cricket Club Squad Player 6",
+        "Kowloon Cricket Club Squad Player 7",
+        "Kowloon Cricket Club Squad Player 8",
+        "Kowloon Cricket Club Squad Player 9",
+        "Kowloon Cricket Club Squad Player 10",
+        "Kowloon Cricket Club Squad Player 11"
+      ],
+      "away": [
+        "Hong Kong Cricket Club Squad Player 1",
+        "Hong Kong Cricket Club Squad Player 2",
+        "Hong Kong Cricket Club Squad Player 3",
+        "Hong Kong Cricket Club Squad Player 4",
+        "Hong Kong Cricket Club Squad Player 5",
+        "Hong Kong Cricket Club Squad Player 6",
+        "Hong Kong Cricket Club Squad Player 7",
+        "Hong Kong Cricket Club Squad Player 8",
+        "Hong Kong Cricket Club Squad Player 9",
+        "Hong Kong Cricket Club Squad Player 10",
+        "Hong Kong Cricket Club Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_4",
+    "tournament": "International Tour & Series 2026",
+    "format": "ODI",
+    "status": "upcoming",
+    "featured": false,
+    "teamHome": {
+      "name": "Sudur Paschim Province Under-19s",
+      "short": "SUD",
+      "flag": "🏏",
+      "score": "In Progress",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Madhesh Province Under-19s",
+      "short": "MAD",
+      "flag": "🏏",
+      "score": "In Progress",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "Sudur Paschim Province Under-19s",
+    "currentBatting": "Madhesh Province Under-19s",
+    "situation": "Live in progress: Sudur Paschim Province Under-19s vs Madhesh Province Under-19s",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "Sudur Paschim Province Under-19s vs Madhesh Province Under-19s underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: Sudur Paschim Province Under-19s v Madhesh Province Under-19s"
       }
     ],
     "playingXI": {
@@ -201,225 +409,17 @@ const MATCHES_DATA = [
         "Sudur Paschim Province Under-19s Squad Player 11"
       ],
       "away": [
-        "Karnali Province Under-19s Squad Player 1",
-        "Karnali Province Under-19s Squad Player 2",
-        "Karnali Province Under-19s Squad Player 3",
-        "Karnali Province Under-19s Squad Player 4",
-        "Karnali Province Under-19s Squad Player 5",
-        "Karnali Province Under-19s Squad Player 6",
-        "Karnali Province Under-19s Squad Player 7",
-        "Karnali Province Under-19s Squad Player 8",
-        "Karnali Province Under-19s Squad Player 9",
-        "Karnali Province Under-19s Squad Player 10",
-        "Karnali Province Under-19s Squad Player 11"
-      ]
-    }
-  },
-  {
-    "id": "live_3",
-    "tournament": "International Tour & Series 2026",
-    "format": "ODI",
-    "status": "live",
-    "featured": false,
-    "teamHome": {
-      "name": "Gandaki Province Under-19s",
-      "short": "GAN",
-      "flag": "🏏",
-      "score": "191/10",
-      "overs": "Live",
-      "runs": 150,
-      "wickets": 4,
-      "currentOver": 32,
-      "currentBall": 4
-    },
-    "teamAway": {
-      "name": "Koshi Province Under-19s",
-      "short": "KOS",
-      "flag": "🏏",
-      "score": "192/7 *",
-      "overs": "Live",
-      "runs": 140,
-      "wickets": 3,
-      "currentOver": 28,
-      "currentBall": 2
-    },
-    "battingFirst": "Gandaki Province Under-19s",
-    "currentBatting": "Koshi Province Under-19s",
-    "situation": "Live in progress: Gandaki Province Under-19s vs Koshi Province Under-19s",
-    "crr": "4.25",
-    "rrr": "5.10",
-    "venue": "Official International Stadium",
-    "toss": "Gandaki Province Under-19s vs Koshi Province Under-19s underway",
-    "pitch": "International standard pitch with competitive bounce",
-    "weather": "25°C Good conditions",
-    "batter1": {
-      "name": "Key Batter",
-      "runs": 45,
-      "balls": 38,
-      "fours": 5,
-      "sixes": 1,
-      "sr": "118.4"
-    },
-    "batter2": {
-      "name": "Support Batter",
-      "runs": 22,
-      "balls": 19,
-      "fours": 2,
-      "sixes": 0,
-      "sr": "115.7"
-    },
-    "bowler": {
-      "name": "Lead Bowler",
-      "overs": "6.4",
-      "maidens": 1,
-      "runs": 28,
-      "wickets": 2,
-      "econ": "4.20"
-    },
-    "recentBalls": [
-      "1",
-      "4",
-      "0",
-      "1",
-      "W",
-      "2"
-    ],
-    "commentary": [
-      {
-        "over": "Live",
-        "desc": "Match update: Gandaki Province Under-19s 191/10  v Koshi Province Under-19s 192/7 *"
-      }
-    ],
-    "playingXI": {
-      "home": [
-        "Gandaki Province Under-19s Squad Player 1",
-        "Gandaki Province Under-19s Squad Player 2",
-        "Gandaki Province Under-19s Squad Player 3",
-        "Gandaki Province Under-19s Squad Player 4",
-        "Gandaki Province Under-19s Squad Player 5",
-        "Gandaki Province Under-19s Squad Player 6",
-        "Gandaki Province Under-19s Squad Player 7",
-        "Gandaki Province Under-19s Squad Player 8",
-        "Gandaki Province Under-19s Squad Player 9",
-        "Gandaki Province Under-19s Squad Player 10",
-        "Gandaki Province Under-19s Squad Player 11"
-      ],
-      "away": [
-        "Koshi Province Under-19s Squad Player 1",
-        "Koshi Province Under-19s Squad Player 2",
-        "Koshi Province Under-19s Squad Player 3",
-        "Koshi Province Under-19s Squad Player 4",
-        "Koshi Province Under-19s Squad Player 5",
-        "Koshi Province Under-19s Squad Player 6",
-        "Koshi Province Under-19s Squad Player 7",
-        "Koshi Province Under-19s Squad Player 8",
-        "Koshi Province Under-19s Squad Player 9",
-        "Koshi Province Under-19s Squad Player 10",
-        "Koshi Province Under-19s Squad Player 11"
-      ]
-    }
-  },
-  {
-    "id": "live_4",
-    "tournament": "International Tour & Series 2026",
-    "format": "ODI",
-    "status": "upcoming",
-    "featured": false,
-    "teamHome": {
-      "name": "Matabeleland Tuskers",
-      "short": "MAT",
-      "flag": "🏏",
-      "score": "In Progress",
-      "overs": "Live",
-      "runs": 150,
-      "wickets": 4,
-      "currentOver": 32,
-      "currentBall": 4
-    },
-    "teamAway": {
-      "name": "Southern Rocks",
-      "short": "SOU",
-      "flag": "🏏",
-      "score": "In Progress",
-      "overs": "Live",
-      "runs": 140,
-      "wickets": 3,
-      "currentOver": 28,
-      "currentBall": 2
-    },
-    "battingFirst": "Matabeleland Tuskers",
-    "currentBatting": "Southern Rocks",
-    "situation": "Live in progress: Matabeleland Tuskers vs Southern Rocks",
-    "crr": "4.25",
-    "rrr": "5.10",
-    "venue": "Official International Stadium",
-    "toss": "Matabeleland Tuskers vs Southern Rocks underway",
-    "pitch": "International standard pitch with competitive bounce",
-    "weather": "25°C Good conditions",
-    "batter1": {
-      "name": "Key Batter",
-      "runs": 45,
-      "balls": 38,
-      "fours": 5,
-      "sixes": 1,
-      "sr": "118.4"
-    },
-    "batter2": {
-      "name": "Support Batter",
-      "runs": 22,
-      "balls": 19,
-      "fours": 2,
-      "sixes": 0,
-      "sr": "115.7"
-    },
-    "bowler": {
-      "name": "Lead Bowler",
-      "overs": "6.4",
-      "maidens": 1,
-      "runs": 28,
-      "wickets": 2,
-      "econ": "4.20"
-    },
-    "recentBalls": [
-      "1",
-      "4",
-      "0",
-      "1",
-      "W",
-      "2"
-    ],
-    "commentary": [
-      {
-        "over": "Live",
-        "desc": "Match update: Matabeleland Tuskers v Southern Rocks"
-      }
-    ],
-    "playingXI": {
-      "home": [
-        "Matabeleland Tuskers Squad Player 1",
-        "Matabeleland Tuskers Squad Player 2",
-        "Matabeleland Tuskers Squad Player 3",
-        "Matabeleland Tuskers Squad Player 4",
-        "Matabeleland Tuskers Squad Player 5",
-        "Matabeleland Tuskers Squad Player 6",
-        "Matabeleland Tuskers Squad Player 7",
-        "Matabeleland Tuskers Squad Player 8",
-        "Matabeleland Tuskers Squad Player 9",
-        "Matabeleland Tuskers Squad Player 10",
-        "Matabeleland Tuskers Squad Player 11"
-      ],
-      "away": [
-        "Southern Rocks Squad Player 1",
-        "Southern Rocks Squad Player 2",
-        "Southern Rocks Squad Player 3",
-        "Southern Rocks Squad Player 4",
-        "Southern Rocks Squad Player 5",
-        "Southern Rocks Squad Player 6",
-        "Southern Rocks Squad Player 7",
-        "Southern Rocks Squad Player 8",
-        "Southern Rocks Squad Player 9",
-        "Southern Rocks Squad Player 10",
-        "Southern Rocks Squad Player 11"
+        "Madhesh Province Under-19s Squad Player 1",
+        "Madhesh Province Under-19s Squad Player 2",
+        "Madhesh Province Under-19s Squad Player 3",
+        "Madhesh Province Under-19s Squad Player 4",
+        "Madhesh Province Under-19s Squad Player 5",
+        "Madhesh Province Under-19s Squad Player 6",
+        "Madhesh Province Under-19s Squad Player 7",
+        "Madhesh Province Under-19s Squad Player 8",
+        "Madhesh Province Under-19s Squad Player 9",
+        "Madhesh Province Under-19s Squad Player 10",
+        "Madhesh Province Under-19s Squad Player 11"
       ]
     }
   },
