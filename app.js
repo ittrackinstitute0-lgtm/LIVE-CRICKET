@@ -17,7 +17,7 @@ const MATCHES_DATA = [
       "name": "New Zealand",
       "short": "NEW",
       "flag": "🇳🇿",
-      "score": "339/8 *",
+      "score": "356/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "India",
       "short": "IND",
       "flag": "🇮🇳",
-      "score": "In Progress",
+      "score": "116/6 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -36,7 +36,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "New Zealand",
-    "currentBatting": "New Zealand",
+    "currentBatting": "India",
     "situation": "Live in progress: New Zealand vs India",
     "crr": "4.25",
     "rrr": "5.10",
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: New Zealand 339/8 * v India"
+        "desc": "Match update: New Zealand 356/10  v India 116/6 *"
       }
     ],
     "playingXI": {
@@ -121,7 +121,7 @@ const MATCHES_DATA = [
       "name": "Sudur Paschim Province Under-19s",
       "short": "SUD",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "68/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -132,7 +132,7 @@ const MATCHES_DATA = [
       "name": "Karnali Province Under-19s",
       "short": "KAR",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "67/10 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Sudur Paschim Province Under-19s v Karnali Province Under-19s"
+        "desc": "Match update: Sudur Paschim Province Under-19s 68/10  v Karnali Province Under-19s 67/10 *"
       }
     ],
     "playingXI": {
@@ -219,13 +219,13 @@ const MATCHES_DATA = [
     "id": "live_3",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
-    "status": "upcoming",
+    "status": "live",
     "featured": false,
     "teamHome": {
       "name": "Gandaki Province Under-19s",
       "short": "GAN",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "191/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -236,7 +236,7 @@ const MATCHES_DATA = [
       "name": "Koshi Province Under-19s",
       "short": "KOS",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "192/7 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -287,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Gandaki Province Under-19s v Koshi Province Under-19s"
+        "desc": "Match update: Gandaki Province Under-19s 191/10  v Koshi Province Under-19s 192/7 *"
       }
     ],
     "playingXI": {
@@ -322,12 +322,12 @@ const MATCHES_DATA = [
   {
     "id": "live_4",
     "tournament": "International Tour & Series 2026",
-    "format": "T20I",
+    "format": "ODI",
     "status": "upcoming",
     "featured": false,
     "teamHome": {
-      "name": "Melbourne Renegades Women",
-      "short": "MEL",
+      "name": "Matabeleland Tuskers",
+      "short": "MAT",
       "flag": "🏏",
       "score": "In Progress",
       "overs": "Live",
@@ -337,9 +337,9 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Melbourne Stars Women",
-      "short": "MEL",
-      "flag": "🇦🇺",
+      "name": "Southern Rocks",
+      "short": "SOU",
+      "flag": "🏏",
       "score": "In Progress",
       "overs": "Live",
       "runs": 140,
@@ -347,13 +347,13 @@ const MATCHES_DATA = [
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Melbourne Renegades Women",
-    "currentBatting": "Melbourne Stars Women",
-    "situation": "Live in progress: Melbourne Renegades Women vs Melbourne Stars Women",
+    "battingFirst": "Matabeleland Tuskers",
+    "currentBatting": "Southern Rocks",
+    "situation": "Live in progress: Matabeleland Tuskers vs Southern Rocks",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Melbourne Renegades Women vs Melbourne Stars Women underway",
+    "toss": "Matabeleland Tuskers vs Southern Rocks underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -391,35 +391,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Melbourne Renegades Women v Melbourne Stars Women"
+        "desc": "Match update: Matabeleland Tuskers v Southern Rocks"
       }
     ],
     "playingXI": {
       "home": [
-        "Melbourne Renegades Women Squad Player 1",
-        "Melbourne Renegades Women Squad Player 2",
-        "Melbourne Renegades Women Squad Player 3",
-        "Melbourne Renegades Women Squad Player 4",
-        "Melbourne Renegades Women Squad Player 5",
-        "Melbourne Renegades Women Squad Player 6",
-        "Melbourne Renegades Women Squad Player 7",
-        "Melbourne Renegades Women Squad Player 8",
-        "Melbourne Renegades Women Squad Player 9",
-        "Melbourne Renegades Women Squad Player 10",
-        "Melbourne Renegades Women Squad Player 11"
+        "Matabeleland Tuskers Squad Player 1",
+        "Matabeleland Tuskers Squad Player 2",
+        "Matabeleland Tuskers Squad Player 3",
+        "Matabeleland Tuskers Squad Player 4",
+        "Matabeleland Tuskers Squad Player 5",
+        "Matabeleland Tuskers Squad Player 6",
+        "Matabeleland Tuskers Squad Player 7",
+        "Matabeleland Tuskers Squad Player 8",
+        "Matabeleland Tuskers Squad Player 9",
+        "Matabeleland Tuskers Squad Player 10",
+        "Matabeleland Tuskers Squad Player 11"
       ],
       "away": [
-        "Melbourne Stars Women Squad Player 1",
-        "Melbourne Stars Women Squad Player 2",
-        "Melbourne Stars Women Squad Player 3",
-        "Melbourne Stars Women Squad Player 4",
-        "Melbourne Stars Women Squad Player 5",
-        "Melbourne Stars Women Squad Player 6",
-        "Melbourne Stars Women Squad Player 7",
-        "Melbourne Stars Women Squad Player 8",
-        "Melbourne Stars Women Squad Player 9",
-        "Melbourne Stars Women Squad Player 10",
-        "Melbourne Stars Women Squad Player 11"
+        "Southern Rocks Squad Player 1",
+        "Southern Rocks Squad Player 2",
+        "Southern Rocks Squad Player 3",
+        "Southern Rocks Squad Player 4",
+        "Southern Rocks Squad Player 5",
+        "Southern Rocks Squad Player 6",
+        "Southern Rocks Squad Player 7",
+        "Southern Rocks Squad Player 8",
+        "Southern Rocks Squad Player 9",
+        "Southern Rocks Squad Player 10",
+        "Southern Rocks Squad Player 11"
       ]
     }
   },
