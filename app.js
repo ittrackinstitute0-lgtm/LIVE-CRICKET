@@ -10,14 +10,14 @@ const MATCHES_DATA = [
   {
     "id": "live_1",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "Test",
     "status": "live",
     "featured": true,
     "teamHome": {
       "name": "New Zealand",
       "short": "NEW",
       "flag": "🇳🇿",
-      "score": "356/10",
+      "score": "126/3 &  356/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "India",
       "short": "IND",
       "flag": "🇮🇳",
-      "score": "168/8 *",
+      "score": "246/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -36,7 +36,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "New Zealand",
-    "currentBatting": "India",
+    "currentBatting": "New Zealand",
     "situation": "Live in progress: New Zealand vs India",
     "crr": "4.25",
     "rrr": "5.10",
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: New Zealand 356/10  v India 168/8 *"
+        "desc": "Match update: New Zealand 126/3 &  356/10 * v India 246/10 "
       }
     ],
     "playingXI": {
@@ -121,7 +121,7 @@ const MATCHES_DATA = [
       "name": "Brisbane Heat Women",
       "short": "BRI",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "162/2 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -132,7 +132,7 @@ const MATCHES_DATA = [
       "name": "Perth Scorchers Women",
       "short": "PER",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "161/8",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -140,7 +140,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Brisbane Heat Women",
-    "currentBatting": "Perth Scorchers Women",
+    "currentBatting": "Brisbane Heat Women",
     "situation": "Live in progress: Brisbane Heat Women vs Perth Scorchers Women",
     "crr": "4.25",
     "rrr": "5.10",
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Brisbane Heat Women v Perth Scorchers Women"
+        "desc": "Match update: Brisbane Heat Women 162/2 * v Perth Scorchers Women 161/8 "
       }
     ],
     "playingXI": {
@@ -219,13 +219,13 @@ const MATCHES_DATA = [
     "id": "live_3",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
-    "status": "upcoming",
+    "status": "live",
     "featured": false,
     "teamHome": {
       "name": "Kowloon Cricket Club",
       "short": "KOW",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "313/7 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -244,7 +244,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Kowloon Cricket Club",
-    "currentBatting": "Hong Kong Cricket Club",
+    "currentBatting": "Kowloon Cricket Club",
     "situation": "Live in progress: Kowloon Cricket Club vs Hong Kong Cricket Club",
     "crr": "4.25",
     "rrr": "5.10",
@@ -287,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Kowloon Cricket Club v Hong Kong Cricket Club"
+        "desc": "Match update: Kowloon Cricket Club 313/7 * v Hong Kong Cricket Club"
       }
     ],
     "playingXI": {
@@ -323,7 +323,7 @@ const MATCHES_DATA = [
     "id": "live_4",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
-    "status": "upcoming",
+    "status": "live",
     "featured": false,
     "teamHome": {
       "name": "Sudur Paschim Province Under-19s",
@@ -340,7 +340,7 @@ const MATCHES_DATA = [
       "name": "Madhesh Province Under-19s",
       "short": "MAD",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "90/4 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -391,7 +391,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Sudur Paschim Province Under-19s v Madhesh Province Under-19s"
+        "desc": "Match update: Sudur Paschim Province Under-19s v Madhesh Province Under-19s 90/4 *"
       }
     ],
     "playingXI": {
