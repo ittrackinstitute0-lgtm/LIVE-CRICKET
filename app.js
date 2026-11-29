@@ -17,7 +17,7 @@ const MATCHES_DATA = [
       "name": "New Zealand",
       "short": "NEW",
       "flag": "🇳🇿",
-      "score": "356/10 &  133/3 *",
+      "score": "222/3 &  356/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: New Zealand 356/10 &  133/3 * v India 246/10 "
+        "desc": "Match update: New Zealand 222/3 &  356/10 * v India 246/10 "
       }
     ],
     "playingXI": {
@@ -118,10 +118,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Kowloon Cricket Club",
-      "short": "KOW",
+      "name": "Rajasthan",
+      "short": "RAJ",
       "flag": "🏏",
-      "score": "322/8",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -129,23 +129,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Hong Kong Cricket Club",
-      "short": "HON",
+      "name": "Punjab",
+      "short": "PUN",
       "flag": "🏏",
-      "score": "237/10 *",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Kowloon Cricket Club",
-    "currentBatting": "Hong Kong Cricket Club",
-    "situation": "Live in progress: Kowloon Cricket Club vs Hong Kong Cricket Club",
+    "battingFirst": "Rajasthan",
+    "currentBatting": "Punjab",
+    "situation": "Live in progress: Rajasthan vs Punjab",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Kowloon Cricket Club vs Hong Kong Cricket Club underway",
+    "toss": "Rajasthan vs Punjab underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -183,35 +183,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Kowloon Cricket Club 322/8  v Hong Kong Cricket Club 237/10 *"
+        "desc": "Match update: Rajasthan v Punjab"
       }
     ],
     "playingXI": {
       "home": [
-        "Kowloon Cricket Club Squad Player 1",
-        "Kowloon Cricket Club Squad Player 2",
-        "Kowloon Cricket Club Squad Player 3",
-        "Kowloon Cricket Club Squad Player 4",
-        "Kowloon Cricket Club Squad Player 5",
-        "Kowloon Cricket Club Squad Player 6",
-        "Kowloon Cricket Club Squad Player 7",
-        "Kowloon Cricket Club Squad Player 8",
-        "Kowloon Cricket Club Squad Player 9",
-        "Kowloon Cricket Club Squad Player 10",
-        "Kowloon Cricket Club Squad Player 11"
+        "Rajasthan Squad Player 1",
+        "Rajasthan Squad Player 2",
+        "Rajasthan Squad Player 3",
+        "Rajasthan Squad Player 4",
+        "Rajasthan Squad Player 5",
+        "Rajasthan Squad Player 6",
+        "Rajasthan Squad Player 7",
+        "Rajasthan Squad Player 8",
+        "Rajasthan Squad Player 9",
+        "Rajasthan Squad Player 10",
+        "Rajasthan Squad Player 11"
       ],
       "away": [
-        "Hong Kong Cricket Club Squad Player 1",
-        "Hong Kong Cricket Club Squad Player 2",
-        "Hong Kong Cricket Club Squad Player 3",
-        "Hong Kong Cricket Club Squad Player 4",
-        "Hong Kong Cricket Club Squad Player 5",
-        "Hong Kong Cricket Club Squad Player 6",
-        "Hong Kong Cricket Club Squad Player 7",
-        "Hong Kong Cricket Club Squad Player 8",
-        "Hong Kong Cricket Club Squad Player 9",
-        "Hong Kong Cricket Club Squad Player 10",
-        "Hong Kong Cricket Club Squad Player 11"
+        "Punjab Squad Player 1",
+        "Punjab Squad Player 2",
+        "Punjab Squad Player 3",
+        "Punjab Squad Player 4",
+        "Punjab Squad Player 5",
+        "Punjab Squad Player 6",
+        "Punjab Squad Player 7",
+        "Punjab Squad Player 8",
+        "Punjab Squad Player 9",
+        "Punjab Squad Player 10",
+        "Punjab Squad Player 11"
       ]
     }
   },
@@ -219,13 +219,13 @@ const MATCHES_DATA = [
     "id": "live_3",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
-    "status": "live",
+    "status": "upcoming",
     "featured": false,
     "teamHome": {
-      "name": "Sudur Paschim Province Under-19s",
-      "short": "SUD",
+      "name": "Keralam",
+      "short": "KER",
       "flag": "🏏",
-      "score": "151/10 *",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -233,23 +233,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Madhesh Province Under-19s",
-      "short": "MAD",
+      "name": "Vidarbha",
+      "short": "VID",
       "flag": "🏏",
-      "score": "165/10",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Sudur Paschim Province Under-19s",
-    "currentBatting": "Sudur Paschim Province Under-19s",
-    "situation": "Live in progress: Sudur Paschim Province Under-19s vs Madhesh Province Under-19s",
+    "battingFirst": "Keralam",
+    "currentBatting": "Vidarbha",
+    "situation": "Live in progress: Keralam vs Vidarbha",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Sudur Paschim Province Under-19s vs Madhesh Province Under-19s underway",
+    "toss": "Keralam vs Vidarbha underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -287,49 +287,49 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Sudur Paschim Province Under-19s 151/10 * v Madhesh Province Under-19s 165/10 "
+        "desc": "Match update: Keralam v Vidarbha"
       }
     ],
     "playingXI": {
       "home": [
-        "Sudur Paschim Province Under-19s Squad Player 1",
-        "Sudur Paschim Province Under-19s Squad Player 2",
-        "Sudur Paschim Province Under-19s Squad Player 3",
-        "Sudur Paschim Province Under-19s Squad Player 4",
-        "Sudur Paschim Province Under-19s Squad Player 5",
-        "Sudur Paschim Province Under-19s Squad Player 6",
-        "Sudur Paschim Province Under-19s Squad Player 7",
-        "Sudur Paschim Province Under-19s Squad Player 8",
-        "Sudur Paschim Province Under-19s Squad Player 9",
-        "Sudur Paschim Province Under-19s Squad Player 10",
-        "Sudur Paschim Province Under-19s Squad Player 11"
+        "Keralam Squad Player 1",
+        "Keralam Squad Player 2",
+        "Keralam Squad Player 3",
+        "Keralam Squad Player 4",
+        "Keralam Squad Player 5",
+        "Keralam Squad Player 6",
+        "Keralam Squad Player 7",
+        "Keralam Squad Player 8",
+        "Keralam Squad Player 9",
+        "Keralam Squad Player 10",
+        "Keralam Squad Player 11"
       ],
       "away": [
-        "Madhesh Province Under-19s Squad Player 1",
-        "Madhesh Province Under-19s Squad Player 2",
-        "Madhesh Province Under-19s Squad Player 3",
-        "Madhesh Province Under-19s Squad Player 4",
-        "Madhesh Province Under-19s Squad Player 5",
-        "Madhesh Province Under-19s Squad Player 6",
-        "Madhesh Province Under-19s Squad Player 7",
-        "Madhesh Province Under-19s Squad Player 8",
-        "Madhesh Province Under-19s Squad Player 9",
-        "Madhesh Province Under-19s Squad Player 10",
-        "Madhesh Province Under-19s Squad Player 11"
+        "Vidarbha Squad Player 1",
+        "Vidarbha Squad Player 2",
+        "Vidarbha Squad Player 3",
+        "Vidarbha Squad Player 4",
+        "Vidarbha Squad Player 5",
+        "Vidarbha Squad Player 6",
+        "Vidarbha Squad Player 7",
+        "Vidarbha Squad Player 8",
+        "Vidarbha Squad Player 9",
+        "Vidarbha Squad Player 10",
+        "Vidarbha Squad Player 11"
       ]
     }
   },
   {
     "id": "live_4",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
-    "status": "live",
+    "format": "T20I",
+    "status": "upcoming",
     "featured": false,
     "teamHome": {
-      "name": "Bagmati Province Under-19s",
-      "short": "BAG",
-      "flag": "🏏",
-      "score": "207/8",
+      "name": "India A Women",
+      "short": "IND",
+      "flag": "🇮🇳",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -337,23 +337,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Koshi Province Under-19s",
-      "short": "KOS",
-      "flag": "🏏",
-      "score": "94/10 *",
+      "name": "England A Women",
+      "short": "ENG",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Bagmati Province Under-19s",
-    "currentBatting": "Koshi Province Under-19s",
-    "situation": "Live in progress: Bagmati Province Under-19s vs Koshi Province Under-19s",
+    "battingFirst": "India A Women",
+    "currentBatting": "England A Women",
+    "situation": "Live in progress: India A Women vs England A Women",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Bagmati Province Under-19s vs Koshi Province Under-19s underway",
+    "toss": "India A Women vs England A Women underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -391,35 +391,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Bagmati Province Under-19s 207/8  v Koshi Province Under-19s 94/10 *"
+        "desc": "Match update: India A Women v England A Women"
       }
     ],
     "playingXI": {
       "home": [
-        "Bagmati Province Under-19s Squad Player 1",
-        "Bagmati Province Under-19s Squad Player 2",
-        "Bagmati Province Under-19s Squad Player 3",
-        "Bagmati Province Under-19s Squad Player 4",
-        "Bagmati Province Under-19s Squad Player 5",
-        "Bagmati Province Under-19s Squad Player 6",
-        "Bagmati Province Under-19s Squad Player 7",
-        "Bagmati Province Under-19s Squad Player 8",
-        "Bagmati Province Under-19s Squad Player 9",
-        "Bagmati Province Under-19s Squad Player 10",
-        "Bagmati Province Under-19s Squad Player 11"
+        "India A Women Squad Player 1",
+        "India A Women Squad Player 2",
+        "India A Women Squad Player 3",
+        "India A Women Squad Player 4",
+        "India A Women Squad Player 5",
+        "India A Women Squad Player 6",
+        "India A Women Squad Player 7",
+        "India A Women Squad Player 8",
+        "India A Women Squad Player 9",
+        "India A Women Squad Player 10",
+        "India A Women Squad Player 11"
       ],
       "away": [
-        "Koshi Province Under-19s Squad Player 1",
-        "Koshi Province Under-19s Squad Player 2",
-        "Koshi Province Under-19s Squad Player 3",
-        "Koshi Province Under-19s Squad Player 4",
-        "Koshi Province Under-19s Squad Player 5",
-        "Koshi Province Under-19s Squad Player 6",
-        "Koshi Province Under-19s Squad Player 7",
-        "Koshi Province Under-19s Squad Player 8",
-        "Koshi Province Under-19s Squad Player 9",
-        "Koshi Province Under-19s Squad Player 10",
-        "Koshi Province Under-19s Squad Player 11"
+        "England A Women Squad Player 1",
+        "England A Women Squad Player 2",
+        "England A Women Squad Player 3",
+        "England A Women Squad Player 4",
+        "England A Women Squad Player 5",
+        "England A Women Squad Player 6",
+        "England A Women Squad Player 7",
+        "England A Women Squad Player 8",
+        "England A Women Squad Player 9",
+        "England A Women Squad Player 10",
+        "England A Women Squad Player 11"
       ]
     }
   },
