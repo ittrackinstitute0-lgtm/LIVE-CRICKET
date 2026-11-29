@@ -17,7 +17,7 @@ const MATCHES_DATA = [
       "name": "New Zealand",
       "short": "NEW",
       "flag": "🇳🇿",
-      "score": "126/3 &  356/10 *",
+      "score": "356/10 &  133/3 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: New Zealand 126/3 &  356/10 * v India 246/10 "
+        "desc": "Match update: New Zealand 356/10 &  133/3 * v India 246/10 "
       }
     ],
     "playingXI": {
@@ -114,110 +114,6 @@ const MATCHES_DATA = [
   {
     "id": "live_2",
     "tournament": "International Tour & Series 2026",
-    "format": "T20I",
-    "status": "live",
-    "featured": false,
-    "teamHome": {
-      "name": "Brisbane Heat Women",
-      "short": "BRI",
-      "flag": "🏏",
-      "score": "162/2 *",
-      "overs": "Live",
-      "runs": 150,
-      "wickets": 4,
-      "currentOver": 32,
-      "currentBall": 4
-    },
-    "teamAway": {
-      "name": "Perth Scorchers Women",
-      "short": "PER",
-      "flag": "🏏",
-      "score": "161/8",
-      "overs": "Live",
-      "runs": 140,
-      "wickets": 3,
-      "currentOver": 28,
-      "currentBall": 2
-    },
-    "battingFirst": "Brisbane Heat Women",
-    "currentBatting": "Brisbane Heat Women",
-    "situation": "Live in progress: Brisbane Heat Women vs Perth Scorchers Women",
-    "crr": "4.25",
-    "rrr": "5.10",
-    "venue": "Official International Stadium",
-    "toss": "Brisbane Heat Women vs Perth Scorchers Women underway",
-    "pitch": "International standard pitch with competitive bounce",
-    "weather": "25°C Good conditions",
-    "batter1": {
-      "name": "Key Batter",
-      "runs": 45,
-      "balls": 38,
-      "fours": 5,
-      "sixes": 1,
-      "sr": "118.4"
-    },
-    "batter2": {
-      "name": "Support Batter",
-      "runs": 22,
-      "balls": 19,
-      "fours": 2,
-      "sixes": 0,
-      "sr": "115.7"
-    },
-    "bowler": {
-      "name": "Lead Bowler",
-      "overs": "6.4",
-      "maidens": 1,
-      "runs": 28,
-      "wickets": 2,
-      "econ": "4.20"
-    },
-    "recentBalls": [
-      "1",
-      "4",
-      "0",
-      "1",
-      "W",
-      "2"
-    ],
-    "commentary": [
-      {
-        "over": "Live",
-        "desc": "Match update: Brisbane Heat Women 162/2 * v Perth Scorchers Women 161/8 "
-      }
-    ],
-    "playingXI": {
-      "home": [
-        "Brisbane Heat Women Squad Player 1",
-        "Brisbane Heat Women Squad Player 2",
-        "Brisbane Heat Women Squad Player 3",
-        "Brisbane Heat Women Squad Player 4",
-        "Brisbane Heat Women Squad Player 5",
-        "Brisbane Heat Women Squad Player 6",
-        "Brisbane Heat Women Squad Player 7",
-        "Brisbane Heat Women Squad Player 8",
-        "Brisbane Heat Women Squad Player 9",
-        "Brisbane Heat Women Squad Player 10",
-        "Brisbane Heat Women Squad Player 11"
-      ],
-      "away": [
-        "Perth Scorchers Women Squad Player 1",
-        "Perth Scorchers Women Squad Player 2",
-        "Perth Scorchers Women Squad Player 3",
-        "Perth Scorchers Women Squad Player 4",
-        "Perth Scorchers Women Squad Player 5",
-        "Perth Scorchers Women Squad Player 6",
-        "Perth Scorchers Women Squad Player 7",
-        "Perth Scorchers Women Squad Player 8",
-        "Perth Scorchers Women Squad Player 9",
-        "Perth Scorchers Women Squad Player 10",
-        "Perth Scorchers Women Squad Player 11"
-      ]
-    }
-  },
-  {
-    "id": "live_3",
-    "tournament": "International Tour & Series 2026",
     "format": "ODI",
     "status": "live",
     "featured": false,
@@ -225,7 +121,7 @@ const MATCHES_DATA = [
       "name": "Kowloon Cricket Club",
       "short": "KOW",
       "flag": "🏏",
-      "score": "313/7 *",
+      "score": "322/8",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -236,7 +132,7 @@ const MATCHES_DATA = [
       "name": "Hong Kong Cricket Club",
       "short": "HON",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "237/10 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -244,7 +140,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Kowloon Cricket Club",
-    "currentBatting": "Kowloon Cricket Club",
+    "currentBatting": "Hong Kong Cricket Club",
     "situation": "Live in progress: Kowloon Cricket Club vs Hong Kong Cricket Club",
     "crr": "4.25",
     "rrr": "5.10",
@@ -287,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Kowloon Cricket Club 313/7 * v Hong Kong Cricket Club"
+        "desc": "Match update: Kowloon Cricket Club 322/8  v Hong Kong Cricket Club 237/10 *"
       }
     ],
     "playingXI": {
@@ -320,7 +216,7 @@ const MATCHES_DATA = [
     }
   },
   {
-    "id": "live_4",
+    "id": "live_3",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
     "status": "live",
@@ -329,7 +225,7 @@ const MATCHES_DATA = [
       "name": "Sudur Paschim Province Under-19s",
       "short": "SUD",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "151/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -340,7 +236,7 @@ const MATCHES_DATA = [
       "name": "Madhesh Province Under-19s",
       "short": "MAD",
       "flag": "🏏",
-      "score": "90/4 *",
+      "score": "165/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -348,7 +244,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Sudur Paschim Province Under-19s",
-    "currentBatting": "Madhesh Province Under-19s",
+    "currentBatting": "Sudur Paschim Province Under-19s",
     "situation": "Live in progress: Sudur Paschim Province Under-19s vs Madhesh Province Under-19s",
     "crr": "4.25",
     "rrr": "5.10",
@@ -391,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Sudur Paschim Province Under-19s v Madhesh Province Under-19s 90/4 *"
+        "desc": "Match update: Sudur Paschim Province Under-19s 151/10 * v Madhesh Province Under-19s 165/10 "
       }
     ],
     "playingXI": {
@@ -420,6 +316,110 @@ const MATCHES_DATA = [
         "Madhesh Province Under-19s Squad Player 9",
         "Madhesh Province Under-19s Squad Player 10",
         "Madhesh Province Under-19s Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_4",
+    "tournament": "International Tour & Series 2026",
+    "format": "ODI",
+    "status": "live",
+    "featured": false,
+    "teamHome": {
+      "name": "Bagmati Province Under-19s",
+      "short": "BAG",
+      "flag": "🏏",
+      "score": "207/8",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Koshi Province Under-19s",
+      "short": "KOS",
+      "flag": "🏏",
+      "score": "94/10 *",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "Bagmati Province Under-19s",
+    "currentBatting": "Koshi Province Under-19s",
+    "situation": "Live in progress: Bagmati Province Under-19s vs Koshi Province Under-19s",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "Bagmati Province Under-19s vs Koshi Province Under-19s underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: Bagmati Province Under-19s 207/8  v Koshi Province Under-19s 94/10 *"
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "Bagmati Province Under-19s Squad Player 1",
+        "Bagmati Province Under-19s Squad Player 2",
+        "Bagmati Province Under-19s Squad Player 3",
+        "Bagmati Province Under-19s Squad Player 4",
+        "Bagmati Province Under-19s Squad Player 5",
+        "Bagmati Province Under-19s Squad Player 6",
+        "Bagmati Province Under-19s Squad Player 7",
+        "Bagmati Province Under-19s Squad Player 8",
+        "Bagmati Province Under-19s Squad Player 9",
+        "Bagmati Province Under-19s Squad Player 10",
+        "Bagmati Province Under-19s Squad Player 11"
+      ],
+      "away": [
+        "Koshi Province Under-19s Squad Player 1",
+        "Koshi Province Under-19s Squad Player 2",
+        "Koshi Province Under-19s Squad Player 3",
+        "Koshi Province Under-19s Squad Player 4",
+        "Koshi Province Under-19s Squad Player 5",
+        "Koshi Province Under-19s Squad Player 6",
+        "Koshi Province Under-19s Squad Player 7",
+        "Koshi Province Under-19s Squad Player 8",
+        "Koshi Province Under-19s Squad Player 9",
+        "Koshi Province Under-19s Squad Player 10",
+        "Koshi Province Under-19s Squad Player 11"
       ]
     }
   },
