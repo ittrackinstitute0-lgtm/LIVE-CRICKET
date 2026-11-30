@@ -17,7 +17,7 @@ const MATCHES_DATA = [
       "name": "New Zealand",
       "short": "NEW",
       "flag": "🇳🇿",
-      "score": "307/5 &  356/10",
+      "score": "356/10 &  307/5",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "India",
       "short": "IND",
       "flag": "🇮🇳",
-      "score": "115/1 &  246/10 *",
+      "score": "246/10 &  115/1 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: New Zealand 307/5 &  356/10  v India 115/1 &  246/10 *"
+        "desc": "Match update: New Zealand 356/10 &  307/5  v India 246/10 &  115/1 *"
       }
     ],
     "playingXI": {
@@ -118,10 +118,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Rajasthan",
-      "short": "RAJ",
+      "name": "Abu Dhabi Knight Riders",
+      "short": "ABU",
       "flag": "🏏",
-      "score": "86/2 *",
+      "score": "146/9",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -129,23 +129,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Punjab",
-      "short": "PUN",
+      "name": "MI Emirates",
+      "short": "MI ",
       "flag": "🏏",
-      "score": "104/10",
+      "score": "147/6 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Rajasthan",
-    "currentBatting": "Rajasthan",
-    "situation": "Live in progress: Rajasthan vs Punjab",
+    "battingFirst": "Abu Dhabi Knight Riders",
+    "currentBatting": "MI Emirates",
+    "situation": "Live in progress: Abu Dhabi Knight Riders vs MI Emirates",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Rajasthan vs Punjab underway",
+    "toss": "Abu Dhabi Knight Riders vs MI Emirates underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -183,35 +183,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Rajasthan 86/2 * v Punjab 104/10 "
+        "desc": "Match update: Abu Dhabi Knight Riders 146/9  v MI Emirates 147/6 *"
       }
     ],
     "playingXI": {
       "home": [
-        "Rajasthan Squad Player 1",
-        "Rajasthan Squad Player 2",
-        "Rajasthan Squad Player 3",
-        "Rajasthan Squad Player 4",
-        "Rajasthan Squad Player 5",
-        "Rajasthan Squad Player 6",
-        "Rajasthan Squad Player 7",
-        "Rajasthan Squad Player 8",
-        "Rajasthan Squad Player 9",
-        "Rajasthan Squad Player 10",
-        "Rajasthan Squad Player 11"
+        "Abu Dhabi Knight Riders Squad Player 1",
+        "Abu Dhabi Knight Riders Squad Player 2",
+        "Abu Dhabi Knight Riders Squad Player 3",
+        "Abu Dhabi Knight Riders Squad Player 4",
+        "Abu Dhabi Knight Riders Squad Player 5",
+        "Abu Dhabi Knight Riders Squad Player 6",
+        "Abu Dhabi Knight Riders Squad Player 7",
+        "Abu Dhabi Knight Riders Squad Player 8",
+        "Abu Dhabi Knight Riders Squad Player 9",
+        "Abu Dhabi Knight Riders Squad Player 10",
+        "Abu Dhabi Knight Riders Squad Player 11"
       ],
       "away": [
-        "Punjab Squad Player 1",
-        "Punjab Squad Player 2",
-        "Punjab Squad Player 3",
-        "Punjab Squad Player 4",
-        "Punjab Squad Player 5",
-        "Punjab Squad Player 6",
-        "Punjab Squad Player 7",
-        "Punjab Squad Player 8",
-        "Punjab Squad Player 9",
-        "Punjab Squad Player 10",
-        "Punjab Squad Player 11"
+        "MI Emirates Squad Player 1",
+        "MI Emirates Squad Player 2",
+        "MI Emirates Squad Player 3",
+        "MI Emirates Squad Player 4",
+        "MI Emirates Squad Player 5",
+        "MI Emirates Squad Player 6",
+        "MI Emirates Squad Player 7",
+        "MI Emirates Squad Player 8",
+        "MI Emirates Squad Player 9",
+        "MI Emirates Squad Player 10",
+        "MI Emirates Squad Player 11"
       ]
     }
   },
@@ -219,11 +219,11 @@ const MATCHES_DATA = [
     "id": "live_3",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
-    "status": "live",
+    "status": "upcoming",
     "featured": false,
     "teamHome": {
-      "name": "Keralam",
-      "short": "KER",
+      "name": "Lumbini Province Under-19s",
+      "short": "LUM",
       "flag": "🏏",
       "score": "In Progress",
       "overs": "Live",
@@ -233,23 +233,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Vidarbha",
-      "short": "VID",
+      "name": "Madhesh Province Under-19s",
+      "short": "MAD",
       "flag": "🏏",
-      "score": "52/2 *",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Keralam",
-    "currentBatting": "Vidarbha",
-    "situation": "Live in progress: Keralam vs Vidarbha",
+    "battingFirst": "Lumbini Province Under-19s",
+    "currentBatting": "Madhesh Province Under-19s",
+    "situation": "Live in progress: Lumbini Province Under-19s vs Madhesh Province Under-19s",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Keralam vs Vidarbha underway",
+    "toss": "Lumbini Province Under-19s vs Madhesh Province Under-19s underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -287,48 +287,48 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Keralam v Vidarbha 52/2 *"
+        "desc": "Match update: Lumbini Province Under-19s v Madhesh Province Under-19s"
       }
     ],
     "playingXI": {
       "home": [
-        "Keralam Squad Player 1",
-        "Keralam Squad Player 2",
-        "Keralam Squad Player 3",
-        "Keralam Squad Player 4",
-        "Keralam Squad Player 5",
-        "Keralam Squad Player 6",
-        "Keralam Squad Player 7",
-        "Keralam Squad Player 8",
-        "Keralam Squad Player 9",
-        "Keralam Squad Player 10",
-        "Keralam Squad Player 11"
+        "Lumbini Province Under-19s Squad Player 1",
+        "Lumbini Province Under-19s Squad Player 2",
+        "Lumbini Province Under-19s Squad Player 3",
+        "Lumbini Province Under-19s Squad Player 4",
+        "Lumbini Province Under-19s Squad Player 5",
+        "Lumbini Province Under-19s Squad Player 6",
+        "Lumbini Province Under-19s Squad Player 7",
+        "Lumbini Province Under-19s Squad Player 8",
+        "Lumbini Province Under-19s Squad Player 9",
+        "Lumbini Province Under-19s Squad Player 10",
+        "Lumbini Province Under-19s Squad Player 11"
       ],
       "away": [
-        "Vidarbha Squad Player 1",
-        "Vidarbha Squad Player 2",
-        "Vidarbha Squad Player 3",
-        "Vidarbha Squad Player 4",
-        "Vidarbha Squad Player 5",
-        "Vidarbha Squad Player 6",
-        "Vidarbha Squad Player 7",
-        "Vidarbha Squad Player 8",
-        "Vidarbha Squad Player 9",
-        "Vidarbha Squad Player 10",
-        "Vidarbha Squad Player 11"
+        "Madhesh Province Under-19s Squad Player 1",
+        "Madhesh Province Under-19s Squad Player 2",
+        "Madhesh Province Under-19s Squad Player 3",
+        "Madhesh Province Under-19s Squad Player 4",
+        "Madhesh Province Under-19s Squad Player 5",
+        "Madhesh Province Under-19s Squad Player 6",
+        "Madhesh Province Under-19s Squad Player 7",
+        "Madhesh Province Under-19s Squad Player 8",
+        "Madhesh Province Under-19s Squad Player 9",
+        "Madhesh Province Under-19s Squad Player 10",
+        "Madhesh Province Under-19s Squad Player 11"
       ]
     }
   },
   {
     "id": "live_4",
     "tournament": "International Tour & Series 2026",
-    "format": "T20I",
+    "format": "ODI",
     "status": "upcoming",
     "featured": false,
     "teamHome": {
-      "name": "India A Women",
-      "short": "IND",
-      "flag": "🇮🇳",
+      "name": "Bagmati Province Under-19s",
+      "short": "BAG",
+      "flag": "🏏",
       "score": "In Progress",
       "overs": "Live",
       "runs": 150,
@@ -337,9 +337,9 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "England A Women",
-      "short": "ENG",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "name": "Karnali Province Under-19s",
+      "short": "KAR",
+      "flag": "🏏",
       "score": "In Progress",
       "overs": "Live",
       "runs": 140,
@@ -347,13 +347,13 @@ const MATCHES_DATA = [
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "India A Women",
-    "currentBatting": "England A Women",
-    "situation": "Live in progress: India A Women vs England A Women",
+    "battingFirst": "Bagmati Province Under-19s",
+    "currentBatting": "Karnali Province Under-19s",
+    "situation": "Live in progress: Bagmati Province Under-19s vs Karnali Province Under-19s",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "India A Women vs England A Women underway",
+    "toss": "Bagmati Province Under-19s vs Karnali Province Under-19s underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -391,35 +391,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: India A Women v England A Women"
+        "desc": "Match update: Bagmati Province Under-19s v Karnali Province Under-19s"
       }
     ],
     "playingXI": {
       "home": [
-        "India A Women Squad Player 1",
-        "India A Women Squad Player 2",
-        "India A Women Squad Player 3",
-        "India A Women Squad Player 4",
-        "India A Women Squad Player 5",
-        "India A Women Squad Player 6",
-        "India A Women Squad Player 7",
-        "India A Women Squad Player 8",
-        "India A Women Squad Player 9",
-        "India A Women Squad Player 10",
-        "India A Women Squad Player 11"
+        "Bagmati Province Under-19s Squad Player 1",
+        "Bagmati Province Under-19s Squad Player 2",
+        "Bagmati Province Under-19s Squad Player 3",
+        "Bagmati Province Under-19s Squad Player 4",
+        "Bagmati Province Under-19s Squad Player 5",
+        "Bagmati Province Under-19s Squad Player 6",
+        "Bagmati Province Under-19s Squad Player 7",
+        "Bagmati Province Under-19s Squad Player 8",
+        "Bagmati Province Under-19s Squad Player 9",
+        "Bagmati Province Under-19s Squad Player 10",
+        "Bagmati Province Under-19s Squad Player 11"
       ],
       "away": [
-        "England A Women Squad Player 1",
-        "England A Women Squad Player 2",
-        "England A Women Squad Player 3",
-        "England A Women Squad Player 4",
-        "England A Women Squad Player 5",
-        "England A Women Squad Player 6",
-        "England A Women Squad Player 7",
-        "England A Women Squad Player 8",
-        "England A Women Squad Player 9",
-        "England A Women Squad Player 10",
-        "England A Women Squad Player 11"
+        "Karnali Province Under-19s Squad Player 1",
+        "Karnali Province Under-19s Squad Player 2",
+        "Karnali Province Under-19s Squad Player 3",
+        "Karnali Province Under-19s Squad Player 4",
+        "Karnali Province Under-19s Squad Player 5",
+        "Karnali Province Under-19s Squad Player 6",
+        "Karnali Province Under-19s Squad Player 7",
+        "Karnali Province Under-19s Squad Player 8",
+        "Karnali Province Under-19s Squad Player 9",
+        "Karnali Province Under-19s Squad Player 10",
+        "Karnali Province Under-19s Squad Player 11"
       ]
     }
   },
