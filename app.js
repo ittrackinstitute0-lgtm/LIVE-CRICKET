@@ -17,7 +17,7 @@ const MATCHES_DATA = [
       "name": "New Zealand",
       "short": "NEW",
       "flag": "🇳🇿",
-      "score": "222/3 &  356/10 *",
+      "score": "307/5 &  356/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "India",
       "short": "IND",
       "flag": "🇮🇳",
-      "score": "246/10",
+      "score": "115/1 &  246/10 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -36,7 +36,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "New Zealand",
-    "currentBatting": "New Zealand",
+    "currentBatting": "India",
     "situation": "Live in progress: New Zealand vs India",
     "crr": "4.25",
     "rrr": "5.10",
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: New Zealand 222/3 &  356/10 * v India 246/10 "
+        "desc": "Match update: New Zealand 307/5 &  356/10  v India 115/1 &  246/10 *"
       }
     ],
     "playingXI": {
@@ -121,7 +121,7 @@ const MATCHES_DATA = [
       "name": "Rajasthan",
       "short": "RAJ",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "86/2 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -132,7 +132,7 @@ const MATCHES_DATA = [
       "name": "Punjab",
       "short": "PUN",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "104/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -140,7 +140,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Rajasthan",
-    "currentBatting": "Punjab",
+    "currentBatting": "Rajasthan",
     "situation": "Live in progress: Rajasthan vs Punjab",
     "crr": "4.25",
     "rrr": "5.10",
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Rajasthan v Punjab"
+        "desc": "Match update: Rajasthan 86/2 * v Punjab 104/10 "
       }
     ],
     "playingXI": {
@@ -219,7 +219,7 @@ const MATCHES_DATA = [
     "id": "live_3",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
-    "status": "upcoming",
+    "status": "live",
     "featured": false,
     "teamHome": {
       "name": "Keralam",
@@ -236,7 +236,7 @@ const MATCHES_DATA = [
       "name": "Vidarbha",
       "short": "VID",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "52/2 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -287,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Keralam v Vidarbha"
+        "desc": "Match update: Keralam v Vidarbha 52/2 *"
       }
     ],
     "playingXI": {
