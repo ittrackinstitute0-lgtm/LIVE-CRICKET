@@ -10,222 +10,14 @@ const MATCHES_DATA = [
   {
     "id": "live_1",
     "tournament": "International Tour & Series 2026",
-    "format": "Test",
+    "format": "ODI",
     "status": "live",
     "featured": true,
-    "teamHome": {
-      "name": "New Zealand",
-      "short": "NEW",
-      "flag": "🇳🇿",
-      "score": "356/10 &  307/5",
-      "overs": "Live",
-      "runs": 150,
-      "wickets": 4,
-      "currentOver": 32,
-      "currentBall": 4
-    },
-    "teamAway": {
-      "name": "India",
-      "short": "IND",
-      "flag": "🇮🇳",
-      "score": "246/10 &  115/1 *",
-      "overs": "Live",
-      "runs": 140,
-      "wickets": 3,
-      "currentOver": 28,
-      "currentBall": 2
-    },
-    "battingFirst": "New Zealand",
-    "currentBatting": "India",
-    "situation": "Live in progress: New Zealand vs India",
-    "crr": "4.25",
-    "rrr": "5.10",
-    "venue": "Official International Stadium",
-    "toss": "New Zealand vs India underway",
-    "pitch": "International standard pitch with competitive bounce",
-    "weather": "25°C Good conditions",
-    "batter1": {
-      "name": "Key Batter",
-      "runs": 45,
-      "balls": 38,
-      "fours": 5,
-      "sixes": 1,
-      "sr": "118.4"
-    },
-    "batter2": {
-      "name": "Support Batter",
-      "runs": 22,
-      "balls": 19,
-      "fours": 2,
-      "sixes": 0,
-      "sr": "115.7"
-    },
-    "bowler": {
-      "name": "Lead Bowler",
-      "overs": "6.4",
-      "maidens": 1,
-      "runs": 28,
-      "wickets": 2,
-      "econ": "4.20"
-    },
-    "recentBalls": [
-      "1",
-      "4",
-      "0",
-      "1",
-      "W",
-      "2"
-    ],
-    "commentary": [
-      {
-        "over": "Live",
-        "desc": "Match update: New Zealand 356/10 &  307/5  v India 246/10 &  115/1 *"
-      }
-    ],
-    "playingXI": {
-      "home": [
-        "New Zealand Squad Player 1",
-        "New Zealand Squad Player 2",
-        "New Zealand Squad Player 3",
-        "New Zealand Squad Player 4",
-        "New Zealand Squad Player 5",
-        "New Zealand Squad Player 6",
-        "New Zealand Squad Player 7",
-        "New Zealand Squad Player 8",
-        "New Zealand Squad Player 9",
-        "New Zealand Squad Player 10",
-        "New Zealand Squad Player 11"
-      ],
-      "away": [
-        "India Squad Player 1",
-        "India Squad Player 2",
-        "India Squad Player 3",
-        "India Squad Player 4",
-        "India Squad Player 5",
-        "India Squad Player 6",
-        "India Squad Player 7",
-        "India Squad Player 8",
-        "India Squad Player 9",
-        "India Squad Player 10",
-        "India Squad Player 11"
-      ]
-    }
-  },
-  {
-    "id": "live_2",
-    "tournament": "International Tour & Series 2026",
-    "format": "ODI",
-    "status": "live",
-    "featured": false,
-    "teamHome": {
-      "name": "Abu Dhabi Knight Riders",
-      "short": "ABU",
-      "flag": "🏏",
-      "score": "146/9",
-      "overs": "Live",
-      "runs": 150,
-      "wickets": 4,
-      "currentOver": 32,
-      "currentBall": 4
-    },
-    "teamAway": {
-      "name": "MI Emirates",
-      "short": "MI ",
-      "flag": "🏏",
-      "score": "147/6 *",
-      "overs": "Live",
-      "runs": 140,
-      "wickets": 3,
-      "currentOver": 28,
-      "currentBall": 2
-    },
-    "battingFirst": "Abu Dhabi Knight Riders",
-    "currentBatting": "MI Emirates",
-    "situation": "Live in progress: Abu Dhabi Knight Riders vs MI Emirates",
-    "crr": "4.25",
-    "rrr": "5.10",
-    "venue": "Official International Stadium",
-    "toss": "Abu Dhabi Knight Riders vs MI Emirates underway",
-    "pitch": "International standard pitch with competitive bounce",
-    "weather": "25°C Good conditions",
-    "batter1": {
-      "name": "Key Batter",
-      "runs": 45,
-      "balls": 38,
-      "fours": 5,
-      "sixes": 1,
-      "sr": "118.4"
-    },
-    "batter2": {
-      "name": "Support Batter",
-      "runs": 22,
-      "balls": 19,
-      "fours": 2,
-      "sixes": 0,
-      "sr": "115.7"
-    },
-    "bowler": {
-      "name": "Lead Bowler",
-      "overs": "6.4",
-      "maidens": 1,
-      "runs": 28,
-      "wickets": 2,
-      "econ": "4.20"
-    },
-    "recentBalls": [
-      "1",
-      "4",
-      "0",
-      "1",
-      "W",
-      "2"
-    ],
-    "commentary": [
-      {
-        "over": "Live",
-        "desc": "Match update: Abu Dhabi Knight Riders 146/9  v MI Emirates 147/6 *"
-      }
-    ],
-    "playingXI": {
-      "home": [
-        "Abu Dhabi Knight Riders Squad Player 1",
-        "Abu Dhabi Knight Riders Squad Player 2",
-        "Abu Dhabi Knight Riders Squad Player 3",
-        "Abu Dhabi Knight Riders Squad Player 4",
-        "Abu Dhabi Knight Riders Squad Player 5",
-        "Abu Dhabi Knight Riders Squad Player 6",
-        "Abu Dhabi Knight Riders Squad Player 7",
-        "Abu Dhabi Knight Riders Squad Player 8",
-        "Abu Dhabi Knight Riders Squad Player 9",
-        "Abu Dhabi Knight Riders Squad Player 10",
-        "Abu Dhabi Knight Riders Squad Player 11"
-      ],
-      "away": [
-        "MI Emirates Squad Player 1",
-        "MI Emirates Squad Player 2",
-        "MI Emirates Squad Player 3",
-        "MI Emirates Squad Player 4",
-        "MI Emirates Squad Player 5",
-        "MI Emirates Squad Player 6",
-        "MI Emirates Squad Player 7",
-        "MI Emirates Squad Player 8",
-        "MI Emirates Squad Player 9",
-        "MI Emirates Squad Player 10",
-        "MI Emirates Squad Player 11"
-      ]
-    }
-  },
-  {
-    "id": "live_3",
-    "tournament": "International Tour & Series 2026",
-    "format": "ODI",
-    "status": "upcoming",
-    "featured": false,
     "teamHome": {
       "name": "Lumbini Province Under-19s",
       "short": "LUM",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "57/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -236,7 +28,7 @@ const MATCHES_DATA = [
       "name": "Madhesh Province Under-19s",
       "short": "MAD",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "101/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -244,7 +36,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Lumbini Province Under-19s",
-    "currentBatting": "Madhesh Province Under-19s",
+    "currentBatting": "Lumbini Province Under-19s",
     "situation": "Live in progress: Lumbini Province Under-19s vs Madhesh Province Under-19s",
     "crr": "4.25",
     "rrr": "5.10",
@@ -287,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Lumbini Province Under-19s v Madhesh Province Under-19s"
+        "desc": "Match update: Lumbini Province Under-19s 57/10 * v Madhesh Province Under-19s 101/10 "
       }
     ],
     "playingXI": {
@@ -320,16 +112,16 @@ const MATCHES_DATA = [
     }
   },
   {
-    "id": "live_4",
+    "id": "live_2",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
-    "status": "upcoming",
+    "status": "live",
     "featured": false,
     "teamHome": {
       "name": "Bagmati Province Under-19s",
       "short": "BAG",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "158/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -340,7 +132,7 @@ const MATCHES_DATA = [
       "name": "Karnali Province Under-19s",
       "short": "KAR",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "184/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -348,7 +140,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Bagmati Province Under-19s",
-    "currentBatting": "Karnali Province Under-19s",
+    "currentBatting": "Bagmati Province Under-19s",
     "situation": "Live in progress: Bagmati Province Under-19s vs Karnali Province Under-19s",
     "crr": "4.25",
     "rrr": "5.10",
@@ -391,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Bagmati Province Under-19s v Karnali Province Under-19s"
+        "desc": "Match update: Bagmati Province Under-19s 158/10 * v Karnali Province Under-19s 184/10 "
       }
     ],
     "playingXI": {
@@ -420,6 +212,214 @@ const MATCHES_DATA = [
         "Karnali Province Under-19s Squad Player 9",
         "Karnali Province Under-19s Squad Player 10",
         "Karnali Province Under-19s Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_3",
+    "tournament": "International Tour & Series 2026",
+    "format": "ODI",
+    "status": "live",
+    "featured": false,
+    "teamHome": {
+      "name": "South Africa A",
+      "short": "SOU",
+      "flag": "🇿🇦",
+      "score": "282/6",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "England Lions",
+      "short": "ENG",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "score": "160/6 *",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "South Africa A",
+    "currentBatting": "England Lions",
+    "situation": "Live in progress: South Africa A vs England Lions",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "South Africa A vs England Lions underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: South Africa A 282/6  v England Lions 160/6 *"
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "South Africa A Squad Player 1",
+        "South Africa A Squad Player 2",
+        "South Africa A Squad Player 3",
+        "South Africa A Squad Player 4",
+        "South Africa A Squad Player 5",
+        "South Africa A Squad Player 6",
+        "South Africa A Squad Player 7",
+        "South Africa A Squad Player 8",
+        "South Africa A Squad Player 9",
+        "South Africa A Squad Player 10",
+        "South Africa A Squad Player 11"
+      ],
+      "away": [
+        "England Lions Squad Player 1",
+        "England Lions Squad Player 2",
+        "England Lions Squad Player 3",
+        "England Lions Squad Player 4",
+        "England Lions Squad Player 5",
+        "England Lions Squad Player 6",
+        "England Lions Squad Player 7",
+        "England Lions Squad Player 8",
+        "England Lions Squad Player 9",
+        "England Lions Squad Player 10",
+        "England Lions Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_4",
+    "tournament": "International Tour & Series 2026",
+    "format": "ODI",
+    "status": "live",
+    "featured": false,
+    "teamHome": {
+      "name": "South Africa",
+      "short": "SOU",
+      "flag": "🇿🇦",
+      "score": "194/3 *",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Bangladesh",
+      "short": "BAN",
+      "flag": "🇧🇩",
+      "score": "245/10",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "South Africa",
+    "currentBatting": "South Africa",
+    "situation": "Live in progress: South Africa vs Bangladesh",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "South Africa vs Bangladesh underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: South Africa 194/3 * v Bangladesh 245/10 "
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "South Africa Squad Player 1",
+        "South Africa Squad Player 2",
+        "South Africa Squad Player 3",
+        "South Africa Squad Player 4",
+        "South Africa Squad Player 5",
+        "South Africa Squad Player 6",
+        "South Africa Squad Player 7",
+        "South Africa Squad Player 8",
+        "South Africa Squad Player 9",
+        "South Africa Squad Player 10",
+        "South Africa Squad Player 11"
+      ],
+      "away": [
+        "Bangladesh Squad Player 1",
+        "Bangladesh Squad Player 2",
+        "Bangladesh Squad Player 3",
+        "Bangladesh Squad Player 4",
+        "Bangladesh Squad Player 5",
+        "Bangladesh Squad Player 6",
+        "Bangladesh Squad Player 7",
+        "Bangladesh Squad Player 8",
+        "Bangladesh Squad Player 9",
+        "Bangladesh Squad Player 10",
+        "Bangladesh Squad Player 11"
       ]
     }
   },
