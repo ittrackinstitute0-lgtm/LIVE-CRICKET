@@ -17,7 +17,7 @@ const MATCHES_DATA = [
       "name": "New South Wales",
       "short": "NEW",
       "flag": "🇦🇺",
-      "score": "362/8 *",
+      "score": "405/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "Western Australia",
       "short": "WES",
       "flag": "🇦🇺",
-      "score": "In Progress",
+      "score": "228/4 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -36,7 +36,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "New South Wales",
-    "currentBatting": "New South Wales",
+    "currentBatting": "Western Australia",
     "situation": "Live in progress: New South Wales vs Western Australia",
     "crr": "4.25",
     "rrr": "5.10",
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: New South Wales 362/8 * v Western Australia"
+        "desc": "Match update: New South Wales 405/10  v Western Australia 228/4 *"
       }
     ],
     "playingXI": {
@@ -121,7 +121,7 @@ const MATCHES_DATA = [
       "name": "Victoria",
       "short": "VIC",
       "flag": "🇦🇺",
-      "score": "237/3 *",
+      "score": "379/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -132,7 +132,7 @@ const MATCHES_DATA = [
       "name": "Queensland",
       "short": "QUE",
       "flag": "🇦🇺",
-      "score": "In Progress",
+      "score": "98/6 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -140,7 +140,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Victoria",
-    "currentBatting": "Victoria",
+    "currentBatting": "Queensland",
     "situation": "Live in progress: Victoria vs Queensland",
     "crr": "4.25",
     "rrr": "5.10",
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Victoria 237/3 * v Queensland"
+        "desc": "Match update: Victoria 379/10  v Queensland 98/6 *"
       }
     ],
     "playingXI": {
@@ -225,7 +225,7 @@ const MATCHES_DATA = [
       "name": "South Australia",
       "short": "SOU",
       "flag": "🇦🇺",
-      "score": "254/9 *",
+      "score": "281/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -236,7 +236,7 @@ const MATCHES_DATA = [
       "name": "Tasmania",
       "short": "TAS",
       "flag": "🇦🇺",
-      "score": "In Progress",
+      "score": "192/6 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -244,7 +244,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "South Australia",
-    "currentBatting": "South Australia",
+    "currentBatting": "Tasmania",
     "situation": "Live in progress: South Australia vs Tasmania",
     "crr": "4.25",
     "rrr": "5.10",
@@ -287,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: South Australia 254/9 * v Tasmania"
+        "desc": "Match update: South Australia 281/10  v Tasmania 192/6 *"
       }
     ],
     "playingXI": {
@@ -340,7 +340,7 @@ const MATCHES_DATA = [
       "name": "Abbottabad Region",
       "short": "ABB",
       "flag": "🏏",
-      "score": "31 *",
+      "score": "42 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -391,7 +391,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Peshawar Region Whites v Abbottabad Region 31 *"
+        "desc": "Match update: Peshawar Region Whites v Abbottabad Region 42 *"
       }
     ],
     "playingXI": {
