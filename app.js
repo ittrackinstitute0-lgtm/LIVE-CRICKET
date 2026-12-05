@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "Western Australia",
       "short": "WES",
       "flag": "🇦🇺",
-      "score": "228/4 *",
+      "score": "261/6 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: New South Wales 405/10  v Western Australia 228/4 *"
+        "desc": "Match update: New South Wales 405/10  v Western Australia 261/6 *"
       }
     ],
     "playingXI": {
@@ -132,7 +132,7 @@ const MATCHES_DATA = [
       "name": "Queensland",
       "short": "QUE",
       "flag": "🇦🇺",
-      "score": "98/6 *",
+      "score": "127/7 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Victoria 379/10  v Queensland 98/6 *"
+        "desc": "Match update: Victoria 379/10  v Queensland 127/7 *"
       }
     ],
     "playingXI": {
@@ -236,7 +236,7 @@ const MATCHES_DATA = [
       "name": "Tasmania",
       "short": "TAS",
       "flag": "🇦🇺",
-      "score": "192/6 *",
+      "score": "196/7 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -287,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: South Australia 281/10  v Tasmania 192/6 *"
+        "desc": "Match update: South Australia 281/10  v Tasmania 196/7 *"
       }
     ],
     "playingXI": {
@@ -326,10 +326,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Peshawar Region Whites",
-      "short": "PES",
+      "name": "Burgher Recreation Club",
+      "short": "BUR",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "9 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -337,23 +337,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Abbottabad Region",
-      "short": "ABB",
+      "name": "Police Sports Club",
+      "short": "POL",
       "flag": "🏏",
-      "score": "42 *",
+      "score": "196/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Peshawar Region Whites",
-    "currentBatting": "Abbottabad Region",
-    "situation": "Live in progress: Peshawar Region Whites vs Abbottabad Region",
+    "battingFirst": "Burgher Recreation Club",
+    "currentBatting": "Burgher Recreation Club",
+    "situation": "Live in progress: Burgher Recreation Club vs Police Sports Club",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Peshawar Region Whites vs Abbottabad Region underway",
+    "toss": "Burgher Recreation Club vs Police Sports Club underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -391,35 +391,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Peshawar Region Whites v Abbottabad Region 42 *"
+        "desc": "Match update: Burgher Recreation Club 9 * v Police Sports Club 196/10 "
       }
     ],
     "playingXI": {
       "home": [
-        "Peshawar Region Whites Squad Player 1",
-        "Peshawar Region Whites Squad Player 2",
-        "Peshawar Region Whites Squad Player 3",
-        "Peshawar Region Whites Squad Player 4",
-        "Peshawar Region Whites Squad Player 5",
-        "Peshawar Region Whites Squad Player 6",
-        "Peshawar Region Whites Squad Player 7",
-        "Peshawar Region Whites Squad Player 8",
-        "Peshawar Region Whites Squad Player 9",
-        "Peshawar Region Whites Squad Player 10",
-        "Peshawar Region Whites Squad Player 11"
+        "Burgher Recreation Club Squad Player 1",
+        "Burgher Recreation Club Squad Player 2",
+        "Burgher Recreation Club Squad Player 3",
+        "Burgher Recreation Club Squad Player 4",
+        "Burgher Recreation Club Squad Player 5",
+        "Burgher Recreation Club Squad Player 6",
+        "Burgher Recreation Club Squad Player 7",
+        "Burgher Recreation Club Squad Player 8",
+        "Burgher Recreation Club Squad Player 9",
+        "Burgher Recreation Club Squad Player 10",
+        "Burgher Recreation Club Squad Player 11"
       ],
       "away": [
-        "Abbottabad Region Squad Player 1",
-        "Abbottabad Region Squad Player 2",
-        "Abbottabad Region Squad Player 3",
-        "Abbottabad Region Squad Player 4",
-        "Abbottabad Region Squad Player 5",
-        "Abbottabad Region Squad Player 6",
-        "Abbottabad Region Squad Player 7",
-        "Abbottabad Region Squad Player 8",
-        "Abbottabad Region Squad Player 9",
-        "Abbottabad Region Squad Player 10",
-        "Abbottabad Region Squad Player 11"
+        "Police Sports Club Squad Player 1",
+        "Police Sports Club Squad Player 2",
+        "Police Sports Club Squad Player 3",
+        "Police Sports Club Squad Player 4",
+        "Police Sports Club Squad Player 5",
+        "Police Sports Club Squad Player 6",
+        "Police Sports Club Squad Player 7",
+        "Police Sports Club Squad Player 8",
+        "Police Sports Club Squad Player 9",
+        "Police Sports Club Squad Player 10",
+        "Police Sports Club Squad Player 11"
       ]
     }
   },
