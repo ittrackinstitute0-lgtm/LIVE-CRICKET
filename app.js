@@ -17,7 +17,7 @@ const MATCHES_DATA = [
       "name": "New South Wales",
       "short": "NEW",
       "flag": "🇦🇺",
-      "score": "64/4 &  405/10 *",
+      "score": "92/7 &  405/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: New South Wales 64/4 &  405/10 * v Western Australia 451/10 "
+        "desc": "Match update: New South Wales 92/7 &  405/10 * v Western Australia 451/10 "
       }
     ],
     "playingXI": {
@@ -121,7 +121,7 @@ const MATCHES_DATA = [
       "name": "South Australia",
       "short": "SOU",
       "flag": "🇦🇺",
-      "score": "256/10 &  281/10",
+      "score": "281/10 &  256/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: South Australia 256/10 &  281/10  v Tasmania 0/1 &  221/10 *"
+        "desc": "Match update: South Australia 281/10 &  256/10  v Tasmania 0/1 &  221/10 *"
       }
     ],
     "playingXI": {
@@ -326,10 +326,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Colts Cricket Club",
-      "short": "COL",
+      "name": "Kurunegala Youth Cricket Club",
+      "short": "KUR",
       "flag": "🏏",
-      "score": "308/10",
+      "score": "264/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -337,23 +337,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Nugegoda Sports Welfare Club",
-      "short": "NUG",
+      "name": "Nondescripts Cricket Club",
+      "short": "NON",
       "flag": "🏏",
-      "score": "108/10 &  179/10 *",
+      "score": "272/5 &  233/10 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Colts Cricket Club",
-    "currentBatting": "Nugegoda Sports Welfare Club",
-    "situation": "Live in progress: Colts Cricket Club vs Nugegoda Sports Welfare Club",
+    "battingFirst": "Kurunegala Youth Cricket Club",
+    "currentBatting": "Nondescripts Cricket Club",
+    "situation": "Live in progress: Kurunegala Youth Cricket Club vs Nondescripts Cricket Club",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Colts Cricket Club vs Nugegoda Sports Welfare Club underway",
+    "toss": "Kurunegala Youth Cricket Club vs Nondescripts Cricket Club underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -391,35 +391,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Colts Cricket Club 308/10  v Nugegoda Sports Welfare Club 108/10 &  179/10 *"
+        "desc": "Match update: Kurunegala Youth Cricket Club 264/10  v Nondescripts Cricket Club 272/5 &  233/10 *"
       }
     ],
     "playingXI": {
       "home": [
-        "Colts Cricket Club Squad Player 1",
-        "Colts Cricket Club Squad Player 2",
-        "Colts Cricket Club Squad Player 3",
-        "Colts Cricket Club Squad Player 4",
-        "Colts Cricket Club Squad Player 5",
-        "Colts Cricket Club Squad Player 6",
-        "Colts Cricket Club Squad Player 7",
-        "Colts Cricket Club Squad Player 8",
-        "Colts Cricket Club Squad Player 9",
-        "Colts Cricket Club Squad Player 10",
-        "Colts Cricket Club Squad Player 11"
+        "Kurunegala Youth Cricket Club Squad Player 1",
+        "Kurunegala Youth Cricket Club Squad Player 2",
+        "Kurunegala Youth Cricket Club Squad Player 3",
+        "Kurunegala Youth Cricket Club Squad Player 4",
+        "Kurunegala Youth Cricket Club Squad Player 5",
+        "Kurunegala Youth Cricket Club Squad Player 6",
+        "Kurunegala Youth Cricket Club Squad Player 7",
+        "Kurunegala Youth Cricket Club Squad Player 8",
+        "Kurunegala Youth Cricket Club Squad Player 9",
+        "Kurunegala Youth Cricket Club Squad Player 10",
+        "Kurunegala Youth Cricket Club Squad Player 11"
       ],
       "away": [
-        "Nugegoda Sports Welfare Club Squad Player 1",
-        "Nugegoda Sports Welfare Club Squad Player 2",
-        "Nugegoda Sports Welfare Club Squad Player 3",
-        "Nugegoda Sports Welfare Club Squad Player 4",
-        "Nugegoda Sports Welfare Club Squad Player 5",
-        "Nugegoda Sports Welfare Club Squad Player 6",
-        "Nugegoda Sports Welfare Club Squad Player 7",
-        "Nugegoda Sports Welfare Club Squad Player 8",
-        "Nugegoda Sports Welfare Club Squad Player 9",
-        "Nugegoda Sports Welfare Club Squad Player 10",
-        "Nugegoda Sports Welfare Club Squad Player 11"
+        "Nondescripts Cricket Club Squad Player 1",
+        "Nondescripts Cricket Club Squad Player 2",
+        "Nondescripts Cricket Club Squad Player 3",
+        "Nondescripts Cricket Club Squad Player 4",
+        "Nondescripts Cricket Club Squad Player 5",
+        "Nondescripts Cricket Club Squad Player 6",
+        "Nondescripts Cricket Club Squad Player 7",
+        "Nondescripts Cricket Club Squad Player 8",
+        "Nondescripts Cricket Club Squad Player 9",
+        "Nondescripts Cricket Club Squad Player 10",
+        "Nondescripts Cricket Club Squad Player 11"
       ]
     }
   },
