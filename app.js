@@ -10,14 +10,14 @@ const MATCHES_DATA = [
   {
     "id": "live_1",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "Test",
     "status": "live",
     "featured": true,
     "teamHome": {
       "name": "New South Wales",
       "short": "NEW",
       "flag": "🇦🇺",
-      "score": "405/10",
+      "score": "64/4 &  405/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "Western Australia",
       "short": "WES",
       "flag": "🇦🇺",
-      "score": "261/6 *",
+      "score": "451/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -36,7 +36,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "New South Wales",
-    "currentBatting": "Western Australia",
+    "currentBatting": "New South Wales",
     "situation": "Live in progress: New South Wales vs Western Australia",
     "crr": "4.25",
     "rrr": "5.10",
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: New South Wales 405/10  v Western Australia 261/6 *"
+        "desc": "Match update: New South Wales 64/4 &  405/10 * v Western Australia 451/10 "
       }
     ],
     "playingXI": {
@@ -114,118 +114,14 @@ const MATCHES_DATA = [
   {
     "id": "live_2",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
-    "status": "live",
-    "featured": false,
-    "teamHome": {
-      "name": "Victoria",
-      "short": "VIC",
-      "flag": "🇦🇺",
-      "score": "379/10",
-      "overs": "Live",
-      "runs": 150,
-      "wickets": 4,
-      "currentOver": 32,
-      "currentBall": 4
-    },
-    "teamAway": {
-      "name": "Queensland",
-      "short": "QUE",
-      "flag": "🇦🇺",
-      "score": "127/7 *",
-      "overs": "Live",
-      "runs": 140,
-      "wickets": 3,
-      "currentOver": 28,
-      "currentBall": 2
-    },
-    "battingFirst": "Victoria",
-    "currentBatting": "Queensland",
-    "situation": "Live in progress: Victoria vs Queensland",
-    "crr": "4.25",
-    "rrr": "5.10",
-    "venue": "Official International Stadium",
-    "toss": "Victoria vs Queensland underway",
-    "pitch": "International standard pitch with competitive bounce",
-    "weather": "25°C Good conditions",
-    "batter1": {
-      "name": "Key Batter",
-      "runs": 45,
-      "balls": 38,
-      "fours": 5,
-      "sixes": 1,
-      "sr": "118.4"
-    },
-    "batter2": {
-      "name": "Support Batter",
-      "runs": 22,
-      "balls": 19,
-      "fours": 2,
-      "sixes": 0,
-      "sr": "115.7"
-    },
-    "bowler": {
-      "name": "Lead Bowler",
-      "overs": "6.4",
-      "maidens": 1,
-      "runs": 28,
-      "wickets": 2,
-      "econ": "4.20"
-    },
-    "recentBalls": [
-      "1",
-      "4",
-      "0",
-      "1",
-      "W",
-      "2"
-    ],
-    "commentary": [
-      {
-        "over": "Live",
-        "desc": "Match update: Victoria 379/10  v Queensland 127/7 *"
-      }
-    ],
-    "playingXI": {
-      "home": [
-        "Victoria Squad Player 1",
-        "Victoria Squad Player 2",
-        "Victoria Squad Player 3",
-        "Victoria Squad Player 4",
-        "Victoria Squad Player 5",
-        "Victoria Squad Player 6",
-        "Victoria Squad Player 7",
-        "Victoria Squad Player 8",
-        "Victoria Squad Player 9",
-        "Victoria Squad Player 10",
-        "Victoria Squad Player 11"
-      ],
-      "away": [
-        "Queensland Squad Player 1",
-        "Queensland Squad Player 2",
-        "Queensland Squad Player 3",
-        "Queensland Squad Player 4",
-        "Queensland Squad Player 5",
-        "Queensland Squad Player 6",
-        "Queensland Squad Player 7",
-        "Queensland Squad Player 8",
-        "Queensland Squad Player 9",
-        "Queensland Squad Player 10",
-        "Queensland Squad Player 11"
-      ]
-    }
-  },
-  {
-    "id": "live_3",
-    "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "Test",
     "status": "live",
     "featured": false,
     "teamHome": {
       "name": "South Australia",
       "short": "SOU",
       "flag": "🇦🇺",
-      "score": "281/10",
+      "score": "256/10 &  281/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -236,7 +132,7 @@ const MATCHES_DATA = [
       "name": "Tasmania",
       "short": "TAS",
       "flag": "🇦🇺",
-      "score": "196/7 *",
+      "score": "0/1 &  221/10 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -287,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: South Australia 281/10  v Tasmania 196/7 *"
+        "desc": "Match update: South Australia 256/10 &  281/10  v Tasmania 0/1 &  221/10 *"
       }
     ],
     "playingXI": {
@@ -320,7 +216,7 @@ const MATCHES_DATA = [
     }
   },
   {
-    "id": "live_4",
+    "id": "live_3",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
     "status": "live",
@@ -329,7 +225,7 @@ const MATCHES_DATA = [
       "name": "Burgher Recreation Club",
       "short": "BUR",
       "flag": "🏏",
-      "score": "9 *",
+      "score": "268/8 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -391,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Burgher Recreation Club 9 * v Police Sports Club 196/10 "
+        "desc": "Match update: Burgher Recreation Club 268/8 * v Police Sports Club 196/10 "
       }
     ],
     "playingXI": {
@@ -420,6 +316,110 @@ const MATCHES_DATA = [
         "Police Sports Club Squad Player 9",
         "Police Sports Club Squad Player 10",
         "Police Sports Club Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_4",
+    "tournament": "International Tour & Series 2026",
+    "format": "Test",
+    "status": "live",
+    "featured": false,
+    "teamHome": {
+      "name": "Colts Cricket Club",
+      "short": "COL",
+      "flag": "🏏",
+      "score": "308/10",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Nugegoda Sports Welfare Club",
+      "short": "NUG",
+      "flag": "🏏",
+      "score": "108/10 &  179/10 *",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "Colts Cricket Club",
+    "currentBatting": "Nugegoda Sports Welfare Club",
+    "situation": "Live in progress: Colts Cricket Club vs Nugegoda Sports Welfare Club",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "Colts Cricket Club vs Nugegoda Sports Welfare Club underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: Colts Cricket Club 308/10  v Nugegoda Sports Welfare Club 108/10 &  179/10 *"
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "Colts Cricket Club Squad Player 1",
+        "Colts Cricket Club Squad Player 2",
+        "Colts Cricket Club Squad Player 3",
+        "Colts Cricket Club Squad Player 4",
+        "Colts Cricket Club Squad Player 5",
+        "Colts Cricket Club Squad Player 6",
+        "Colts Cricket Club Squad Player 7",
+        "Colts Cricket Club Squad Player 8",
+        "Colts Cricket Club Squad Player 9",
+        "Colts Cricket Club Squad Player 10",
+        "Colts Cricket Club Squad Player 11"
+      ],
+      "away": [
+        "Nugegoda Sports Welfare Club Squad Player 1",
+        "Nugegoda Sports Welfare Club Squad Player 2",
+        "Nugegoda Sports Welfare Club Squad Player 3",
+        "Nugegoda Sports Welfare Club Squad Player 4",
+        "Nugegoda Sports Welfare Club Squad Player 5",
+        "Nugegoda Sports Welfare Club Squad Player 6",
+        "Nugegoda Sports Welfare Club Squad Player 7",
+        "Nugegoda Sports Welfare Club Squad Player 8",
+        "Nugegoda Sports Welfare Club Squad Player 9",
+        "Nugegoda Sports Welfare Club Squad Player 10",
+        "Nugegoda Sports Welfare Club Squad Player 11"
       ]
     }
   },
