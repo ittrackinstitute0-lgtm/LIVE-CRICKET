@@ -10,14 +10,14 @@ const MATCHES_DATA = [
   {
     "id": "live_1",
     "tournament": "International Tour & Series 2026",
-    "format": "Test",
+    "format": "ODI",
     "status": "live",
     "featured": true,
     "teamHome": {
-      "name": "Burgher Recreation Club",
-      "short": "BUR",
+      "name": "Kuwait",
+      "short": "KUW",
       "flag": "🏏",
-      "score": "278/10",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -25,23 +25,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Police Sports Club",
-      "short": "POL",
+      "name": "Jersey",
+      "short": "JER",
       "flag": "🏏",
-      "score": "196/10 &  175/3 *",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Burgher Recreation Club",
-    "currentBatting": "Police Sports Club",
-    "situation": "Live in progress: Burgher Recreation Club vs Police Sports Club",
+    "battingFirst": "Kuwait",
+    "currentBatting": "Jersey",
+    "situation": "Live in progress: Kuwait vs Jersey",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Burgher Recreation Club vs Police Sports Club underway",
+    "toss": "Kuwait vs Jersey underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -79,49 +79,49 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Burgher Recreation Club 278/10  v Police Sports Club 196/10 &  175/3 *"
+        "desc": "Match update: Kuwait v Jersey"
       }
     ],
     "playingXI": {
       "home": [
-        "Burgher Recreation Club Squad Player 1",
-        "Burgher Recreation Club Squad Player 2",
-        "Burgher Recreation Club Squad Player 3",
-        "Burgher Recreation Club Squad Player 4",
-        "Burgher Recreation Club Squad Player 5",
-        "Burgher Recreation Club Squad Player 6",
-        "Burgher Recreation Club Squad Player 7",
-        "Burgher Recreation Club Squad Player 8",
-        "Burgher Recreation Club Squad Player 9",
-        "Burgher Recreation Club Squad Player 10",
-        "Burgher Recreation Club Squad Player 11"
+        "Kuwait Squad Player 1",
+        "Kuwait Squad Player 2",
+        "Kuwait Squad Player 3",
+        "Kuwait Squad Player 4",
+        "Kuwait Squad Player 5",
+        "Kuwait Squad Player 6",
+        "Kuwait Squad Player 7",
+        "Kuwait Squad Player 8",
+        "Kuwait Squad Player 9",
+        "Kuwait Squad Player 10",
+        "Kuwait Squad Player 11"
       ],
       "away": [
-        "Police Sports Club Squad Player 1",
-        "Police Sports Club Squad Player 2",
-        "Police Sports Club Squad Player 3",
-        "Police Sports Club Squad Player 4",
-        "Police Sports Club Squad Player 5",
-        "Police Sports Club Squad Player 6",
-        "Police Sports Club Squad Player 7",
-        "Police Sports Club Squad Player 8",
-        "Police Sports Club Squad Player 9",
-        "Police Sports Club Squad Player 10",
-        "Police Sports Club Squad Player 11"
+        "Jersey Squad Player 1",
+        "Jersey Squad Player 2",
+        "Jersey Squad Player 3",
+        "Jersey Squad Player 4",
+        "Jersey Squad Player 5",
+        "Jersey Squad Player 6",
+        "Jersey Squad Player 7",
+        "Jersey Squad Player 8",
+        "Jersey Squad Player 9",
+        "Jersey Squad Player 10",
+        "Jersey Squad Player 11"
       ]
     }
   },
   {
     "id": "live_2",
     "tournament": "International Tour & Series 2026",
-    "format": "Test",
+    "format": "ODI",
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Kurunegala Youth Cricket Club",
-      "short": "KUR",
+      "name": "Canada",
+      "short": "CAN",
       "flag": "🏏",
-      "score": "178/9 &  264/10 *",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -129,23 +129,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Nondescripts Cricket Club",
-      "short": "NON",
+      "name": "United Arab Emirates",
+      "short": "UNI",
       "flag": "🏏",
-      "score": "233/10 &  335/8",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Kurunegala Youth Cricket Club",
-    "currentBatting": "Kurunegala Youth Cricket Club",
-    "situation": "Live in progress: Kurunegala Youth Cricket Club vs Nondescripts Cricket Club",
+    "battingFirst": "Canada",
+    "currentBatting": "United Arab Emirates",
+    "situation": "Live in progress: Canada vs United Arab Emirates",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Kurunegala Youth Cricket Club vs Nondescripts Cricket Club underway",
+    "toss": "Canada vs United Arab Emirates underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -183,35 +183,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Kurunegala Youth Cricket Club 178/9 &  264/10 * v Nondescripts Cricket Club 233/10 &  335/8 "
+        "desc": "Match update: Canada v United Arab Emirates"
       }
     ],
     "playingXI": {
       "home": [
-        "Kurunegala Youth Cricket Club Squad Player 1",
-        "Kurunegala Youth Cricket Club Squad Player 2",
-        "Kurunegala Youth Cricket Club Squad Player 3",
-        "Kurunegala Youth Cricket Club Squad Player 4",
-        "Kurunegala Youth Cricket Club Squad Player 5",
-        "Kurunegala Youth Cricket Club Squad Player 6",
-        "Kurunegala Youth Cricket Club Squad Player 7",
-        "Kurunegala Youth Cricket Club Squad Player 8",
-        "Kurunegala Youth Cricket Club Squad Player 9",
-        "Kurunegala Youth Cricket Club Squad Player 10",
-        "Kurunegala Youth Cricket Club Squad Player 11"
+        "Canada Squad Player 1",
+        "Canada Squad Player 2",
+        "Canada Squad Player 3",
+        "Canada Squad Player 4",
+        "Canada Squad Player 5",
+        "Canada Squad Player 6",
+        "Canada Squad Player 7",
+        "Canada Squad Player 8",
+        "Canada Squad Player 9",
+        "Canada Squad Player 10",
+        "Canada Squad Player 11"
       ],
       "away": [
-        "Nondescripts Cricket Club Squad Player 1",
-        "Nondescripts Cricket Club Squad Player 2",
-        "Nondescripts Cricket Club Squad Player 3",
-        "Nondescripts Cricket Club Squad Player 4",
-        "Nondescripts Cricket Club Squad Player 5",
-        "Nondescripts Cricket Club Squad Player 6",
-        "Nondescripts Cricket Club Squad Player 7",
-        "Nondescripts Cricket Club Squad Player 8",
-        "Nondescripts Cricket Club Squad Player 9",
-        "Nondescripts Cricket Club Squad Player 10",
-        "Nondescripts Cricket Club Squad Player 11"
+        "United Arab Emirates Squad Player 1",
+        "United Arab Emirates Squad Player 2",
+        "United Arab Emirates Squad Player 3",
+        "United Arab Emirates Squad Player 4",
+        "United Arab Emirates Squad Player 5",
+        "United Arab Emirates Squad Player 6",
+        "United Arab Emirates Squad Player 7",
+        "United Arab Emirates Squad Player 8",
+        "United Arab Emirates Squad Player 9",
+        "United Arab Emirates Squad Player 10",
+        "United Arab Emirates Squad Player 11"
       ]
     }
   },
@@ -219,13 +219,13 @@ const MATCHES_DATA = [
     "id": "live_3",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
-    "status": "live",
+    "status": "upcoming",
     "featured": false,
     "teamHome": {
-      "name": "Bloomfield Cricket and Athletic Club",
-      "short": "BLO",
+      "name": "Sudur Paschim Province Under-19s",
+      "short": "SUD",
       "flag": "🏏",
-      "score": "462/10",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -233,23 +233,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Colombo Cricket Club",
-      "short": "COL",
+      "name": "Bagmati Province Under-19s",
+      "short": "BAG",
       "flag": "🏏",
-      "score": "304/5 *",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Bloomfield Cricket and Athletic Club",
-    "currentBatting": "Colombo Cricket Club",
-    "situation": "Live in progress: Bloomfield Cricket and Athletic Club vs Colombo Cricket Club",
+    "battingFirst": "Sudur Paschim Province Under-19s",
+    "currentBatting": "Bagmati Province Under-19s",
+    "situation": "Live in progress: Sudur Paschim Province Under-19s vs Bagmati Province Under-19s",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Bloomfield Cricket and Athletic Club vs Colombo Cricket Club underway",
+    "toss": "Sudur Paschim Province Under-19s vs Bagmati Province Under-19s underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -287,49 +287,49 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Bloomfield Cricket and Athletic Club 462/10  v Colombo Cricket Club 304/5 *"
+        "desc": "Match update: Sudur Paschim Province Under-19s v Bagmati Province Under-19s"
       }
     ],
     "playingXI": {
       "home": [
-        "Bloomfield Cricket and Athletic Club Squad Player 1",
-        "Bloomfield Cricket and Athletic Club Squad Player 2",
-        "Bloomfield Cricket and Athletic Club Squad Player 3",
-        "Bloomfield Cricket and Athletic Club Squad Player 4",
-        "Bloomfield Cricket and Athletic Club Squad Player 5",
-        "Bloomfield Cricket and Athletic Club Squad Player 6",
-        "Bloomfield Cricket and Athletic Club Squad Player 7",
-        "Bloomfield Cricket and Athletic Club Squad Player 8",
-        "Bloomfield Cricket and Athletic Club Squad Player 9",
-        "Bloomfield Cricket and Athletic Club Squad Player 10",
-        "Bloomfield Cricket and Athletic Club Squad Player 11"
+        "Sudur Paschim Province Under-19s Squad Player 1",
+        "Sudur Paschim Province Under-19s Squad Player 2",
+        "Sudur Paschim Province Under-19s Squad Player 3",
+        "Sudur Paschim Province Under-19s Squad Player 4",
+        "Sudur Paschim Province Under-19s Squad Player 5",
+        "Sudur Paschim Province Under-19s Squad Player 6",
+        "Sudur Paschim Province Under-19s Squad Player 7",
+        "Sudur Paschim Province Under-19s Squad Player 8",
+        "Sudur Paschim Province Under-19s Squad Player 9",
+        "Sudur Paschim Province Under-19s Squad Player 10",
+        "Sudur Paschim Province Under-19s Squad Player 11"
       ],
       "away": [
-        "Colombo Cricket Club Squad Player 1",
-        "Colombo Cricket Club Squad Player 2",
-        "Colombo Cricket Club Squad Player 3",
-        "Colombo Cricket Club Squad Player 4",
-        "Colombo Cricket Club Squad Player 5",
-        "Colombo Cricket Club Squad Player 6",
-        "Colombo Cricket Club Squad Player 7",
-        "Colombo Cricket Club Squad Player 8",
-        "Colombo Cricket Club Squad Player 9",
-        "Colombo Cricket Club Squad Player 10",
-        "Colombo Cricket Club Squad Player 11"
+        "Bagmati Province Under-19s Squad Player 1",
+        "Bagmati Province Under-19s Squad Player 2",
+        "Bagmati Province Under-19s Squad Player 3",
+        "Bagmati Province Under-19s Squad Player 4",
+        "Bagmati Province Under-19s Squad Player 5",
+        "Bagmati Province Under-19s Squad Player 6",
+        "Bagmati Province Under-19s Squad Player 7",
+        "Bagmati Province Under-19s Squad Player 8",
+        "Bagmati Province Under-19s Squad Player 9",
+        "Bagmati Province Under-19s Squad Player 10",
+        "Bagmati Province Under-19s Squad Player 11"
       ]
     }
   },
   {
     "id": "live_4",
     "tournament": "International Tour & Series 2026",
-    "format": "Test",
-    "status": "live",
+    "format": "ODI",
+    "status": "upcoming",
     "featured": false,
     "teamHome": {
-      "name": "Moors Sports Club",
-      "short": "MOO",
+      "name": "Karnali Province Under-19s",
+      "short": "KAR",
       "flag": "🏏",
-      "score": "298/10 &  352/4",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -337,23 +337,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Panadura Sports Club",
-      "short": "PAN",
+      "name": "Madhesh Province Under-19s",
+      "short": "MAD",
       "flag": "🏏",
-      "score": "80/7 &  269/10 *",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Moors Sports Club",
-    "currentBatting": "Panadura Sports Club",
-    "situation": "Live in progress: Moors Sports Club vs Panadura Sports Club",
+    "battingFirst": "Karnali Province Under-19s",
+    "currentBatting": "Madhesh Province Under-19s",
+    "situation": "Live in progress: Karnali Province Under-19s vs Madhesh Province Under-19s",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Moors Sports Club vs Panadura Sports Club underway",
+    "toss": "Karnali Province Under-19s vs Madhesh Province Under-19s underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -391,35 +391,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Moors Sports Club 298/10 &  352/4  v Panadura Sports Club 80/7 &  269/10 *"
+        "desc": "Match update: Karnali Province Under-19s v Madhesh Province Under-19s"
       }
     ],
     "playingXI": {
       "home": [
-        "Moors Sports Club Squad Player 1",
-        "Moors Sports Club Squad Player 2",
-        "Moors Sports Club Squad Player 3",
-        "Moors Sports Club Squad Player 4",
-        "Moors Sports Club Squad Player 5",
-        "Moors Sports Club Squad Player 6",
-        "Moors Sports Club Squad Player 7",
-        "Moors Sports Club Squad Player 8",
-        "Moors Sports Club Squad Player 9",
-        "Moors Sports Club Squad Player 10",
-        "Moors Sports Club Squad Player 11"
+        "Karnali Province Under-19s Squad Player 1",
+        "Karnali Province Under-19s Squad Player 2",
+        "Karnali Province Under-19s Squad Player 3",
+        "Karnali Province Under-19s Squad Player 4",
+        "Karnali Province Under-19s Squad Player 5",
+        "Karnali Province Under-19s Squad Player 6",
+        "Karnali Province Under-19s Squad Player 7",
+        "Karnali Province Under-19s Squad Player 8",
+        "Karnali Province Under-19s Squad Player 9",
+        "Karnali Province Under-19s Squad Player 10",
+        "Karnali Province Under-19s Squad Player 11"
       ],
       "away": [
-        "Panadura Sports Club Squad Player 1",
-        "Panadura Sports Club Squad Player 2",
-        "Panadura Sports Club Squad Player 3",
-        "Panadura Sports Club Squad Player 4",
-        "Panadura Sports Club Squad Player 5",
-        "Panadura Sports Club Squad Player 6",
-        "Panadura Sports Club Squad Player 7",
-        "Panadura Sports Club Squad Player 8",
-        "Panadura Sports Club Squad Player 9",
-        "Panadura Sports Club Squad Player 10",
-        "Panadura Sports Club Squad Player 11"
+        "Madhesh Province Under-19s Squad Player 1",
+        "Madhesh Province Under-19s Squad Player 2",
+        "Madhesh Province Under-19s Squad Player 3",
+        "Madhesh Province Under-19s Squad Player 4",
+        "Madhesh Province Under-19s Squad Player 5",
+        "Madhesh Province Under-19s Squad Player 6",
+        "Madhesh Province Under-19s Squad Player 7",
+        "Madhesh Province Under-19s Squad Player 8",
+        "Madhesh Province Under-19s Squad Player 9",
+        "Madhesh Province Under-19s Squad Player 10",
+        "Madhesh Province Under-19s Squad Player 11"
       ]
     }
   },
