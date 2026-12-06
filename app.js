@@ -17,7 +17,7 @@ const MATCHES_DATA = [
       "name": "New South Wales",
       "short": "NEW",
       "flag": "🇦🇺",
-      "score": "92/7 &  405/10 *",
+      "score": "405/10 &  136/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "Western Australia",
       "short": "WES",
       "flag": "🇦🇺",
-      "score": "451/10",
+      "score": "451/10 &  91/1 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -36,7 +36,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "New South Wales",
-    "currentBatting": "New South Wales",
+    "currentBatting": "Western Australia",
     "situation": "Live in progress: New South Wales vs Western Australia",
     "crr": "4.25",
     "rrr": "5.10",
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: New South Wales 92/7 &  405/10 * v Western Australia 451/10 "
+        "desc": "Match update: New South Wales 405/10 &  136/10  v Western Australia 451/10 &  91/1 *"
       }
     ],
     "playingXI": {
@@ -121,7 +121,7 @@ const MATCHES_DATA = [
       "name": "South Australia",
       "short": "SOU",
       "flag": "🇦🇺",
-      "score": "281/10 &  256/10",
+      "score": "256/10 &  277/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -132,7 +132,7 @@ const MATCHES_DATA = [
       "name": "Tasmania",
       "short": "TAS",
       "flag": "🇦🇺",
-      "score": "0/1 &  221/10 *",
+      "score": "173/10 &  221/10 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: South Australia 281/10 &  256/10  v Tasmania 0/1 &  221/10 *"
+        "desc": "Match update: South Australia 256/10 &  277/10  v Tasmania 173/10 &  221/10 *"
       }
     ],
     "playingXI": {
@@ -218,14 +218,14 @@ const MATCHES_DATA = [
   {
     "id": "live_3",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "Test",
     "status": "live",
     "featured": false,
     "teamHome": {
       "name": "Burgher Recreation Club",
       "short": "BUR",
       "flag": "🏏",
-      "score": "268/8 *",
+      "score": "278/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -236,7 +236,7 @@ const MATCHES_DATA = [
       "name": "Police Sports Club",
       "short": "POL",
       "flag": "🏏",
-      "score": "196/10",
+      "score": "196/10 &  16 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -244,7 +244,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Burgher Recreation Club",
-    "currentBatting": "Burgher Recreation Club",
+    "currentBatting": "Police Sports Club",
     "situation": "Live in progress: Burgher Recreation Club vs Police Sports Club",
     "crr": "4.25",
     "rrr": "5.10",
@@ -287,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Burgher Recreation Club 268/8 * v Police Sports Club 196/10 "
+        "desc": "Match update: Burgher Recreation Club 278/10  v Police Sports Club 196/10 &  16 *"
       }
     ],
     "playingXI": {
@@ -329,7 +329,7 @@ const MATCHES_DATA = [
       "name": "Kurunegala Youth Cricket Club",
       "short": "KUR",
       "flag": "🏏",
-      "score": "264/10",
+      "score": "22/2 &  264/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -340,7 +340,7 @@ const MATCHES_DATA = [
       "name": "Nondescripts Cricket Club",
       "short": "NON",
       "flag": "🏏",
-      "score": "272/5 &  233/10 *",
+      "score": "335/8 &  233/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -348,7 +348,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Kurunegala Youth Cricket Club",
-    "currentBatting": "Nondescripts Cricket Club",
+    "currentBatting": "Kurunegala Youth Cricket Club",
     "situation": "Live in progress: Kurunegala Youth Cricket Club vs Nondescripts Cricket Club",
     "crr": "4.25",
     "rrr": "5.10",
@@ -391,7 +391,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Kurunegala Youth Cricket Club 264/10  v Nondescripts Cricket Club 272/5 &  233/10 *"
+        "desc": "Match update: Kurunegala Youth Cricket Club 22/2 &  264/10 * v Nondescripts Cricket Club 335/8 &  233/10 "
       }
     ],
     "playingXI": {
