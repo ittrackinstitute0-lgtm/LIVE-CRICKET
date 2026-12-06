@@ -14,214 +14,6 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": true,
     "teamHome": {
-      "name": "New South Wales",
-      "short": "NEW",
-      "flag": "🇦🇺",
-      "score": "405/10 &  136/10",
-      "overs": "Live",
-      "runs": 150,
-      "wickets": 4,
-      "currentOver": 32,
-      "currentBall": 4
-    },
-    "teamAway": {
-      "name": "Western Australia",
-      "short": "WES",
-      "flag": "🇦🇺",
-      "score": "451/10 &  91/1 *",
-      "overs": "Live",
-      "runs": 140,
-      "wickets": 3,
-      "currentOver": 28,
-      "currentBall": 2
-    },
-    "battingFirst": "New South Wales",
-    "currentBatting": "Western Australia",
-    "situation": "Live in progress: New South Wales vs Western Australia",
-    "crr": "4.25",
-    "rrr": "5.10",
-    "venue": "Official International Stadium",
-    "toss": "New South Wales vs Western Australia underway",
-    "pitch": "International standard pitch with competitive bounce",
-    "weather": "25°C Good conditions",
-    "batter1": {
-      "name": "Key Batter",
-      "runs": 45,
-      "balls": 38,
-      "fours": 5,
-      "sixes": 1,
-      "sr": "118.4"
-    },
-    "batter2": {
-      "name": "Support Batter",
-      "runs": 22,
-      "balls": 19,
-      "fours": 2,
-      "sixes": 0,
-      "sr": "115.7"
-    },
-    "bowler": {
-      "name": "Lead Bowler",
-      "overs": "6.4",
-      "maidens": 1,
-      "runs": 28,
-      "wickets": 2,
-      "econ": "4.20"
-    },
-    "recentBalls": [
-      "1",
-      "4",
-      "0",
-      "1",
-      "W",
-      "2"
-    ],
-    "commentary": [
-      {
-        "over": "Live",
-        "desc": "Match update: New South Wales 405/10 &  136/10  v Western Australia 451/10 &  91/1 *"
-      }
-    ],
-    "playingXI": {
-      "home": [
-        "New South Wales Squad Player 1",
-        "New South Wales Squad Player 2",
-        "New South Wales Squad Player 3",
-        "New South Wales Squad Player 4",
-        "New South Wales Squad Player 5",
-        "New South Wales Squad Player 6",
-        "New South Wales Squad Player 7",
-        "New South Wales Squad Player 8",
-        "New South Wales Squad Player 9",
-        "New South Wales Squad Player 10",
-        "New South Wales Squad Player 11"
-      ],
-      "away": [
-        "Western Australia Squad Player 1",
-        "Western Australia Squad Player 2",
-        "Western Australia Squad Player 3",
-        "Western Australia Squad Player 4",
-        "Western Australia Squad Player 5",
-        "Western Australia Squad Player 6",
-        "Western Australia Squad Player 7",
-        "Western Australia Squad Player 8",
-        "Western Australia Squad Player 9",
-        "Western Australia Squad Player 10",
-        "Western Australia Squad Player 11"
-      ]
-    }
-  },
-  {
-    "id": "live_2",
-    "tournament": "International Tour & Series 2026",
-    "format": "Test",
-    "status": "live",
-    "featured": false,
-    "teamHome": {
-      "name": "South Australia",
-      "short": "SOU",
-      "flag": "🇦🇺",
-      "score": "256/10 &  277/10",
-      "overs": "Live",
-      "runs": 150,
-      "wickets": 4,
-      "currentOver": 32,
-      "currentBall": 4
-    },
-    "teamAway": {
-      "name": "Tasmania",
-      "short": "TAS",
-      "flag": "🇦🇺",
-      "score": "173/10 &  221/10 *",
-      "overs": "Live",
-      "runs": 140,
-      "wickets": 3,
-      "currentOver": 28,
-      "currentBall": 2
-    },
-    "battingFirst": "South Australia",
-    "currentBatting": "Tasmania",
-    "situation": "Live in progress: South Australia vs Tasmania",
-    "crr": "4.25",
-    "rrr": "5.10",
-    "venue": "Official International Stadium",
-    "toss": "South Australia vs Tasmania underway",
-    "pitch": "International standard pitch with competitive bounce",
-    "weather": "25°C Good conditions",
-    "batter1": {
-      "name": "Key Batter",
-      "runs": 45,
-      "balls": 38,
-      "fours": 5,
-      "sixes": 1,
-      "sr": "118.4"
-    },
-    "batter2": {
-      "name": "Support Batter",
-      "runs": 22,
-      "balls": 19,
-      "fours": 2,
-      "sixes": 0,
-      "sr": "115.7"
-    },
-    "bowler": {
-      "name": "Lead Bowler",
-      "overs": "6.4",
-      "maidens": 1,
-      "runs": 28,
-      "wickets": 2,
-      "econ": "4.20"
-    },
-    "recentBalls": [
-      "1",
-      "4",
-      "0",
-      "1",
-      "W",
-      "2"
-    ],
-    "commentary": [
-      {
-        "over": "Live",
-        "desc": "Match update: South Australia 256/10 &  277/10  v Tasmania 173/10 &  221/10 *"
-      }
-    ],
-    "playingXI": {
-      "home": [
-        "South Australia Squad Player 1",
-        "South Australia Squad Player 2",
-        "South Australia Squad Player 3",
-        "South Australia Squad Player 4",
-        "South Australia Squad Player 5",
-        "South Australia Squad Player 6",
-        "South Australia Squad Player 7",
-        "South Australia Squad Player 8",
-        "South Australia Squad Player 9",
-        "South Australia Squad Player 10",
-        "South Australia Squad Player 11"
-      ],
-      "away": [
-        "Tasmania Squad Player 1",
-        "Tasmania Squad Player 2",
-        "Tasmania Squad Player 3",
-        "Tasmania Squad Player 4",
-        "Tasmania Squad Player 5",
-        "Tasmania Squad Player 6",
-        "Tasmania Squad Player 7",
-        "Tasmania Squad Player 8",
-        "Tasmania Squad Player 9",
-        "Tasmania Squad Player 10",
-        "Tasmania Squad Player 11"
-      ]
-    }
-  },
-  {
-    "id": "live_3",
-    "tournament": "International Tour & Series 2026",
-    "format": "Test",
-    "status": "live",
-    "featured": false,
-    "teamHome": {
       "name": "Burgher Recreation Club",
       "short": "BUR",
       "flag": "🏏",
@@ -236,7 +28,7 @@ const MATCHES_DATA = [
       "name": "Police Sports Club",
       "short": "POL",
       "flag": "🏏",
-      "score": "196/10 &  16 *",
+      "score": "196/10 &  175/3 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -287,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Burgher Recreation Club 278/10  v Police Sports Club 196/10 &  16 *"
+        "desc": "Match update: Burgher Recreation Club 278/10  v Police Sports Club 196/10 &  175/3 *"
       }
     ],
     "playingXI": {
@@ -320,7 +112,7 @@ const MATCHES_DATA = [
     }
   },
   {
-    "id": "live_4",
+    "id": "live_2",
     "tournament": "International Tour & Series 2026",
     "format": "Test",
     "status": "live",
@@ -329,7 +121,7 @@ const MATCHES_DATA = [
       "name": "Kurunegala Youth Cricket Club",
       "short": "KUR",
       "flag": "🏏",
-      "score": "22/2 &  264/10 *",
+      "score": "178/9 &  264/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -340,7 +132,7 @@ const MATCHES_DATA = [
       "name": "Nondescripts Cricket Club",
       "short": "NON",
       "flag": "🏏",
-      "score": "335/8 &  233/10",
+      "score": "233/10 &  335/8",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -391,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Kurunegala Youth Cricket Club 22/2 &  264/10 * v Nondescripts Cricket Club 335/8 &  233/10 "
+        "desc": "Match update: Kurunegala Youth Cricket Club 178/9 &  264/10 * v Nondescripts Cricket Club 233/10 &  335/8 "
       }
     ],
     "playingXI": {
@@ -420,6 +212,214 @@ const MATCHES_DATA = [
         "Nondescripts Cricket Club Squad Player 9",
         "Nondescripts Cricket Club Squad Player 10",
         "Nondescripts Cricket Club Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_3",
+    "tournament": "International Tour & Series 2026",
+    "format": "ODI",
+    "status": "live",
+    "featured": false,
+    "teamHome": {
+      "name": "Bloomfield Cricket and Athletic Club",
+      "short": "BLO",
+      "flag": "🏏",
+      "score": "462/10",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Colombo Cricket Club",
+      "short": "COL",
+      "flag": "🏏",
+      "score": "304/5 *",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "Bloomfield Cricket and Athletic Club",
+    "currentBatting": "Colombo Cricket Club",
+    "situation": "Live in progress: Bloomfield Cricket and Athletic Club vs Colombo Cricket Club",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "Bloomfield Cricket and Athletic Club vs Colombo Cricket Club underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: Bloomfield Cricket and Athletic Club 462/10  v Colombo Cricket Club 304/5 *"
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "Bloomfield Cricket and Athletic Club Squad Player 1",
+        "Bloomfield Cricket and Athletic Club Squad Player 2",
+        "Bloomfield Cricket and Athletic Club Squad Player 3",
+        "Bloomfield Cricket and Athletic Club Squad Player 4",
+        "Bloomfield Cricket and Athletic Club Squad Player 5",
+        "Bloomfield Cricket and Athletic Club Squad Player 6",
+        "Bloomfield Cricket and Athletic Club Squad Player 7",
+        "Bloomfield Cricket and Athletic Club Squad Player 8",
+        "Bloomfield Cricket and Athletic Club Squad Player 9",
+        "Bloomfield Cricket and Athletic Club Squad Player 10",
+        "Bloomfield Cricket and Athletic Club Squad Player 11"
+      ],
+      "away": [
+        "Colombo Cricket Club Squad Player 1",
+        "Colombo Cricket Club Squad Player 2",
+        "Colombo Cricket Club Squad Player 3",
+        "Colombo Cricket Club Squad Player 4",
+        "Colombo Cricket Club Squad Player 5",
+        "Colombo Cricket Club Squad Player 6",
+        "Colombo Cricket Club Squad Player 7",
+        "Colombo Cricket Club Squad Player 8",
+        "Colombo Cricket Club Squad Player 9",
+        "Colombo Cricket Club Squad Player 10",
+        "Colombo Cricket Club Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_4",
+    "tournament": "International Tour & Series 2026",
+    "format": "Test",
+    "status": "live",
+    "featured": false,
+    "teamHome": {
+      "name": "Moors Sports Club",
+      "short": "MOO",
+      "flag": "🏏",
+      "score": "298/10 &  352/4",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Panadura Sports Club",
+      "short": "PAN",
+      "flag": "🏏",
+      "score": "80/7 &  269/10 *",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "Moors Sports Club",
+    "currentBatting": "Panadura Sports Club",
+    "situation": "Live in progress: Moors Sports Club vs Panadura Sports Club",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "Moors Sports Club vs Panadura Sports Club underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: Moors Sports Club 298/10 &  352/4  v Panadura Sports Club 80/7 &  269/10 *"
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "Moors Sports Club Squad Player 1",
+        "Moors Sports Club Squad Player 2",
+        "Moors Sports Club Squad Player 3",
+        "Moors Sports Club Squad Player 4",
+        "Moors Sports Club Squad Player 5",
+        "Moors Sports Club Squad Player 6",
+        "Moors Sports Club Squad Player 7",
+        "Moors Sports Club Squad Player 8",
+        "Moors Sports Club Squad Player 9",
+        "Moors Sports Club Squad Player 10",
+        "Moors Sports Club Squad Player 11"
+      ],
+      "away": [
+        "Panadura Sports Club Squad Player 1",
+        "Panadura Sports Club Squad Player 2",
+        "Panadura Sports Club Squad Player 3",
+        "Panadura Sports Club Squad Player 4",
+        "Panadura Sports Club Squad Player 5",
+        "Panadura Sports Club Squad Player 6",
+        "Panadura Sports Club Squad Player 7",
+        "Panadura Sports Club Squad Player 8",
+        "Panadura Sports Club Squad Player 9",
+        "Panadura Sports Club Squad Player 10",
+        "Panadura Sports Club Squad Player 11"
       ]
     }
   },
