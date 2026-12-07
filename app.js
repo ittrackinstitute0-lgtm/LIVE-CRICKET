@@ -17,7 +17,7 @@ const MATCHES_DATA = [
       "name": "Kuwait",
       "short": "KUW",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "122/5 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -36,7 +36,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Kuwait",
-    "currentBatting": "Jersey",
+    "currentBatting": "Kuwait",
     "situation": "Live in progress: Kuwait vs Jersey",
     "crr": "4.25",
     "rrr": "5.10",
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Kuwait v Jersey"
+        "desc": "Match update: Kuwait 122/5 * v Jersey"
       }
     ],
     "playingXI": {
@@ -132,7 +132,7 @@ const MATCHES_DATA = [
       "name": "United Arab Emirates",
       "short": "UNI",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "171/3 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Canada v United Arab Emirates"
+        "desc": "Match update: Canada v United Arab Emirates 171/3 *"
       }
     ],
     "playingXI": {
@@ -219,13 +219,13 @@ const MATCHES_DATA = [
     "id": "live_3",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
-    "status": "upcoming",
+    "status": "live",
     "featured": false,
     "teamHome": {
       "name": "Sudur Paschim Province Under-19s",
       "short": "SUD",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "13 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -236,7 +236,7 @@ const MATCHES_DATA = [
       "name": "Bagmati Province Under-19s",
       "short": "BAG",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "92/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -244,7 +244,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Sudur Paschim Province Under-19s",
-    "currentBatting": "Bagmati Province Under-19s",
+    "currentBatting": "Sudur Paschim Province Under-19s",
     "situation": "Live in progress: Sudur Paschim Province Under-19s vs Bagmati Province Under-19s",
     "crr": "4.25",
     "rrr": "5.10",
@@ -287,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Sudur Paschim Province Under-19s v Bagmati Province Under-19s"
+        "desc": "Match update: Sudur Paschim Province Under-19s 13 * v Bagmati Province Under-19s 92/10 "
       }
     ],
     "playingXI": {
@@ -323,13 +323,13 @@ const MATCHES_DATA = [
     "id": "live_4",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
-    "status": "upcoming",
+    "status": "live",
     "featured": false,
     "teamHome": {
       "name": "Karnali Province Under-19s",
       "short": "KAR",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "82/2 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -340,7 +340,7 @@ const MATCHES_DATA = [
       "name": "Madhesh Province Under-19s",
       "short": "MAD",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "105/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -348,7 +348,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Karnali Province Under-19s",
-    "currentBatting": "Madhesh Province Under-19s",
+    "currentBatting": "Karnali Province Under-19s",
     "situation": "Live in progress: Karnali Province Under-19s vs Madhesh Province Under-19s",
     "crr": "4.25",
     "rrr": "5.10",
@@ -391,7 +391,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Karnali Province Under-19s v Madhesh Province Under-19s"
+        "desc": "Match update: Karnali Province Under-19s 82/2 * v Madhesh Province Under-19s 105/10 "
       }
     ],
     "playingXI": {
