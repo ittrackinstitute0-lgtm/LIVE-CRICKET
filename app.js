@@ -14,10 +14,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": true,
     "teamHome": {
-      "name": "Bagmati Province Under-19s",
-      "short": "BAG",
+      "name": "Dubai Capitals",
+      "short": "DUB",
       "flag": "🏏",
-      "score": "74/7 *",
+      "score": "160/8",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -25,23 +25,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Gandaki Province Under-19s",
-      "short": "GAN",
+      "name": "Sharjah Warriorz",
+      "short": "SHA",
       "flag": "🏏",
-      "score": "71/10",
+      "score": "164/6",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Bagmati Province Under-19s",
-    "currentBatting": "Bagmati Province Under-19s",
-    "situation": "Live in progress: Bagmati Province Under-19s vs Gandaki Province Under-19s",
+    "battingFirst": "Dubai Capitals",
+    "currentBatting": "Sharjah Warriorz",
+    "situation": "Live in progress: Dubai Capitals vs Sharjah Warriorz",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Bagmati Province Under-19s vs Gandaki Province Under-19s underway",
+    "toss": "Dubai Capitals vs Sharjah Warriorz underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -79,49 +79,49 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Bagmati Province Under-19s 74/7 * v Gandaki Province Under-19s 71/10 "
+        "desc": "Match update: Dubai Capitals 160/8  v Sharjah Warriorz 164/6 "
       }
     ],
     "playingXI": {
       "home": [
-        "Bagmati Province Under-19s Squad Player 1",
-        "Bagmati Province Under-19s Squad Player 2",
-        "Bagmati Province Under-19s Squad Player 3",
-        "Bagmati Province Under-19s Squad Player 4",
-        "Bagmati Province Under-19s Squad Player 5",
-        "Bagmati Province Under-19s Squad Player 6",
-        "Bagmati Province Under-19s Squad Player 7",
-        "Bagmati Province Under-19s Squad Player 8",
-        "Bagmati Province Under-19s Squad Player 9",
-        "Bagmati Province Under-19s Squad Player 10",
-        "Bagmati Province Under-19s Squad Player 11"
+        "Dubai Capitals Squad Player 1",
+        "Dubai Capitals Squad Player 2",
+        "Dubai Capitals Squad Player 3",
+        "Dubai Capitals Squad Player 4",
+        "Dubai Capitals Squad Player 5",
+        "Dubai Capitals Squad Player 6",
+        "Dubai Capitals Squad Player 7",
+        "Dubai Capitals Squad Player 8",
+        "Dubai Capitals Squad Player 9",
+        "Dubai Capitals Squad Player 10",
+        "Dubai Capitals Squad Player 11"
       ],
       "away": [
-        "Gandaki Province Under-19s Squad Player 1",
-        "Gandaki Province Under-19s Squad Player 2",
-        "Gandaki Province Under-19s Squad Player 3",
-        "Gandaki Province Under-19s Squad Player 4",
-        "Gandaki Province Under-19s Squad Player 5",
-        "Gandaki Province Under-19s Squad Player 6",
-        "Gandaki Province Under-19s Squad Player 7",
-        "Gandaki Province Under-19s Squad Player 8",
-        "Gandaki Province Under-19s Squad Player 9",
-        "Gandaki Province Under-19s Squad Player 10",
-        "Gandaki Province Under-19s Squad Player 11"
+        "Sharjah Warriorz Squad Player 1",
+        "Sharjah Warriorz Squad Player 2",
+        "Sharjah Warriorz Squad Player 3",
+        "Sharjah Warriorz Squad Player 4",
+        "Sharjah Warriorz Squad Player 5",
+        "Sharjah Warriorz Squad Player 6",
+        "Sharjah Warriorz Squad Player 7",
+        "Sharjah Warriorz Squad Player 8",
+        "Sharjah Warriorz Squad Player 9",
+        "Sharjah Warriorz Squad Player 10",
+        "Sharjah Warriorz Squad Player 11"
       ]
     }
   },
   {
     "id": "live_2",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "T20I",
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Koshi Province Under-19s",
-      "short": "KOS",
-      "flag": "🏏",
-      "score": "120/10",
+      "name": "West Indies Women",
+      "short": "WES",
+      "flag": "🌴",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -129,23 +129,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Madhesh Province Under-19s",
-      "short": "MAD",
-      "flag": "🏏",
-      "score": "124/4 *",
+      "name": "Pakistan Women",
+      "short": "PAK",
+      "flag": "🇵🇰",
+      "score": "40/1 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Koshi Province Under-19s",
-    "currentBatting": "Madhesh Province Under-19s",
-    "situation": "Live in progress: Koshi Province Under-19s vs Madhesh Province Under-19s",
+    "battingFirst": "West Indies Women",
+    "currentBatting": "Pakistan Women",
+    "situation": "Live in progress: West Indies Women vs Pakistan Women",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Koshi Province Under-19s vs Madhesh Province Under-19s underway",
+    "toss": "West Indies Women vs Pakistan Women underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -183,49 +183,49 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Koshi Province Under-19s 120/10  v Madhesh Province Under-19s 124/4 *"
+        "desc": "Match update: West Indies Women v Pakistan Women 40/1 *"
       }
     ],
     "playingXI": {
       "home": [
-        "Koshi Province Under-19s Squad Player 1",
-        "Koshi Province Under-19s Squad Player 2",
-        "Koshi Province Under-19s Squad Player 3",
-        "Koshi Province Under-19s Squad Player 4",
-        "Koshi Province Under-19s Squad Player 5",
-        "Koshi Province Under-19s Squad Player 6",
-        "Koshi Province Under-19s Squad Player 7",
-        "Koshi Province Under-19s Squad Player 8",
-        "Koshi Province Under-19s Squad Player 9",
-        "Koshi Province Under-19s Squad Player 10",
-        "Koshi Province Under-19s Squad Player 11"
+        "West Indies Women Squad Player 1",
+        "West Indies Women Squad Player 2",
+        "West Indies Women Squad Player 3",
+        "West Indies Women Squad Player 4",
+        "West Indies Women Squad Player 5",
+        "West Indies Women Squad Player 6",
+        "West Indies Women Squad Player 7",
+        "West Indies Women Squad Player 8",
+        "West Indies Women Squad Player 9",
+        "West Indies Women Squad Player 10",
+        "West Indies Women Squad Player 11"
       ],
       "away": [
-        "Madhesh Province Under-19s Squad Player 1",
-        "Madhesh Province Under-19s Squad Player 2",
-        "Madhesh Province Under-19s Squad Player 3",
-        "Madhesh Province Under-19s Squad Player 4",
-        "Madhesh Province Under-19s Squad Player 5",
-        "Madhesh Province Under-19s Squad Player 6",
-        "Madhesh Province Under-19s Squad Player 7",
-        "Madhesh Province Under-19s Squad Player 8",
-        "Madhesh Province Under-19s Squad Player 9",
-        "Madhesh Province Under-19s Squad Player 10",
-        "Madhesh Province Under-19s Squad Player 11"
+        "Pakistan Women Squad Player 1",
+        "Pakistan Women Squad Player 2",
+        "Pakistan Women Squad Player 3",
+        "Pakistan Women Squad Player 4",
+        "Pakistan Women Squad Player 5",
+        "Pakistan Women Squad Player 6",
+        "Pakistan Women Squad Player 7",
+        "Pakistan Women Squad Player 8",
+        "Pakistan Women Squad Player 9",
+        "Pakistan Women Squad Player 10",
+        "Pakistan Women Squad Player 11"
       ]
     }
   },
   {
     "id": "live_3",
     "tournament": "International Tour & Series 2026",
-    "format": "T20I",
-    "status": "live",
+    "format": "ODI",
+    "status": "upcoming",
     "featured": false,
     "teamHome": {
-      "name": "India A Women",
-      "short": "IND",
-      "flag": "🇮🇳",
-      "score": "158/6 *",
+      "name": "Australia",
+      "short": "AUS",
+      "flag": "🇦🇺",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -233,23 +233,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "England A Women",
-      "short": "ENG",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "score": "260/10",
+      "name": "New Zealand",
+      "short": "NEW",
+      "flag": "🇳🇿",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "India A Women",
-    "currentBatting": "India A Women",
-    "situation": "Live in progress: India A Women vs England A Women",
+    "battingFirst": "Australia",
+    "currentBatting": "New Zealand",
+    "situation": "Live in progress: Australia vs New Zealand",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "India A Women vs England A Women underway",
+    "toss": "Australia vs New Zealand underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -287,35 +287,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: India A Women 158/6 * v England A Women 260/10 "
+        "desc": "Match update: Australia v New Zealand"
       }
     ],
     "playingXI": {
       "home": [
-        "India A Women Squad Player 1",
-        "India A Women Squad Player 2",
-        "India A Women Squad Player 3",
-        "India A Women Squad Player 4",
-        "India A Women Squad Player 5",
-        "India A Women Squad Player 6",
-        "India A Women Squad Player 7",
-        "India A Women Squad Player 8",
-        "India A Women Squad Player 9",
-        "India A Women Squad Player 10",
-        "India A Women Squad Player 11"
+        "Australia Squad Player 1",
+        "Australia Squad Player 2",
+        "Australia Squad Player 3",
+        "Australia Squad Player 4",
+        "Australia Squad Player 5",
+        "Australia Squad Player 6",
+        "Australia Squad Player 7",
+        "Australia Squad Player 8",
+        "Australia Squad Player 9",
+        "Australia Squad Player 10",
+        "Australia Squad Player 11"
       ],
       "away": [
-        "England A Women Squad Player 1",
-        "England A Women Squad Player 2",
-        "England A Women Squad Player 3",
-        "England A Women Squad Player 4",
-        "England A Women Squad Player 5",
-        "England A Women Squad Player 6",
-        "England A Women Squad Player 7",
-        "England A Women Squad Player 8",
-        "England A Women Squad Player 9",
-        "England A Women Squad Player 10",
-        "England A Women Squad Player 11"
+        "New Zealand Squad Player 1",
+        "New Zealand Squad Player 2",
+        "New Zealand Squad Player 3",
+        "New Zealand Squad Player 4",
+        "New Zealand Squad Player 5",
+        "New Zealand Squad Player 6",
+        "New Zealand Squad Player 7",
+        "New Zealand Squad Player 8",
+        "New Zealand Squad Player 9",
+        "New Zealand Squad Player 10",
+        "New Zealand Squad Player 11"
       ]
     }
   },
@@ -326,8 +326,8 @@ const MATCHES_DATA = [
     "status": "upcoming",
     "featured": false,
     "teamHome": {
-      "name": "Bengaluru Strikers",
-      "short": "BEN",
+      "name": "Canada",
+      "short": "CAN",
       "flag": "🏏",
       "score": "In Progress",
       "overs": "Live",
@@ -337,8 +337,8 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Srinagar Ke Veer",
-      "short": "SRI",
+      "name": "Italy",
+      "short": "ITA",
       "flag": "🏏",
       "score": "In Progress",
       "overs": "Live",
@@ -347,13 +347,13 @@ const MATCHES_DATA = [
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Bengaluru Strikers",
-    "currentBatting": "Srinagar Ke Veer",
-    "situation": "Live in progress: Bengaluru Strikers vs Srinagar Ke Veer",
+    "battingFirst": "Canada",
+    "currentBatting": "Italy",
+    "situation": "Live in progress: Canada vs Italy",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Bengaluru Strikers vs Srinagar Ke Veer underway",
+    "toss": "Canada vs Italy underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -391,35 +391,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Bengaluru Strikers v Srinagar Ke Veer"
+        "desc": "Match update: Canada v Italy"
       }
     ],
     "playingXI": {
       "home": [
-        "Bengaluru Strikers Squad Player 1",
-        "Bengaluru Strikers Squad Player 2",
-        "Bengaluru Strikers Squad Player 3",
-        "Bengaluru Strikers Squad Player 4",
-        "Bengaluru Strikers Squad Player 5",
-        "Bengaluru Strikers Squad Player 6",
-        "Bengaluru Strikers Squad Player 7",
-        "Bengaluru Strikers Squad Player 8",
-        "Bengaluru Strikers Squad Player 9",
-        "Bengaluru Strikers Squad Player 10",
-        "Bengaluru Strikers Squad Player 11"
+        "Canada Squad Player 1",
+        "Canada Squad Player 2",
+        "Canada Squad Player 3",
+        "Canada Squad Player 4",
+        "Canada Squad Player 5",
+        "Canada Squad Player 6",
+        "Canada Squad Player 7",
+        "Canada Squad Player 8",
+        "Canada Squad Player 9",
+        "Canada Squad Player 10",
+        "Canada Squad Player 11"
       ],
       "away": [
-        "Srinagar Ke Veer Squad Player 1",
-        "Srinagar Ke Veer Squad Player 2",
-        "Srinagar Ke Veer Squad Player 3",
-        "Srinagar Ke Veer Squad Player 4",
-        "Srinagar Ke Veer Squad Player 5",
-        "Srinagar Ke Veer Squad Player 6",
-        "Srinagar Ke Veer Squad Player 7",
-        "Srinagar Ke Veer Squad Player 8",
-        "Srinagar Ke Veer Squad Player 9",
-        "Srinagar Ke Veer Squad Player 10",
-        "Srinagar Ke Veer Squad Player 11"
+        "Italy Squad Player 1",
+        "Italy Squad Player 2",
+        "Italy Squad Player 3",
+        "Italy Squad Player 4",
+        "Italy Squad Player 5",
+        "Italy Squad Player 6",
+        "Italy Squad Player 7",
+        "Italy Squad Player 8",
+        "Italy Squad Player 9",
+        "Italy Squad Player 10",
+        "Italy Squad Player 11"
       ]
     }
   },
