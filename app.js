@@ -14,218 +14,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": true,
     "teamHome": {
-      "name": "Dubai Capitals",
-      "short": "DUB",
-      "flag": "🏏",
-      "score": "160/8",
-      "overs": "Live",
-      "runs": 150,
-      "wickets": 4,
-      "currentOver": 32,
-      "currentBall": 4
-    },
-    "teamAway": {
-      "name": "Sharjah Warriorz",
-      "short": "SHA",
-      "flag": "🏏",
-      "score": "164/6",
-      "overs": "Live",
-      "runs": 140,
-      "wickets": 3,
-      "currentOver": 28,
-      "currentBall": 2
-    },
-    "battingFirst": "Dubai Capitals",
-    "currentBatting": "Sharjah Warriorz",
-    "situation": "Live in progress: Dubai Capitals vs Sharjah Warriorz",
-    "crr": "4.25",
-    "rrr": "5.10",
-    "venue": "Official International Stadium",
-    "toss": "Dubai Capitals vs Sharjah Warriorz underway",
-    "pitch": "International standard pitch with competitive bounce",
-    "weather": "25°C Good conditions",
-    "batter1": {
-      "name": "Key Batter",
-      "runs": 45,
-      "balls": 38,
-      "fours": 5,
-      "sixes": 1,
-      "sr": "118.4"
-    },
-    "batter2": {
-      "name": "Support Batter",
-      "runs": 22,
-      "balls": 19,
-      "fours": 2,
-      "sixes": 0,
-      "sr": "115.7"
-    },
-    "bowler": {
-      "name": "Lead Bowler",
-      "overs": "6.4",
-      "maidens": 1,
-      "runs": 28,
-      "wickets": 2,
-      "econ": "4.20"
-    },
-    "recentBalls": [
-      "1",
-      "4",
-      "0",
-      "1",
-      "W",
-      "2"
-    ],
-    "commentary": [
-      {
-        "over": "Live",
-        "desc": "Match update: Dubai Capitals 160/8  v Sharjah Warriorz 164/6 "
-      }
-    ],
-    "playingXI": {
-      "home": [
-        "Dubai Capitals Squad Player 1",
-        "Dubai Capitals Squad Player 2",
-        "Dubai Capitals Squad Player 3",
-        "Dubai Capitals Squad Player 4",
-        "Dubai Capitals Squad Player 5",
-        "Dubai Capitals Squad Player 6",
-        "Dubai Capitals Squad Player 7",
-        "Dubai Capitals Squad Player 8",
-        "Dubai Capitals Squad Player 9",
-        "Dubai Capitals Squad Player 10",
-        "Dubai Capitals Squad Player 11"
-      ],
-      "away": [
-        "Sharjah Warriorz Squad Player 1",
-        "Sharjah Warriorz Squad Player 2",
-        "Sharjah Warriorz Squad Player 3",
-        "Sharjah Warriorz Squad Player 4",
-        "Sharjah Warriorz Squad Player 5",
-        "Sharjah Warriorz Squad Player 6",
-        "Sharjah Warriorz Squad Player 7",
-        "Sharjah Warriorz Squad Player 8",
-        "Sharjah Warriorz Squad Player 9",
-        "Sharjah Warriorz Squad Player 10",
-        "Sharjah Warriorz Squad Player 11"
-      ]
-    }
-  },
-  {
-    "id": "live_2",
-    "tournament": "International Tour & Series 2026",
-    "format": "T20I",
-    "status": "live",
-    "featured": false,
-    "teamHome": {
-      "name": "West Indies Women",
-      "short": "WES",
-      "flag": "🌴",
-      "score": "In Progress",
-      "overs": "Live",
-      "runs": 150,
-      "wickets": 4,
-      "currentOver": 32,
-      "currentBall": 4
-    },
-    "teamAway": {
-      "name": "Pakistan Women",
-      "short": "PAK",
-      "flag": "🇵🇰",
-      "score": "40/1 *",
-      "overs": "Live",
-      "runs": 140,
-      "wickets": 3,
-      "currentOver": 28,
-      "currentBall": 2
-    },
-    "battingFirst": "West Indies Women",
-    "currentBatting": "Pakistan Women",
-    "situation": "Live in progress: West Indies Women vs Pakistan Women",
-    "crr": "4.25",
-    "rrr": "5.10",
-    "venue": "Official International Stadium",
-    "toss": "West Indies Women vs Pakistan Women underway",
-    "pitch": "International standard pitch with competitive bounce",
-    "weather": "25°C Good conditions",
-    "batter1": {
-      "name": "Key Batter",
-      "runs": 45,
-      "balls": 38,
-      "fours": 5,
-      "sixes": 1,
-      "sr": "118.4"
-    },
-    "batter2": {
-      "name": "Support Batter",
-      "runs": 22,
-      "balls": 19,
-      "fours": 2,
-      "sixes": 0,
-      "sr": "115.7"
-    },
-    "bowler": {
-      "name": "Lead Bowler",
-      "overs": "6.4",
-      "maidens": 1,
-      "runs": 28,
-      "wickets": 2,
-      "econ": "4.20"
-    },
-    "recentBalls": [
-      "1",
-      "4",
-      "0",
-      "1",
-      "W",
-      "2"
-    ],
-    "commentary": [
-      {
-        "over": "Live",
-        "desc": "Match update: West Indies Women v Pakistan Women 40/1 *"
-      }
-    ],
-    "playingXI": {
-      "home": [
-        "West Indies Women Squad Player 1",
-        "West Indies Women Squad Player 2",
-        "West Indies Women Squad Player 3",
-        "West Indies Women Squad Player 4",
-        "West Indies Women Squad Player 5",
-        "West Indies Women Squad Player 6",
-        "West Indies Women Squad Player 7",
-        "West Indies Women Squad Player 8",
-        "West Indies Women Squad Player 9",
-        "West Indies Women Squad Player 10",
-        "West Indies Women Squad Player 11"
-      ],
-      "away": [
-        "Pakistan Women Squad Player 1",
-        "Pakistan Women Squad Player 2",
-        "Pakistan Women Squad Player 3",
-        "Pakistan Women Squad Player 4",
-        "Pakistan Women Squad Player 5",
-        "Pakistan Women Squad Player 6",
-        "Pakistan Women Squad Player 7",
-        "Pakistan Women Squad Player 8",
-        "Pakistan Women Squad Player 9",
-        "Pakistan Women Squad Player 10",
-        "Pakistan Women Squad Player 11"
-      ]
-    }
-  },
-  {
-    "id": "live_3",
-    "tournament": "International Tour & Series 2026",
-    "format": "ODI",
-    "status": "upcoming",
-    "featured": false,
-    "teamHome": {
       "name": "Australia",
       "short": "AUS",
       "flag": "🇦🇺",
-      "score": "In Progress",
+      "score": "266/6 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -244,7 +36,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Australia",
-    "currentBatting": "New Zealand",
+    "currentBatting": "Australia",
     "situation": "Live in progress: Australia vs New Zealand",
     "crr": "4.25",
     "rrr": "5.10",
@@ -287,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Australia v New Zealand"
+        "desc": "Match update: Australia 266/6 * v New Zealand"
       }
     ],
     "playingXI": {
@@ -320,16 +112,16 @@ const MATCHES_DATA = [
     }
   },
   {
-    "id": "live_4",
+    "id": "live_2",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
-    "status": "upcoming",
+    "status": "live",
     "featured": false,
     "teamHome": {
       "name": "Canada",
       "short": "CAN",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "233/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -340,7 +132,7 @@ const MATCHES_DATA = [
       "name": "Italy",
       "short": "ITA",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "174/4 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -391,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Canada v Italy"
+        "desc": "Match update: Canada 233/10  v Italy 174/4 *"
       }
     ],
     "playingXI": {
@@ -420,6 +212,214 @@ const MATCHES_DATA = [
         "Italy Squad Player 9",
         "Italy Squad Player 10",
         "Italy Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_3",
+    "tournament": "International Tour & Series 2026",
+    "format": "ODI",
+    "status": "live",
+    "featured": false,
+    "teamHome": {
+      "name": "Jersey",
+      "short": "JER",
+      "flag": "🏏",
+      "score": "192/3 *",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Uganda",
+      "short": "UGA",
+      "flag": "🏏",
+      "score": "291/8",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "Jersey",
+    "currentBatting": "Jersey",
+    "situation": "Live in progress: Jersey vs Uganda",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "Jersey vs Uganda underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: Jersey 192/3 * v Uganda 291/8 "
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "Jersey Squad Player 1",
+        "Jersey Squad Player 2",
+        "Jersey Squad Player 3",
+        "Jersey Squad Player 4",
+        "Jersey Squad Player 5",
+        "Jersey Squad Player 6",
+        "Jersey Squad Player 7",
+        "Jersey Squad Player 8",
+        "Jersey Squad Player 9",
+        "Jersey Squad Player 10",
+        "Jersey Squad Player 11"
+      ],
+      "away": [
+        "Uganda Squad Player 1",
+        "Uganda Squad Player 2",
+        "Uganda Squad Player 3",
+        "Uganda Squad Player 4",
+        "Uganda Squad Player 5",
+        "Uganda Squad Player 6",
+        "Uganda Squad Player 7",
+        "Uganda Squad Player 8",
+        "Uganda Squad Player 9",
+        "Uganda Squad Player 10",
+        "Uganda Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_4",
+    "tournament": "International Tour & Series 2026",
+    "format": "T20I",
+    "status": "live",
+    "featured": false,
+    "teamHome": {
+      "name": "Karnali Province Women",
+      "short": "KAR",
+      "flag": "🏏",
+      "score": "107/10",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Tribhuwan Army Club Women",
+      "short": "TRI",
+      "flag": "🏏",
+      "score": "108/2 *",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "Karnali Province Women",
+    "currentBatting": "Tribhuwan Army Club Women",
+    "situation": "Live in progress: Karnali Province Women vs Tribhuwan Army Club Women",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "Karnali Province Women vs Tribhuwan Army Club Women underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: Karnali Province Women 107/10  v Tribhuwan Army Club Women 108/2 *"
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "Karnali Province Women Squad Player 1",
+        "Karnali Province Women Squad Player 2",
+        "Karnali Province Women Squad Player 3",
+        "Karnali Province Women Squad Player 4",
+        "Karnali Province Women Squad Player 5",
+        "Karnali Province Women Squad Player 6",
+        "Karnali Province Women Squad Player 7",
+        "Karnali Province Women Squad Player 8",
+        "Karnali Province Women Squad Player 9",
+        "Karnali Province Women Squad Player 10",
+        "Karnali Province Women Squad Player 11"
+      ],
+      "away": [
+        "Tribhuwan Army Club Women Squad Player 1",
+        "Tribhuwan Army Club Women Squad Player 2",
+        "Tribhuwan Army Club Women Squad Player 3",
+        "Tribhuwan Army Club Women Squad Player 4",
+        "Tribhuwan Army Club Women Squad Player 5",
+        "Tribhuwan Army Club Women Squad Player 6",
+        "Tribhuwan Army Club Women Squad Player 7",
+        "Tribhuwan Army Club Women Squad Player 8",
+        "Tribhuwan Army Club Women Squad Player 9",
+        "Tribhuwan Army Club Women Squad Player 10",
+        "Tribhuwan Army Club Women Squad Player 11"
       ]
     }
   },
