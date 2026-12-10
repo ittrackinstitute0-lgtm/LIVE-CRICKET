@@ -17,7 +17,7 @@ const MATCHES_DATA = [
       "name": "Australia",
       "short": "AUS",
       "flag": "🇦🇺",
-      "score": "266/6 *",
+      "score": "294/6 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Australia 266/6 * v New Zealand"
+        "desc": "Match update: Australia 294/6 * v New Zealand"
       }
     ],
     "playingXI": {
@@ -118,10 +118,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Canada",
-      "short": "CAN",
-      "flag": "🏏",
-      "score": "233/10",
+      "name": "Cricket South Africa Invitation XI",
+      "short": "CRI",
+      "flag": "🇿🇦",
+      "score": "52/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -129,23 +129,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Italy",
-      "short": "ITA",
-      "flag": "🏏",
-      "score": "174/4 *",
+      "name": "England",
+      "short": "ENG",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "score": "232/6 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Canada",
-    "currentBatting": "Italy",
-    "situation": "Live in progress: Canada vs Italy",
+    "battingFirst": "Cricket South Africa Invitation XI",
+    "currentBatting": "England",
+    "situation": "Live in progress: Cricket South Africa Invitation XI vs England",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Canada vs Italy underway",
+    "toss": "Cricket South Africa Invitation XI vs England underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -183,49 +183,49 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Canada 233/10  v Italy 174/4 *"
+        "desc": "Match update: Cricket South Africa Invitation XI 52/10  v England 232/6 *"
       }
     ],
     "playingXI": {
       "home": [
-        "Canada Squad Player 1",
-        "Canada Squad Player 2",
-        "Canada Squad Player 3",
-        "Canada Squad Player 4",
-        "Canada Squad Player 5",
-        "Canada Squad Player 6",
-        "Canada Squad Player 7",
-        "Canada Squad Player 8",
-        "Canada Squad Player 9",
-        "Canada Squad Player 10",
-        "Canada Squad Player 11"
+        "Cricket South Africa Invitation XI Squad Player 1",
+        "Cricket South Africa Invitation XI Squad Player 2",
+        "Cricket South Africa Invitation XI Squad Player 3",
+        "Cricket South Africa Invitation XI Squad Player 4",
+        "Cricket South Africa Invitation XI Squad Player 5",
+        "Cricket South Africa Invitation XI Squad Player 6",
+        "Cricket South Africa Invitation XI Squad Player 7",
+        "Cricket South Africa Invitation XI Squad Player 8",
+        "Cricket South Africa Invitation XI Squad Player 9",
+        "Cricket South Africa Invitation XI Squad Player 10",
+        "Cricket South Africa Invitation XI Squad Player 11"
       ],
       "away": [
-        "Italy Squad Player 1",
-        "Italy Squad Player 2",
-        "Italy Squad Player 3",
-        "Italy Squad Player 4",
-        "Italy Squad Player 5",
-        "Italy Squad Player 6",
-        "Italy Squad Player 7",
-        "Italy Squad Player 8",
-        "Italy Squad Player 9",
-        "Italy Squad Player 10",
-        "Italy Squad Player 11"
+        "England Squad Player 1",
+        "England Squad Player 2",
+        "England Squad Player 3",
+        "England Squad Player 4",
+        "England Squad Player 5",
+        "England Squad Player 6",
+        "England Squad Player 7",
+        "England Squad Player 8",
+        "England Squad Player 9",
+        "England Squad Player 10",
+        "England Squad Player 11"
       ]
     }
   },
   {
     "id": "live_3",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "T20I",
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Jersey",
-      "short": "JER",
-      "flag": "🏏",
-      "score": "192/3 *",
+      "name": "South Africa Women",
+      "short": "SOU",
+      "flag": "🇿🇦",
+      "score": "276/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -233,23 +233,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Uganda",
-      "short": "UGA",
-      "flag": "🏏",
-      "score": "291/8",
+      "name": "India Women",
+      "short": "IND",
+      "flag": "🇮🇳",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Jersey",
-    "currentBatting": "Jersey",
-    "situation": "Live in progress: Jersey vs Uganda",
+    "battingFirst": "South Africa Women",
+    "currentBatting": "South Africa Women",
+    "situation": "Live in progress: South Africa Women vs India Women",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Jersey vs Uganda underway",
+    "toss": "South Africa Women vs India Women underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -287,49 +287,49 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Jersey 192/3 * v Uganda 291/8 "
+        "desc": "Match update: South Africa Women 276/10 * v India Women"
       }
     ],
     "playingXI": {
       "home": [
-        "Jersey Squad Player 1",
-        "Jersey Squad Player 2",
-        "Jersey Squad Player 3",
-        "Jersey Squad Player 4",
-        "Jersey Squad Player 5",
-        "Jersey Squad Player 6",
-        "Jersey Squad Player 7",
-        "Jersey Squad Player 8",
-        "Jersey Squad Player 9",
-        "Jersey Squad Player 10",
-        "Jersey Squad Player 11"
+        "South Africa Women Squad Player 1",
+        "South Africa Women Squad Player 2",
+        "South Africa Women Squad Player 3",
+        "South Africa Women Squad Player 4",
+        "South Africa Women Squad Player 5",
+        "South Africa Women Squad Player 6",
+        "South Africa Women Squad Player 7",
+        "South Africa Women Squad Player 8",
+        "South Africa Women Squad Player 9",
+        "South Africa Women Squad Player 10",
+        "South Africa Women Squad Player 11"
       ],
       "away": [
-        "Uganda Squad Player 1",
-        "Uganda Squad Player 2",
-        "Uganda Squad Player 3",
-        "Uganda Squad Player 4",
-        "Uganda Squad Player 5",
-        "Uganda Squad Player 6",
-        "Uganda Squad Player 7",
-        "Uganda Squad Player 8",
-        "Uganda Squad Player 9",
-        "Uganda Squad Player 10",
-        "Uganda Squad Player 11"
+        "India Women Squad Player 1",
+        "India Women Squad Player 2",
+        "India Women Squad Player 3",
+        "India Women Squad Player 4",
+        "India Women Squad Player 5",
+        "India Women Squad Player 6",
+        "India Women Squad Player 7",
+        "India Women Squad Player 8",
+        "India Women Squad Player 9",
+        "India Women Squad Player 10",
+        "India Women Squad Player 11"
       ]
     }
   },
   {
     "id": "live_4",
     "tournament": "International Tour & Series 2026",
-    "format": "T20I",
+    "format": "ODI",
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Karnali Province Women",
-      "short": "KAR",
+      "name": "Mountaineers",
+      "short": "MOU",
       "flag": "🏏",
-      "score": "107/10",
+      "score": "278/5 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -337,23 +337,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Tribhuwan Army Club Women",
-      "short": "TRI",
+      "name": "Matabeleland Tuskers",
+      "short": "MAT",
       "flag": "🏏",
-      "score": "108/2 *",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Karnali Province Women",
-    "currentBatting": "Tribhuwan Army Club Women",
-    "situation": "Live in progress: Karnali Province Women vs Tribhuwan Army Club Women",
+    "battingFirst": "Mountaineers",
+    "currentBatting": "Mountaineers",
+    "situation": "Live in progress: Mountaineers vs Matabeleland Tuskers",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Karnali Province Women vs Tribhuwan Army Club Women underway",
+    "toss": "Mountaineers vs Matabeleland Tuskers underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -391,35 +391,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Karnali Province Women 107/10  v Tribhuwan Army Club Women 108/2 *"
+        "desc": "Match update: Mountaineers 278/5 * v Matabeleland Tuskers"
       }
     ],
     "playingXI": {
       "home": [
-        "Karnali Province Women Squad Player 1",
-        "Karnali Province Women Squad Player 2",
-        "Karnali Province Women Squad Player 3",
-        "Karnali Province Women Squad Player 4",
-        "Karnali Province Women Squad Player 5",
-        "Karnali Province Women Squad Player 6",
-        "Karnali Province Women Squad Player 7",
-        "Karnali Province Women Squad Player 8",
-        "Karnali Province Women Squad Player 9",
-        "Karnali Province Women Squad Player 10",
-        "Karnali Province Women Squad Player 11"
+        "Mountaineers Squad Player 1",
+        "Mountaineers Squad Player 2",
+        "Mountaineers Squad Player 3",
+        "Mountaineers Squad Player 4",
+        "Mountaineers Squad Player 5",
+        "Mountaineers Squad Player 6",
+        "Mountaineers Squad Player 7",
+        "Mountaineers Squad Player 8",
+        "Mountaineers Squad Player 9",
+        "Mountaineers Squad Player 10",
+        "Mountaineers Squad Player 11"
       ],
       "away": [
-        "Tribhuwan Army Club Women Squad Player 1",
-        "Tribhuwan Army Club Women Squad Player 2",
-        "Tribhuwan Army Club Women Squad Player 3",
-        "Tribhuwan Army Club Women Squad Player 4",
-        "Tribhuwan Army Club Women Squad Player 5",
-        "Tribhuwan Army Club Women Squad Player 6",
-        "Tribhuwan Army Club Women Squad Player 7",
-        "Tribhuwan Army Club Women Squad Player 8",
-        "Tribhuwan Army Club Women Squad Player 9",
-        "Tribhuwan Army Club Women Squad Player 10",
-        "Tribhuwan Army Club Women Squad Player 11"
+        "Matabeleland Tuskers Squad Player 1",
+        "Matabeleland Tuskers Squad Player 2",
+        "Matabeleland Tuskers Squad Player 3",
+        "Matabeleland Tuskers Squad Player 4",
+        "Matabeleland Tuskers Squad Player 5",
+        "Matabeleland Tuskers Squad Player 6",
+        "Matabeleland Tuskers Squad Player 7",
+        "Matabeleland Tuskers Squad Player 8",
+        "Matabeleland Tuskers Squad Player 9",
+        "Matabeleland Tuskers Squad Player 10",
+        "Matabeleland Tuskers Squad Player 11"
       ]
     }
   },
