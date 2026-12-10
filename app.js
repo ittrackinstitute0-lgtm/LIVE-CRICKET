@@ -17,7 +17,7 @@ const MATCHES_DATA = [
       "name": "Australia",
       "short": "AUS",
       "flag": "🇦🇺",
-      "score": "294/6 *",
+      "score": "379/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "New Zealand",
       "short": "NEW",
       "flag": "🇳🇿",
-      "score": "In Progress",
+      "score": "148/2 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -36,7 +36,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Australia",
-    "currentBatting": "Australia",
+    "currentBatting": "New Zealand",
     "situation": "Live in progress: Australia vs New Zealand",
     "crr": "4.25",
     "rrr": "5.10",
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Australia 294/6 * v New Zealand"
+        "desc": "Match update: Australia 379/10  v New Zealand 148/2 *"
       }
     ],
     "playingXI": {
@@ -114,14 +114,14 @@ const MATCHES_DATA = [
   {
     "id": "live_2",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "Test",
     "status": "live",
     "featured": false,
     "teamHome": {
       "name": "Cricket South Africa Invitation XI",
       "short": "CRI",
       "flag": "🇿🇦",
-      "score": "52/10",
+      "score": "52/10 &  60/3 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -132,7 +132,7 @@ const MATCHES_DATA = [
       "name": "England",
       "short": "ENG",
       "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "score": "232/6 *",
+      "score": "369/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -140,7 +140,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Cricket South Africa Invitation XI",
-    "currentBatting": "England",
+    "currentBatting": "Cricket South Africa Invitation XI",
     "situation": "Live in progress: Cricket South Africa Invitation XI vs England",
     "crr": "4.25",
     "rrr": "5.10",
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Cricket South Africa Invitation XI 52/10  v England 232/6 *"
+        "desc": "Match update: Cricket South Africa Invitation XI 52/10 &  60/3 * v England 369/10 "
       }
     ],
     "playingXI": {
@@ -225,7 +225,7 @@ const MATCHES_DATA = [
       "name": "South Africa Women",
       "short": "SOU",
       "flag": "🇿🇦",
-      "score": "276/10 *",
+      "score": "276/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -236,7 +236,7 @@ const MATCHES_DATA = [
       "name": "India Women",
       "short": "IND",
       "flag": "🇮🇳",
-      "score": "In Progress",
+      "score": "388/6 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -244,7 +244,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "South Africa Women",
-    "currentBatting": "South Africa Women",
+    "currentBatting": "India Women",
     "situation": "Live in progress: South Africa Women vs India Women",
     "crr": "4.25",
     "rrr": "5.10",
@@ -287,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: South Africa Women 276/10 * v India Women"
+        "desc": "Match update: South Africa Women 276/10  v India Women 388/6 *"
       }
     ],
     "playingXI": {
@@ -322,14 +322,14 @@ const MATCHES_DATA = [
   {
     "id": "live_4",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "Test",
     "status": "live",
     "featured": false,
     "teamHome": {
       "name": "Mountaineers",
       "short": "MOU",
       "flag": "🏏",
-      "score": "278/5 *",
+      "score": "372/8",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -340,7 +340,7 @@ const MATCHES_DATA = [
       "name": "Matabeleland Tuskers",
       "short": "MAT",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "113/10 &  40/1 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -348,7 +348,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Mountaineers",
-    "currentBatting": "Mountaineers",
+    "currentBatting": "Matabeleland Tuskers",
     "situation": "Live in progress: Mountaineers vs Matabeleland Tuskers",
     "crr": "4.25",
     "rrr": "5.10",
@@ -391,7 +391,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Mountaineers 278/5 * v Matabeleland Tuskers"
+        "desc": "Match update: Mountaineers 372/8  v Matabeleland Tuskers 113/10 &  40/1 *"
       }
     ],
     "playingXI": {
