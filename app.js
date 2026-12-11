@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "New Zealand",
       "short": "NEW",
       "flag": "🇳🇿",
-      "score": "148/2 *",
+      "score": "383/7 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Australia 379/10  v New Zealand 148/2 *"
+        "desc": "Match update: Australia 379/10  v New Zealand 383/7 *"
       }
     ],
     "playingXI": {
@@ -118,114 +118,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Cricket South Africa Invitation XI",
-      "short": "CRI",
-      "flag": "🇿🇦",
-      "score": "52/10 &  60/3 *",
-      "overs": "Live",
-      "runs": 150,
-      "wickets": 4,
-      "currentOver": 32,
-      "currentBall": 4
-    },
-    "teamAway": {
-      "name": "England",
-      "short": "ENG",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "score": "369/10",
-      "overs": "Live",
-      "runs": 140,
-      "wickets": 3,
-      "currentOver": 28,
-      "currentBall": 2
-    },
-    "battingFirst": "Cricket South Africa Invitation XI",
-    "currentBatting": "Cricket South Africa Invitation XI",
-    "situation": "Live in progress: Cricket South Africa Invitation XI vs England",
-    "crr": "4.25",
-    "rrr": "5.10",
-    "venue": "Official International Stadium",
-    "toss": "Cricket South Africa Invitation XI vs England underway",
-    "pitch": "International standard pitch with competitive bounce",
-    "weather": "25°C Good conditions",
-    "batter1": {
-      "name": "Key Batter",
-      "runs": 45,
-      "balls": 38,
-      "fours": 5,
-      "sixes": 1,
-      "sr": "118.4"
-    },
-    "batter2": {
-      "name": "Support Batter",
-      "runs": 22,
-      "balls": 19,
-      "fours": 2,
-      "sixes": 0,
-      "sr": "115.7"
-    },
-    "bowler": {
-      "name": "Lead Bowler",
-      "overs": "6.4",
-      "maidens": 1,
-      "runs": 28,
-      "wickets": 2,
-      "econ": "4.20"
-    },
-    "recentBalls": [
-      "1",
-      "4",
-      "0",
-      "1",
-      "W",
-      "2"
-    ],
-    "commentary": [
-      {
-        "over": "Live",
-        "desc": "Match update: Cricket South Africa Invitation XI 52/10 &  60/3 * v England 369/10 "
-      }
-    ],
-    "playingXI": {
-      "home": [
-        "Cricket South Africa Invitation XI Squad Player 1",
-        "Cricket South Africa Invitation XI Squad Player 2",
-        "Cricket South Africa Invitation XI Squad Player 3",
-        "Cricket South Africa Invitation XI Squad Player 4",
-        "Cricket South Africa Invitation XI Squad Player 5",
-        "Cricket South Africa Invitation XI Squad Player 6",
-        "Cricket South Africa Invitation XI Squad Player 7",
-        "Cricket South Africa Invitation XI Squad Player 8",
-        "Cricket South Africa Invitation XI Squad Player 9",
-        "Cricket South Africa Invitation XI Squad Player 10",
-        "Cricket South Africa Invitation XI Squad Player 11"
-      ],
-      "away": [
-        "England Squad Player 1",
-        "England Squad Player 2",
-        "England Squad Player 3",
-        "England Squad Player 4",
-        "England Squad Player 5",
-        "England Squad Player 6",
-        "England Squad Player 7",
-        "England Squad Player 8",
-        "England Squad Player 9",
-        "England Squad Player 10",
-        "England Squad Player 11"
-      ]
-    }
-  },
-  {
-    "id": "live_3",
-    "tournament": "International Tour & Series 2026",
-    "format": "T20I",
-    "status": "live",
-    "featured": false,
-    "teamHome": {
       "name": "South Africa Women",
       "short": "SOU",
       "flag": "🇿🇦",
-      "score": "276/10",
+      "score": "276/10 &  114 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -236,7 +132,7 @@ const MATCHES_DATA = [
       "name": "India Women",
       "short": "IND",
       "flag": "🇮🇳",
-      "score": "388/6 *",
+      "score": "457/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -244,7 +140,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "South Africa Women",
-    "currentBatting": "India Women",
+    "currentBatting": "South Africa Women",
     "situation": "Live in progress: South Africa Women vs India Women",
     "crr": "4.25",
     "rrr": "5.10",
@@ -287,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: South Africa Women 276/10  v India Women 388/6 *"
+        "desc": "Match update: South Africa Women 276/10 &  114 * v India Women 457/10 "
       }
     ],
     "playingXI": {
@@ -320,7 +216,7 @@ const MATCHES_DATA = [
     }
   },
   {
-    "id": "live_4",
+    "id": "live_3",
     "tournament": "International Tour & Series 2026",
     "format": "Test",
     "status": "live",
@@ -340,7 +236,7 @@ const MATCHES_DATA = [
       "name": "Matabeleland Tuskers",
       "short": "MAT",
       "flag": "🏏",
-      "score": "113/10 &  40/1 *",
+      "score": "113/10 &  303/7 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -391,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Mountaineers 372/8  v Matabeleland Tuskers 113/10 &  40/1 *"
+        "desc": "Match update: Mountaineers 372/8  v Matabeleland Tuskers 113/10 &  303/7 *"
       }
     ],
     "playingXI": {
@@ -420,6 +316,110 @@ const MATCHES_DATA = [
         "Matabeleland Tuskers Squad Player 9",
         "Matabeleland Tuskers Squad Player 10",
         "Matabeleland Tuskers Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_4",
+    "tournament": "International Tour & Series 2026",
+    "format": "Test",
+    "status": "live",
+    "featured": false,
+    "teamHome": {
+      "name": "Mashonaland Eagles",
+      "short": "MAS",
+      "flag": "🏏",
+      "score": "91/8 &  115/10 *",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Southern Rocks",
+      "short": "SOU",
+      "flag": "🏏",
+      "score": "237/10 &  265/10",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "Mashonaland Eagles",
+    "currentBatting": "Mashonaland Eagles",
+    "situation": "Live in progress: Mashonaland Eagles vs Southern Rocks",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "Mashonaland Eagles vs Southern Rocks underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: Mashonaland Eagles 91/8 &  115/10 * v Southern Rocks 237/10 &  265/10 "
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "Mashonaland Eagles Squad Player 1",
+        "Mashonaland Eagles Squad Player 2",
+        "Mashonaland Eagles Squad Player 3",
+        "Mashonaland Eagles Squad Player 4",
+        "Mashonaland Eagles Squad Player 5",
+        "Mashonaland Eagles Squad Player 6",
+        "Mashonaland Eagles Squad Player 7",
+        "Mashonaland Eagles Squad Player 8",
+        "Mashonaland Eagles Squad Player 9",
+        "Mashonaland Eagles Squad Player 10",
+        "Mashonaland Eagles Squad Player 11"
+      ],
+      "away": [
+        "Southern Rocks Squad Player 1",
+        "Southern Rocks Squad Player 2",
+        "Southern Rocks Squad Player 3",
+        "Southern Rocks Squad Player 4",
+        "Southern Rocks Squad Player 5",
+        "Southern Rocks Squad Player 6",
+        "Southern Rocks Squad Player 7",
+        "Southern Rocks Squad Player 8",
+        "Southern Rocks Squad Player 9",
+        "Southern Rocks Squad Player 10",
+        "Southern Rocks Squad Player 11"
       ]
     }
   },
