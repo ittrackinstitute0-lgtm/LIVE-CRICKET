@@ -10,14 +10,14 @@ const MATCHES_DATA = [
   {
     "id": "live_1",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "Test",
     "status": "live",
     "featured": true,
     "teamHome": {
       "name": "Australia",
       "short": "AUS",
       "flag": "🇦🇺",
-      "score": "379/10",
+      "score": "161/3 &  379/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "New Zealand",
       "short": "NEW",
       "flag": "🇳🇿",
-      "score": "383/7 *",
+      "score": "480/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -36,7 +36,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Australia",
-    "currentBatting": "New Zealand",
+    "currentBatting": "Australia",
     "situation": "Live in progress: Australia vs New Zealand",
     "crr": "4.25",
     "rrr": "5.10",
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Australia 379/10  v New Zealand 383/7 *"
+        "desc": "Match update: Australia 161/3 &  379/10 * v New Zealand 480/10 "
       }
     ],
     "playingXI": {
@@ -121,7 +121,7 @@ const MATCHES_DATA = [
       "name": "South Africa Women",
       "short": "SOU",
       "flag": "🇿🇦",
-      "score": "276/10 &  114 *",
+      "score": "276/10 &  223/4 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: South Africa Women 276/10 &  114 * v India Women 457/10 "
+        "desc": "Match update: South Africa Women 276/10 &  223/4 * v India Women 457/10 "
       }
     ],
     "playingXI": {
@@ -218,14 +218,14 @@ const MATCHES_DATA = [
   {
     "id": "live_3",
     "tournament": "International Tour & Series 2026",
-    "format": "Test",
+    "format": "T20I",
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Mountaineers",
-      "short": "MOU",
-      "flag": "🏏",
-      "score": "372/8",
+      "name": "New Zealand Women",
+      "short": "NEW",
+      "flag": "🇳🇿",
+      "score": "169/3",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -233,23 +233,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Matabeleland Tuskers",
-      "short": "MAT",
-      "flag": "🏏",
-      "score": "113/10 &  303/7 *",
+      "name": "Bangladesh Women",
+      "short": "BAN",
+      "flag": "🇧🇩",
+      "score": "104/7 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Mountaineers",
-    "currentBatting": "Matabeleland Tuskers",
-    "situation": "Live in progress: Mountaineers vs Matabeleland Tuskers",
+    "battingFirst": "New Zealand Women",
+    "currentBatting": "Bangladesh Women",
+    "situation": "Live in progress: New Zealand Women vs Bangladesh Women",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Mountaineers vs Matabeleland Tuskers underway",
+    "toss": "New Zealand Women vs Bangladesh Women underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -287,49 +287,49 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Mountaineers 372/8  v Matabeleland Tuskers 113/10 &  303/7 *"
+        "desc": "Match update: New Zealand Women 169/3  v Bangladesh Women 104/7 *"
       }
     ],
     "playingXI": {
       "home": [
-        "Mountaineers Squad Player 1",
-        "Mountaineers Squad Player 2",
-        "Mountaineers Squad Player 3",
-        "Mountaineers Squad Player 4",
-        "Mountaineers Squad Player 5",
-        "Mountaineers Squad Player 6",
-        "Mountaineers Squad Player 7",
-        "Mountaineers Squad Player 8",
-        "Mountaineers Squad Player 9",
-        "Mountaineers Squad Player 10",
-        "Mountaineers Squad Player 11"
+        "New Zealand Women Squad Player 1",
+        "New Zealand Women Squad Player 2",
+        "New Zealand Women Squad Player 3",
+        "New Zealand Women Squad Player 4",
+        "New Zealand Women Squad Player 5",
+        "New Zealand Women Squad Player 6",
+        "New Zealand Women Squad Player 7",
+        "New Zealand Women Squad Player 8",
+        "New Zealand Women Squad Player 9",
+        "New Zealand Women Squad Player 10",
+        "New Zealand Women Squad Player 11"
       ],
       "away": [
-        "Matabeleland Tuskers Squad Player 1",
-        "Matabeleland Tuskers Squad Player 2",
-        "Matabeleland Tuskers Squad Player 3",
-        "Matabeleland Tuskers Squad Player 4",
-        "Matabeleland Tuskers Squad Player 5",
-        "Matabeleland Tuskers Squad Player 6",
-        "Matabeleland Tuskers Squad Player 7",
-        "Matabeleland Tuskers Squad Player 8",
-        "Matabeleland Tuskers Squad Player 9",
-        "Matabeleland Tuskers Squad Player 10",
-        "Matabeleland Tuskers Squad Player 11"
+        "Bangladesh Women Squad Player 1",
+        "Bangladesh Women Squad Player 2",
+        "Bangladesh Women Squad Player 3",
+        "Bangladesh Women Squad Player 4",
+        "Bangladesh Women Squad Player 5",
+        "Bangladesh Women Squad Player 6",
+        "Bangladesh Women Squad Player 7",
+        "Bangladesh Women Squad Player 8",
+        "Bangladesh Women Squad Player 9",
+        "Bangladesh Women Squad Player 10",
+        "Bangladesh Women Squad Player 11"
       ]
     }
   },
   {
     "id": "live_4",
     "tournament": "International Tour & Series 2026",
-    "format": "Test",
+    "format": "ODI",
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Mashonaland Eagles",
-      "short": "MAS",
+      "name": "Nepal",
+      "short": "NEP",
       "flag": "🏏",
-      "score": "91/8 &  115/10 *",
+      "score": "172/7 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -337,23 +337,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Southern Rocks",
-      "short": "SOU",
+      "name": "Jersey",
+      "short": "JER",
       "flag": "🏏",
-      "score": "237/10 &  265/10",
+      "score": "168/9",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Mashonaland Eagles",
-    "currentBatting": "Mashonaland Eagles",
-    "situation": "Live in progress: Mashonaland Eagles vs Southern Rocks",
+    "battingFirst": "Nepal",
+    "currentBatting": "Nepal",
+    "situation": "Live in progress: Nepal vs Jersey",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Mashonaland Eagles vs Southern Rocks underway",
+    "toss": "Nepal vs Jersey underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -391,35 +391,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Mashonaland Eagles 91/8 &  115/10 * v Southern Rocks 237/10 &  265/10 "
+        "desc": "Match update: Nepal 172/7 * v Jersey 168/9 "
       }
     ],
     "playingXI": {
       "home": [
-        "Mashonaland Eagles Squad Player 1",
-        "Mashonaland Eagles Squad Player 2",
-        "Mashonaland Eagles Squad Player 3",
-        "Mashonaland Eagles Squad Player 4",
-        "Mashonaland Eagles Squad Player 5",
-        "Mashonaland Eagles Squad Player 6",
-        "Mashonaland Eagles Squad Player 7",
-        "Mashonaland Eagles Squad Player 8",
-        "Mashonaland Eagles Squad Player 9",
-        "Mashonaland Eagles Squad Player 10",
-        "Mashonaland Eagles Squad Player 11"
+        "Nepal Squad Player 1",
+        "Nepal Squad Player 2",
+        "Nepal Squad Player 3",
+        "Nepal Squad Player 4",
+        "Nepal Squad Player 5",
+        "Nepal Squad Player 6",
+        "Nepal Squad Player 7",
+        "Nepal Squad Player 8",
+        "Nepal Squad Player 9",
+        "Nepal Squad Player 10",
+        "Nepal Squad Player 11"
       ],
       "away": [
-        "Southern Rocks Squad Player 1",
-        "Southern Rocks Squad Player 2",
-        "Southern Rocks Squad Player 3",
-        "Southern Rocks Squad Player 4",
-        "Southern Rocks Squad Player 5",
-        "Southern Rocks Squad Player 6",
-        "Southern Rocks Squad Player 7",
-        "Southern Rocks Squad Player 8",
-        "Southern Rocks Squad Player 9",
-        "Southern Rocks Squad Player 10",
-        "Southern Rocks Squad Player 11"
+        "Jersey Squad Player 1",
+        "Jersey Squad Player 2",
+        "Jersey Squad Player 3",
+        "Jersey Squad Player 4",
+        "Jersey Squad Player 5",
+        "Jersey Squad Player 6",
+        "Jersey Squad Player 7",
+        "Jersey Squad Player 8",
+        "Jersey Squad Player 9",
+        "Jersey Squad Player 10",
+        "Jersey Squad Player 11"
       ]
     }
   },
