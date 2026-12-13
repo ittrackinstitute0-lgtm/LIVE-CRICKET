@@ -10,14 +10,14 @@ const MATCHES_DATA = [
   {
     "id": "live_1",
     "tournament": "International Tour & Series 2026",
-    "format": "Test",
+    "format": "ODI",
     "status": "live",
     "featured": true,
     "teamHome": {
-      "name": "Australia",
-      "short": "AUS",
-      "flag": "🇦🇺",
-      "score": "241/5 &  379/10 *",
+      "name": "India",
+      "short": "IND",
+      "flag": "🇮🇳",
+      "score": "340/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -25,23 +25,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "New Zealand",
-      "short": "NEW",
-      "flag": "🇳🇿",
-      "score": "480/10",
+      "name": "Sri Lanka",
+      "short": "SRI",
+      "flag": "🇱🇰",
+      "score": "345/4 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Australia",
-    "currentBatting": "Australia",
-    "situation": "Live in progress: Australia vs New Zealand",
+    "battingFirst": "India",
+    "currentBatting": "Sri Lanka",
+    "situation": "Live in progress: India vs Sri Lanka",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Australia vs New Zealand underway",
+    "toss": "India vs Sri Lanka underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -79,49 +79,49 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Australia 241/5 &  379/10 * v New Zealand 480/10 "
+        "desc": "Match update: India 340/10  v Sri Lanka 345/4 *"
       }
     ],
     "playingXI": {
       "home": [
-        "Australia Squad Player 1",
-        "Australia Squad Player 2",
-        "Australia Squad Player 3",
-        "Australia Squad Player 4",
-        "Australia Squad Player 5",
-        "Australia Squad Player 6",
-        "Australia Squad Player 7",
-        "Australia Squad Player 8",
-        "Australia Squad Player 9",
-        "Australia Squad Player 10",
-        "Australia Squad Player 11"
+        "India Squad Player 1",
+        "India Squad Player 2",
+        "India Squad Player 3",
+        "India Squad Player 4",
+        "India Squad Player 5",
+        "India Squad Player 6",
+        "India Squad Player 7",
+        "India Squad Player 8",
+        "India Squad Player 9",
+        "India Squad Player 10",
+        "India Squad Player 11"
       ],
       "away": [
-        "New Zealand Squad Player 1",
-        "New Zealand Squad Player 2",
-        "New Zealand Squad Player 3",
-        "New Zealand Squad Player 4",
-        "New Zealand Squad Player 5",
-        "New Zealand Squad Player 6",
-        "New Zealand Squad Player 7",
-        "New Zealand Squad Player 8",
-        "New Zealand Squad Player 9",
-        "New Zealand Squad Player 10",
-        "New Zealand Squad Player 11"
+        "Sri Lanka Squad Player 1",
+        "Sri Lanka Squad Player 2",
+        "Sri Lanka Squad Player 3",
+        "Sri Lanka Squad Player 4",
+        "Sri Lanka Squad Player 5",
+        "Sri Lanka Squad Player 6",
+        "Sri Lanka Squad Player 7",
+        "Sri Lanka Squad Player 8",
+        "Sri Lanka Squad Player 9",
+        "Sri Lanka Squad Player 10",
+        "Sri Lanka Squad Player 11"
       ]
     }
   },
   {
     "id": "live_2",
     "tournament": "International Tour & Series 2026",
-    "format": "T20I",
+    "format": "ODI",
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "West Indies Women",
-      "short": "WES",
-      "flag": "🌴",
-      "score": "131/7 *",
+      "name": "Bengaluru Strikers",
+      "short": "BEN",
+      "flag": "🏏",
+      "score": "102/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -129,23 +129,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Pakistan Women",
-      "short": "PAK",
-      "flag": "🇵🇰",
-      "score": "128/9",
+      "name": "Chennai Singams",
+      "short": "CHE",
+      "flag": "🏏",
+      "score": "106/3 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "West Indies Women",
-    "currentBatting": "West Indies Women",
-    "situation": "Live in progress: West Indies Women vs Pakistan Women",
+    "battingFirst": "Bengaluru Strikers",
+    "currentBatting": "Chennai Singams",
+    "situation": "Live in progress: Bengaluru Strikers vs Chennai Singams",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "West Indies Women vs Pakistan Women underway",
+    "toss": "Bengaluru Strikers vs Chennai Singams underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -183,49 +183,49 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: West Indies Women 131/7 * v Pakistan Women 128/9 "
+        "desc": "Match update: Bengaluru Strikers 102/10  v Chennai Singams 106/3 *"
       }
     ],
     "playingXI": {
       "home": [
-        "West Indies Women Squad Player 1",
-        "West Indies Women Squad Player 2",
-        "West Indies Women Squad Player 3",
-        "West Indies Women Squad Player 4",
-        "West Indies Women Squad Player 5",
-        "West Indies Women Squad Player 6",
-        "West Indies Women Squad Player 7",
-        "West Indies Women Squad Player 8",
-        "West Indies Women Squad Player 9",
-        "West Indies Women Squad Player 10",
-        "West Indies Women Squad Player 11"
+        "Bengaluru Strikers Squad Player 1",
+        "Bengaluru Strikers Squad Player 2",
+        "Bengaluru Strikers Squad Player 3",
+        "Bengaluru Strikers Squad Player 4",
+        "Bengaluru Strikers Squad Player 5",
+        "Bengaluru Strikers Squad Player 6",
+        "Bengaluru Strikers Squad Player 7",
+        "Bengaluru Strikers Squad Player 8",
+        "Bengaluru Strikers Squad Player 9",
+        "Bengaluru Strikers Squad Player 10",
+        "Bengaluru Strikers Squad Player 11"
       ],
       "away": [
-        "Pakistan Women Squad Player 1",
-        "Pakistan Women Squad Player 2",
-        "Pakistan Women Squad Player 3",
-        "Pakistan Women Squad Player 4",
-        "Pakistan Women Squad Player 5",
-        "Pakistan Women Squad Player 6",
-        "Pakistan Women Squad Player 7",
-        "Pakistan Women Squad Player 8",
-        "Pakistan Women Squad Player 9",
-        "Pakistan Women Squad Player 10",
-        "Pakistan Women Squad Player 11"
+        "Chennai Singams Squad Player 1",
+        "Chennai Singams Squad Player 2",
+        "Chennai Singams Squad Player 3",
+        "Chennai Singams Squad Player 4",
+        "Chennai Singams Squad Player 5",
+        "Chennai Singams Squad Player 6",
+        "Chennai Singams Squad Player 7",
+        "Chennai Singams Squad Player 8",
+        "Chennai Singams Squad Player 9",
+        "Chennai Singams Squad Player 10",
+        "Chennai Singams Squad Player 11"
       ]
     }
   },
   {
     "id": "live_3",
     "tournament": "International Tour & Series 2026",
-    "format": "T20I",
-    "status": "upcoming",
+    "format": "ODI",
+    "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Bauhinia Stars Women",
-      "short": "BAU",
+      "name": "Desert Vipers",
+      "short": "DES",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "173/5",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -233,23 +233,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Jade Jets Women",
-      "short": "JAD",
+      "name": "Gulf Giants",
+      "short": "GUL",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "138/7 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Bauhinia Stars Women",
-    "currentBatting": "Jade Jets Women",
-    "situation": "Live in progress: Bauhinia Stars Women vs Jade Jets Women",
+    "battingFirst": "Desert Vipers",
+    "currentBatting": "Gulf Giants",
+    "situation": "Live in progress: Desert Vipers vs Gulf Giants",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Bauhinia Stars Women vs Jade Jets Women underway",
+    "toss": "Desert Vipers vs Gulf Giants underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -287,35 +287,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Bauhinia Stars Women v Jade Jets Women"
+        "desc": "Match update: Desert Vipers 173/5  v Gulf Giants 138/7 *"
       }
     ],
     "playingXI": {
       "home": [
-        "Bauhinia Stars Women Squad Player 1",
-        "Bauhinia Stars Women Squad Player 2",
-        "Bauhinia Stars Women Squad Player 3",
-        "Bauhinia Stars Women Squad Player 4",
-        "Bauhinia Stars Women Squad Player 5",
-        "Bauhinia Stars Women Squad Player 6",
-        "Bauhinia Stars Women Squad Player 7",
-        "Bauhinia Stars Women Squad Player 8",
-        "Bauhinia Stars Women Squad Player 9",
-        "Bauhinia Stars Women Squad Player 10",
-        "Bauhinia Stars Women Squad Player 11"
+        "Desert Vipers Squad Player 1",
+        "Desert Vipers Squad Player 2",
+        "Desert Vipers Squad Player 3",
+        "Desert Vipers Squad Player 4",
+        "Desert Vipers Squad Player 5",
+        "Desert Vipers Squad Player 6",
+        "Desert Vipers Squad Player 7",
+        "Desert Vipers Squad Player 8",
+        "Desert Vipers Squad Player 9",
+        "Desert Vipers Squad Player 10",
+        "Desert Vipers Squad Player 11"
       ],
       "away": [
-        "Jade Jets Women Squad Player 1",
-        "Jade Jets Women Squad Player 2",
-        "Jade Jets Women Squad Player 3",
-        "Jade Jets Women Squad Player 4",
-        "Jade Jets Women Squad Player 5",
-        "Jade Jets Women Squad Player 6",
-        "Jade Jets Women Squad Player 7",
-        "Jade Jets Women Squad Player 8",
-        "Jade Jets Women Squad Player 9",
-        "Jade Jets Women Squad Player 10",
-        "Jade Jets Women Squad Player 11"
+        "Gulf Giants Squad Player 1",
+        "Gulf Giants Squad Player 2",
+        "Gulf Giants Squad Player 3",
+        "Gulf Giants Squad Player 4",
+        "Gulf Giants Squad Player 5",
+        "Gulf Giants Squad Player 6",
+        "Gulf Giants Squad Player 7",
+        "Gulf Giants Squad Player 8",
+        "Gulf Giants Squad Player 9",
+        "Gulf Giants Squad Player 10",
+        "Gulf Giants Squad Player 11"
       ]
     }
   },
@@ -326,9 +326,9 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Kuwait",
-      "short": "KUW",
-      "flag": "🏏",
+      "name": "South Africa",
+      "short": "SOU",
+      "flag": "🇿🇦",
       "score": "In Progress",
       "overs": "Live",
       "runs": 150,
@@ -337,23 +337,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Uganda",
-      "short": "UGA",
-      "flag": "🏏",
-      "score": "8 *",
+      "name": "Bangladesh",
+      "short": "BAN",
+      "flag": "🇧🇩",
+      "score": "32/5 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Kuwait",
-    "currentBatting": "Uganda",
-    "situation": "Live in progress: Kuwait vs Uganda",
+    "battingFirst": "South Africa",
+    "currentBatting": "Bangladesh",
+    "situation": "Live in progress: South Africa vs Bangladesh",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Kuwait vs Uganda underway",
+    "toss": "South Africa vs Bangladesh underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -391,35 +391,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Kuwait v Uganda 8 *"
+        "desc": "Match update: South Africa v Bangladesh 32/5 *"
       }
     ],
     "playingXI": {
       "home": [
-        "Kuwait Squad Player 1",
-        "Kuwait Squad Player 2",
-        "Kuwait Squad Player 3",
-        "Kuwait Squad Player 4",
-        "Kuwait Squad Player 5",
-        "Kuwait Squad Player 6",
-        "Kuwait Squad Player 7",
-        "Kuwait Squad Player 8",
-        "Kuwait Squad Player 9",
-        "Kuwait Squad Player 10",
-        "Kuwait Squad Player 11"
+        "South Africa Squad Player 1",
+        "South Africa Squad Player 2",
+        "South Africa Squad Player 3",
+        "South Africa Squad Player 4",
+        "South Africa Squad Player 5",
+        "South Africa Squad Player 6",
+        "South Africa Squad Player 7",
+        "South Africa Squad Player 8",
+        "South Africa Squad Player 9",
+        "South Africa Squad Player 10",
+        "South Africa Squad Player 11"
       ],
       "away": [
-        "Uganda Squad Player 1",
-        "Uganda Squad Player 2",
-        "Uganda Squad Player 3",
-        "Uganda Squad Player 4",
-        "Uganda Squad Player 5",
-        "Uganda Squad Player 6",
-        "Uganda Squad Player 7",
-        "Uganda Squad Player 8",
-        "Uganda Squad Player 9",
-        "Uganda Squad Player 10",
-        "Uganda Squad Player 11"
+        "Bangladesh Squad Player 1",
+        "Bangladesh Squad Player 2",
+        "Bangladesh Squad Player 3",
+        "Bangladesh Squad Player 4",
+        "Bangladesh Squad Player 5",
+        "Bangladesh Squad Player 6",
+        "Bangladesh Squad Player 7",
+        "Bangladesh Squad Player 8",
+        "Bangladesh Squad Player 9",
+        "Bangladesh Squad Player 10",
+        "Bangladesh Squad Player 11"
       ]
     }
   },
