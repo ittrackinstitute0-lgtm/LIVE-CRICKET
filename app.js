@@ -10,14 +10,14 @@ const MATCHES_DATA = [
   {
     "id": "live_1",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "Test",
     "status": "live",
     "featured": true,
     "teamHome": {
-      "name": "India",
-      "short": "IND",
-      "flag": "🇮🇳",
-      "score": "340/10",
+      "name": "Peshawar Region Blues",
+      "short": "PES",
+      "flag": "🏏",
+      "score": "115/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -25,23 +25,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Sri Lanka",
-      "short": "SRI",
-      "flag": "🇱🇰",
-      "score": "345/4 *",
+      "name": "Sialkot Region Blues",
+      "short": "SIA",
+      "flag": "🏏",
+      "score": "155/7 &  248/10 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "India",
-    "currentBatting": "Sri Lanka",
-    "situation": "Live in progress: India vs Sri Lanka",
+    "battingFirst": "Peshawar Region Blues",
+    "currentBatting": "Sialkot Region Blues",
+    "situation": "Live in progress: Peshawar Region Blues vs Sialkot Region Blues",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "India vs Sri Lanka underway",
+    "toss": "Peshawar Region Blues vs Sialkot Region Blues underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -79,35 +79,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: India 340/10  v Sri Lanka 345/4 *"
+        "desc": "Match update: Peshawar Region Blues 115/10  v Sialkot Region Blues 155/7 &  248/10 *"
       }
     ],
     "playingXI": {
       "home": [
-        "India Squad Player 1",
-        "India Squad Player 2",
-        "India Squad Player 3",
-        "India Squad Player 4",
-        "India Squad Player 5",
-        "India Squad Player 6",
-        "India Squad Player 7",
-        "India Squad Player 8",
-        "India Squad Player 9",
-        "India Squad Player 10",
-        "India Squad Player 11"
+        "Peshawar Region Blues Squad Player 1",
+        "Peshawar Region Blues Squad Player 2",
+        "Peshawar Region Blues Squad Player 3",
+        "Peshawar Region Blues Squad Player 4",
+        "Peshawar Region Blues Squad Player 5",
+        "Peshawar Region Blues Squad Player 6",
+        "Peshawar Region Blues Squad Player 7",
+        "Peshawar Region Blues Squad Player 8",
+        "Peshawar Region Blues Squad Player 9",
+        "Peshawar Region Blues Squad Player 10",
+        "Peshawar Region Blues Squad Player 11"
       ],
       "away": [
-        "Sri Lanka Squad Player 1",
-        "Sri Lanka Squad Player 2",
-        "Sri Lanka Squad Player 3",
-        "Sri Lanka Squad Player 4",
-        "Sri Lanka Squad Player 5",
-        "Sri Lanka Squad Player 6",
-        "Sri Lanka Squad Player 7",
-        "Sri Lanka Squad Player 8",
-        "Sri Lanka Squad Player 9",
-        "Sri Lanka Squad Player 10",
-        "Sri Lanka Squad Player 11"
+        "Sialkot Region Blues Squad Player 1",
+        "Sialkot Region Blues Squad Player 2",
+        "Sialkot Region Blues Squad Player 3",
+        "Sialkot Region Blues Squad Player 4",
+        "Sialkot Region Blues Squad Player 5",
+        "Sialkot Region Blues Squad Player 6",
+        "Sialkot Region Blues Squad Player 7",
+        "Sialkot Region Blues Squad Player 8",
+        "Sialkot Region Blues Squad Player 9",
+        "Sialkot Region Blues Squad Player 10",
+        "Sialkot Region Blues Squad Player 11"
       ]
     }
   },
@@ -118,10 +118,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Bengaluru Strikers",
-      "short": "BEN",
+      "name": "Nepal",
+      "short": "NEP",
       "flag": "🏏",
-      "score": "102/10",
+      "score": "200/5 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -129,23 +129,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Chennai Singams",
-      "short": "CHE",
+      "name": "Canada",
+      "short": "CAN",
       "flag": "🏏",
-      "score": "106/3 *",
+      "score": "199/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Bengaluru Strikers",
-    "currentBatting": "Chennai Singams",
-    "situation": "Live in progress: Bengaluru Strikers vs Chennai Singams",
+    "battingFirst": "Nepal",
+    "currentBatting": "Nepal",
+    "situation": "Live in progress: Nepal vs Canada",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Bengaluru Strikers vs Chennai Singams underway",
+    "toss": "Nepal vs Canada underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -183,35 +183,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Bengaluru Strikers 102/10  v Chennai Singams 106/3 *"
+        "desc": "Match update: Nepal 200/5 * v Canada 199/10 "
       }
     ],
     "playingXI": {
       "home": [
-        "Bengaluru Strikers Squad Player 1",
-        "Bengaluru Strikers Squad Player 2",
-        "Bengaluru Strikers Squad Player 3",
-        "Bengaluru Strikers Squad Player 4",
-        "Bengaluru Strikers Squad Player 5",
-        "Bengaluru Strikers Squad Player 6",
-        "Bengaluru Strikers Squad Player 7",
-        "Bengaluru Strikers Squad Player 8",
-        "Bengaluru Strikers Squad Player 9",
-        "Bengaluru Strikers Squad Player 10",
-        "Bengaluru Strikers Squad Player 11"
+        "Nepal Squad Player 1",
+        "Nepal Squad Player 2",
+        "Nepal Squad Player 3",
+        "Nepal Squad Player 4",
+        "Nepal Squad Player 5",
+        "Nepal Squad Player 6",
+        "Nepal Squad Player 7",
+        "Nepal Squad Player 8",
+        "Nepal Squad Player 9",
+        "Nepal Squad Player 10",
+        "Nepal Squad Player 11"
       ],
       "away": [
-        "Chennai Singams Squad Player 1",
-        "Chennai Singams Squad Player 2",
-        "Chennai Singams Squad Player 3",
-        "Chennai Singams Squad Player 4",
-        "Chennai Singams Squad Player 5",
-        "Chennai Singams Squad Player 6",
-        "Chennai Singams Squad Player 7",
-        "Chennai Singams Squad Player 8",
-        "Chennai Singams Squad Player 9",
-        "Chennai Singams Squad Player 10",
-        "Chennai Singams Squad Player 11"
+        "Canada Squad Player 1",
+        "Canada Squad Player 2",
+        "Canada Squad Player 3",
+        "Canada Squad Player 4",
+        "Canada Squad Player 5",
+        "Canada Squad Player 6",
+        "Canada Squad Player 7",
+        "Canada Squad Player 8",
+        "Canada Squad Player 9",
+        "Canada Squad Player 10",
+        "Canada Squad Player 11"
       ]
     }
   },
@@ -222,10 +222,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Desert Vipers",
-      "short": "DES",
+      "name": "Jersey",
+      "short": "JER",
       "flag": "🏏",
-      "score": "173/5",
+      "score": "163/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -233,23 +233,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Gulf Giants",
-      "short": "GUL",
+      "name": "Namibia",
+      "short": "NAM",
       "flag": "🏏",
-      "score": "138/7 *",
+      "score": "165/4 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Desert Vipers",
-    "currentBatting": "Gulf Giants",
-    "situation": "Live in progress: Desert Vipers vs Gulf Giants",
+    "battingFirst": "Jersey",
+    "currentBatting": "Namibia",
+    "situation": "Live in progress: Jersey vs Namibia",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Desert Vipers vs Gulf Giants underway",
+    "toss": "Jersey vs Namibia underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -287,35 +287,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Desert Vipers 173/5  v Gulf Giants 138/7 *"
+        "desc": "Match update: Jersey 163/10  v Namibia 165/4 *"
       }
     ],
     "playingXI": {
       "home": [
-        "Desert Vipers Squad Player 1",
-        "Desert Vipers Squad Player 2",
-        "Desert Vipers Squad Player 3",
-        "Desert Vipers Squad Player 4",
-        "Desert Vipers Squad Player 5",
-        "Desert Vipers Squad Player 6",
-        "Desert Vipers Squad Player 7",
-        "Desert Vipers Squad Player 8",
-        "Desert Vipers Squad Player 9",
-        "Desert Vipers Squad Player 10",
-        "Desert Vipers Squad Player 11"
+        "Jersey Squad Player 1",
+        "Jersey Squad Player 2",
+        "Jersey Squad Player 3",
+        "Jersey Squad Player 4",
+        "Jersey Squad Player 5",
+        "Jersey Squad Player 6",
+        "Jersey Squad Player 7",
+        "Jersey Squad Player 8",
+        "Jersey Squad Player 9",
+        "Jersey Squad Player 10",
+        "Jersey Squad Player 11"
       ],
       "away": [
-        "Gulf Giants Squad Player 1",
-        "Gulf Giants Squad Player 2",
-        "Gulf Giants Squad Player 3",
-        "Gulf Giants Squad Player 4",
-        "Gulf Giants Squad Player 5",
-        "Gulf Giants Squad Player 6",
-        "Gulf Giants Squad Player 7",
-        "Gulf Giants Squad Player 8",
-        "Gulf Giants Squad Player 9",
-        "Gulf Giants Squad Player 10",
-        "Gulf Giants Squad Player 11"
+        "Namibia Squad Player 1",
+        "Namibia Squad Player 2",
+        "Namibia Squad Player 3",
+        "Namibia Squad Player 4",
+        "Namibia Squad Player 5",
+        "Namibia Squad Player 6",
+        "Namibia Squad Player 7",
+        "Namibia Squad Player 8",
+        "Namibia Squad Player 9",
+        "Namibia Squad Player 10",
+        "Namibia Squad Player 11"
       ]
     }
   },
@@ -326,10 +326,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "South Africa",
-      "short": "SOU",
-      "flag": "🇿🇦",
-      "score": "In Progress",
+      "name": "Assam",
+      "short": "ASS",
+      "flag": "🏏",
+      "score": "256/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -337,23 +337,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Bangladesh",
-      "short": "BAN",
-      "flag": "🇧🇩",
-      "score": "32/5 *",
+      "name": "Keralam",
+      "short": "KER",
+      "flag": "🏏",
+      "score": "283/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "South Africa",
-    "currentBatting": "Bangladesh",
-    "situation": "Live in progress: South Africa vs Bangladesh",
+    "battingFirst": "Assam",
+    "currentBatting": "Assam",
+    "situation": "Live in progress: Assam vs Keralam",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "South Africa vs Bangladesh underway",
+    "toss": "Assam vs Keralam underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -391,35 +391,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: South Africa v Bangladesh 32/5 *"
+        "desc": "Match update: Assam 256/10 * v Keralam 283/10 "
       }
     ],
     "playingXI": {
       "home": [
-        "South Africa Squad Player 1",
-        "South Africa Squad Player 2",
-        "South Africa Squad Player 3",
-        "South Africa Squad Player 4",
-        "South Africa Squad Player 5",
-        "South Africa Squad Player 6",
-        "South Africa Squad Player 7",
-        "South Africa Squad Player 8",
-        "South Africa Squad Player 9",
-        "South Africa Squad Player 10",
-        "South Africa Squad Player 11"
+        "Assam Squad Player 1",
+        "Assam Squad Player 2",
+        "Assam Squad Player 3",
+        "Assam Squad Player 4",
+        "Assam Squad Player 5",
+        "Assam Squad Player 6",
+        "Assam Squad Player 7",
+        "Assam Squad Player 8",
+        "Assam Squad Player 9",
+        "Assam Squad Player 10",
+        "Assam Squad Player 11"
       ],
       "away": [
-        "Bangladesh Squad Player 1",
-        "Bangladesh Squad Player 2",
-        "Bangladesh Squad Player 3",
-        "Bangladesh Squad Player 4",
-        "Bangladesh Squad Player 5",
-        "Bangladesh Squad Player 6",
-        "Bangladesh Squad Player 7",
-        "Bangladesh Squad Player 8",
-        "Bangladesh Squad Player 9",
-        "Bangladesh Squad Player 10",
-        "Bangladesh Squad Player 11"
+        "Keralam Squad Player 1",
+        "Keralam Squad Player 2",
+        "Keralam Squad Player 3",
+        "Keralam Squad Player 4",
+        "Keralam Squad Player 5",
+        "Keralam Squad Player 6",
+        "Keralam Squad Player 7",
+        "Keralam Squad Player 8",
+        "Keralam Squad Player 9",
+        "Keralam Squad Player 10",
+        "Keralam Squad Player 11"
       ]
     }
   },
