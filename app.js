@@ -17,7 +17,7 @@ const MATCHES_DATA = [
       "name": "Peshawar Region Blues",
       "short": "PES",
       "flag": "🏏",
-      "score": "115/10",
+      "score": "115/10 &  217/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "Sialkot Region Blues",
       "short": "SIA",
       "flag": "🏏",
-      "score": "155/7 &  248/10 *",
+      "score": "248/10 &  206/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -36,7 +36,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Peshawar Region Blues",
-    "currentBatting": "Sialkot Region Blues",
+    "currentBatting": "Peshawar Region Blues",
     "situation": "Live in progress: Peshawar Region Blues vs Sialkot Region Blues",
     "crr": "4.25",
     "rrr": "5.10",
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Peshawar Region Blues 115/10  v Sialkot Region Blues 155/7 &  248/10 *"
+        "desc": "Match update: Peshawar Region Blues 115/10 &  217/10 * v Sialkot Region Blues 248/10 &  206/10 "
       }
     ],
     "playingXI": {
@@ -118,10 +118,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Nepal",
-      "short": "NEP",
+      "name": "Italy",
+      "short": "ITA",
       "flag": "🏏",
-      "score": "200/5 *",
+      "score": "271/6 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -129,23 +129,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Canada",
-      "short": "CAN",
+      "name": "Uganda",
+      "short": "UGA",
       "flag": "🏏",
-      "score": "199/10",
+      "score": "269/8",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Nepal",
-    "currentBatting": "Nepal",
-    "situation": "Live in progress: Nepal vs Canada",
+    "battingFirst": "Italy",
+    "currentBatting": "Italy",
+    "situation": "Live in progress: Italy vs Uganda",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Nepal vs Canada underway",
+    "toss": "Italy vs Uganda underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -183,35 +183,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Nepal 200/5 * v Canada 199/10 "
+        "desc": "Match update: Italy 271/6 * v Uganda 269/8 "
       }
     ],
     "playingXI": {
       "home": [
-        "Nepal Squad Player 1",
-        "Nepal Squad Player 2",
-        "Nepal Squad Player 3",
-        "Nepal Squad Player 4",
-        "Nepal Squad Player 5",
-        "Nepal Squad Player 6",
-        "Nepal Squad Player 7",
-        "Nepal Squad Player 8",
-        "Nepal Squad Player 9",
-        "Nepal Squad Player 10",
-        "Nepal Squad Player 11"
+        "Italy Squad Player 1",
+        "Italy Squad Player 2",
+        "Italy Squad Player 3",
+        "Italy Squad Player 4",
+        "Italy Squad Player 5",
+        "Italy Squad Player 6",
+        "Italy Squad Player 7",
+        "Italy Squad Player 8",
+        "Italy Squad Player 9",
+        "Italy Squad Player 10",
+        "Italy Squad Player 11"
       ],
       "away": [
-        "Canada Squad Player 1",
-        "Canada Squad Player 2",
-        "Canada Squad Player 3",
-        "Canada Squad Player 4",
-        "Canada Squad Player 5",
-        "Canada Squad Player 6",
-        "Canada Squad Player 7",
-        "Canada Squad Player 8",
-        "Canada Squad Player 9",
-        "Canada Squad Player 10",
-        "Canada Squad Player 11"
+        "Uganda Squad Player 1",
+        "Uganda Squad Player 2",
+        "Uganda Squad Player 3",
+        "Uganda Squad Player 4",
+        "Uganda Squad Player 5",
+        "Uganda Squad Player 6",
+        "Uganda Squad Player 7",
+        "Uganda Squad Player 8",
+        "Uganda Squad Player 9",
+        "Uganda Squad Player 10",
+        "Uganda Squad Player 11"
       ]
     }
   },
@@ -222,10 +222,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Jersey",
-      "short": "JER",
+      "name": "Kuwait",
+      "short": "KUW",
       "flag": "🏏",
-      "score": "163/10",
+      "score": "208/3 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -233,23 +233,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Namibia",
-      "short": "NAM",
+      "name": "United Arab Emirates",
+      "short": "UNI",
       "flag": "🏏",
-      "score": "165/4 *",
+      "score": "205/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Jersey",
-    "currentBatting": "Namibia",
-    "situation": "Live in progress: Jersey vs Namibia",
+    "battingFirst": "Kuwait",
+    "currentBatting": "Kuwait",
+    "situation": "Live in progress: Kuwait vs United Arab Emirates",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Jersey vs Namibia underway",
+    "toss": "Kuwait vs United Arab Emirates underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -287,49 +287,49 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Jersey 163/10  v Namibia 165/4 *"
+        "desc": "Match update: Kuwait 208/3 * v United Arab Emirates 205/10 "
       }
     ],
     "playingXI": {
       "home": [
-        "Jersey Squad Player 1",
-        "Jersey Squad Player 2",
-        "Jersey Squad Player 3",
-        "Jersey Squad Player 4",
-        "Jersey Squad Player 5",
-        "Jersey Squad Player 6",
-        "Jersey Squad Player 7",
-        "Jersey Squad Player 8",
-        "Jersey Squad Player 9",
-        "Jersey Squad Player 10",
-        "Jersey Squad Player 11"
+        "Kuwait Squad Player 1",
+        "Kuwait Squad Player 2",
+        "Kuwait Squad Player 3",
+        "Kuwait Squad Player 4",
+        "Kuwait Squad Player 5",
+        "Kuwait Squad Player 6",
+        "Kuwait Squad Player 7",
+        "Kuwait Squad Player 8",
+        "Kuwait Squad Player 9",
+        "Kuwait Squad Player 10",
+        "Kuwait Squad Player 11"
       ],
       "away": [
-        "Namibia Squad Player 1",
-        "Namibia Squad Player 2",
-        "Namibia Squad Player 3",
-        "Namibia Squad Player 4",
-        "Namibia Squad Player 5",
-        "Namibia Squad Player 6",
-        "Namibia Squad Player 7",
-        "Namibia Squad Player 8",
-        "Namibia Squad Player 9",
-        "Namibia Squad Player 10",
-        "Namibia Squad Player 11"
+        "United Arab Emirates Squad Player 1",
+        "United Arab Emirates Squad Player 2",
+        "United Arab Emirates Squad Player 3",
+        "United Arab Emirates Squad Player 4",
+        "United Arab Emirates Squad Player 5",
+        "United Arab Emirates Squad Player 6",
+        "United Arab Emirates Squad Player 7",
+        "United Arab Emirates Squad Player 8",
+        "United Arab Emirates Squad Player 9",
+        "United Arab Emirates Squad Player 10",
+        "United Arab Emirates Squad Player 11"
       ]
     }
   },
   {
     "id": "live_4",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "T20I",
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Assam",
-      "short": "ASS",
+      "name": "Bagmati Province Women",
+      "short": "BAG",
       "flag": "🏏",
-      "score": "256/10 *",
+      "score": "99/8 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -337,23 +337,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Keralam",
-      "short": "KER",
+      "name": "Koshi Province Women",
+      "short": "KOS",
       "flag": "🏏",
-      "score": "283/10",
+      "score": "118/2",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Assam",
-    "currentBatting": "Assam",
-    "situation": "Live in progress: Assam vs Keralam",
+    "battingFirst": "Bagmati Province Women",
+    "currentBatting": "Bagmati Province Women",
+    "situation": "Live in progress: Bagmati Province Women vs Koshi Province Women",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Assam vs Keralam underway",
+    "toss": "Bagmati Province Women vs Koshi Province Women underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -391,35 +391,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Assam 256/10 * v Keralam 283/10 "
+        "desc": "Match update: Bagmati Province Women 99/8 * v Koshi Province Women 118/2 "
       }
     ],
     "playingXI": {
       "home": [
-        "Assam Squad Player 1",
-        "Assam Squad Player 2",
-        "Assam Squad Player 3",
-        "Assam Squad Player 4",
-        "Assam Squad Player 5",
-        "Assam Squad Player 6",
-        "Assam Squad Player 7",
-        "Assam Squad Player 8",
-        "Assam Squad Player 9",
-        "Assam Squad Player 10",
-        "Assam Squad Player 11"
+        "Bagmati Province Women Squad Player 1",
+        "Bagmati Province Women Squad Player 2",
+        "Bagmati Province Women Squad Player 3",
+        "Bagmati Province Women Squad Player 4",
+        "Bagmati Province Women Squad Player 5",
+        "Bagmati Province Women Squad Player 6",
+        "Bagmati Province Women Squad Player 7",
+        "Bagmati Province Women Squad Player 8",
+        "Bagmati Province Women Squad Player 9",
+        "Bagmati Province Women Squad Player 10",
+        "Bagmati Province Women Squad Player 11"
       ],
       "away": [
-        "Keralam Squad Player 1",
-        "Keralam Squad Player 2",
-        "Keralam Squad Player 3",
-        "Keralam Squad Player 4",
-        "Keralam Squad Player 5",
-        "Keralam Squad Player 6",
-        "Keralam Squad Player 7",
-        "Keralam Squad Player 8",
-        "Keralam Squad Player 9",
-        "Keralam Squad Player 10",
-        "Keralam Squad Player 11"
+        "Koshi Province Women Squad Player 1",
+        "Koshi Province Women Squad Player 2",
+        "Koshi Province Women Squad Player 3",
+        "Koshi Province Women Squad Player 4",
+        "Koshi Province Women Squad Player 5",
+        "Koshi Province Women Squad Player 6",
+        "Koshi Province Women Squad Player 7",
+        "Koshi Province Women Squad Player 8",
+        "Koshi Province Women Squad Player 9",
+        "Koshi Province Women Squad Player 10",
+        "Koshi Province Women Squad Player 11"
       ]
     }
   },
