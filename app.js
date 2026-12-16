@@ -10,14 +10,14 @@ const MATCHES_DATA = [
   {
     "id": "live_1",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "T20I",
     "status": "live",
     "featured": true,
     "teamHome": {
-      "name": "Assam",
-      "short": "ASS",
-      "flag": "🏏",
-      "score": "In Progress",
+      "name": "South Africa Women",
+      "short": "SOU",
+      "flag": "🇿🇦",
+      "score": "206/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -25,23 +25,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Odisha",
-      "short": "ODI",
-      "flag": "🏏",
-      "score": "317/6 *",
+      "name": "India Women",
+      "short": "IND",
+      "flag": "🇮🇳",
+      "score": "286/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Assam",
-    "currentBatting": "Odisha",
-    "situation": "Live in progress: Assam vs Odisha",
+    "battingFirst": "South Africa Women",
+    "currentBatting": "South Africa Women",
+    "situation": "Live in progress: South Africa Women vs India Women",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Assam vs Odisha underway",
+    "toss": "South Africa Women vs India Women underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -79,35 +79,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Assam v Odisha 317/6 *"
+        "desc": "Match update: South Africa Women 206/10 * v India Women 286/10 "
       }
     ],
     "playingXI": {
       "home": [
-        "Assam Squad Player 1",
-        "Assam Squad Player 2",
-        "Assam Squad Player 3",
-        "Assam Squad Player 4",
-        "Assam Squad Player 5",
-        "Assam Squad Player 6",
-        "Assam Squad Player 7",
-        "Assam Squad Player 8",
-        "Assam Squad Player 9",
-        "Assam Squad Player 10",
-        "Assam Squad Player 11"
+        "South Africa Women Squad Player 1",
+        "South Africa Women Squad Player 2",
+        "South Africa Women Squad Player 3",
+        "South Africa Women Squad Player 4",
+        "South Africa Women Squad Player 5",
+        "South Africa Women Squad Player 6",
+        "South Africa Women Squad Player 7",
+        "South Africa Women Squad Player 8",
+        "South Africa Women Squad Player 9",
+        "South Africa Women Squad Player 10",
+        "South Africa Women Squad Player 11"
       ],
       "away": [
-        "Odisha Squad Player 1",
-        "Odisha Squad Player 2",
-        "Odisha Squad Player 3",
-        "Odisha Squad Player 4",
-        "Odisha Squad Player 5",
-        "Odisha Squad Player 6",
-        "Odisha Squad Player 7",
-        "Odisha Squad Player 8",
-        "Odisha Squad Player 9",
-        "Odisha Squad Player 10",
-        "Odisha Squad Player 11"
+        "India Women Squad Player 1",
+        "India Women Squad Player 2",
+        "India Women Squad Player 3",
+        "India Women Squad Player 4",
+        "India Women Squad Player 5",
+        "India Women Squad Player 6",
+        "India Women Squad Player 7",
+        "India Women Squad Player 8",
+        "India Women Squad Player 9",
+        "India Women Squad Player 10",
+        "India Women Squad Player 11"
       ]
     }
   },
@@ -118,10 +118,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Karnataka",
-      "short": "KAR",
-      "flag": "🏏",
-      "score": "49/1 *",
+      "name": "India",
+      "short": "IND",
+      "flag": "🇮🇳",
+      "score": "397/8",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -129,23 +129,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Bengal",
-      "short": "BEN",
-      "flag": "🏏",
-      "score": "355/7",
+      "name": "Sri Lanka",
+      "short": "SRI",
+      "flag": "🇱🇰",
+      "score": "301/10 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Karnataka",
-    "currentBatting": "Karnataka",
-    "situation": "Live in progress: Karnataka vs Bengal",
+    "battingFirst": "India",
+    "currentBatting": "Sri Lanka",
+    "situation": "Live in progress: India vs Sri Lanka",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Karnataka vs Bengal underway",
+    "toss": "India vs Sri Lanka underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -183,35 +183,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Karnataka 49/1 * v Bengal 355/7 "
+        "desc": "Match update: India 397/8  v Sri Lanka 301/10 *"
       }
     ],
     "playingXI": {
       "home": [
-        "Karnataka Squad Player 1",
-        "Karnataka Squad Player 2",
-        "Karnataka Squad Player 3",
-        "Karnataka Squad Player 4",
-        "Karnataka Squad Player 5",
-        "Karnataka Squad Player 6",
-        "Karnataka Squad Player 7",
-        "Karnataka Squad Player 8",
-        "Karnataka Squad Player 9",
-        "Karnataka Squad Player 10",
-        "Karnataka Squad Player 11"
+        "India Squad Player 1",
+        "India Squad Player 2",
+        "India Squad Player 3",
+        "India Squad Player 4",
+        "India Squad Player 5",
+        "India Squad Player 6",
+        "India Squad Player 7",
+        "India Squad Player 8",
+        "India Squad Player 9",
+        "India Squad Player 10",
+        "India Squad Player 11"
       ],
       "away": [
-        "Bengal Squad Player 1",
-        "Bengal Squad Player 2",
-        "Bengal Squad Player 3",
-        "Bengal Squad Player 4",
-        "Bengal Squad Player 5",
-        "Bengal Squad Player 6",
-        "Bengal Squad Player 7",
-        "Bengal Squad Player 8",
-        "Bengal Squad Player 9",
-        "Bengal Squad Player 10",
-        "Bengal Squad Player 11"
+        "Sri Lanka Squad Player 1",
+        "Sri Lanka Squad Player 2",
+        "Sri Lanka Squad Player 3",
+        "Sri Lanka Squad Player 4",
+        "Sri Lanka Squad Player 5",
+        "Sri Lanka Squad Player 6",
+        "Sri Lanka Squad Player 7",
+        "Sri Lanka Squad Player 8",
+        "Sri Lanka Squad Player 9",
+        "Sri Lanka Squad Player 10",
+        "Sri Lanka Squad Player 11"
       ]
     }
   },
@@ -222,10 +222,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Tripura",
-      "short": "TRI",
+      "name": "Chennai Singams",
+      "short": "CHE",
       "flag": "🏏",
-      "score": "313/6 *",
+      "score": "70/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -233,23 +233,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Puducherry",
-      "short": "PUD",
+      "name": "Falcon Risers Hyderabad",
+      "short": "FAL",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "71/4 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Tripura",
-    "currentBatting": "Tripura",
-    "situation": "Live in progress: Tripura vs Puducherry",
+    "battingFirst": "Chennai Singams",
+    "currentBatting": "Falcon Risers Hyderabad",
+    "situation": "Live in progress: Chennai Singams vs Falcon Risers Hyderabad",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Tripura vs Puducherry underway",
+    "toss": "Chennai Singams vs Falcon Risers Hyderabad underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -287,35 +287,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Tripura 313/6 * v Puducherry"
+        "desc": "Match update: Chennai Singams 70/10  v Falcon Risers Hyderabad 71/4 *"
       }
     ],
     "playingXI": {
       "home": [
-        "Tripura Squad Player 1",
-        "Tripura Squad Player 2",
-        "Tripura Squad Player 3",
-        "Tripura Squad Player 4",
-        "Tripura Squad Player 5",
-        "Tripura Squad Player 6",
-        "Tripura Squad Player 7",
-        "Tripura Squad Player 8",
-        "Tripura Squad Player 9",
-        "Tripura Squad Player 10",
-        "Tripura Squad Player 11"
+        "Chennai Singams Squad Player 1",
+        "Chennai Singams Squad Player 2",
+        "Chennai Singams Squad Player 3",
+        "Chennai Singams Squad Player 4",
+        "Chennai Singams Squad Player 5",
+        "Chennai Singams Squad Player 6",
+        "Chennai Singams Squad Player 7",
+        "Chennai Singams Squad Player 8",
+        "Chennai Singams Squad Player 9",
+        "Chennai Singams Squad Player 10",
+        "Chennai Singams Squad Player 11"
       ],
       "away": [
-        "Puducherry Squad Player 1",
-        "Puducherry Squad Player 2",
-        "Puducherry Squad Player 3",
-        "Puducherry Squad Player 4",
-        "Puducherry Squad Player 5",
-        "Puducherry Squad Player 6",
-        "Puducherry Squad Player 7",
-        "Puducherry Squad Player 8",
-        "Puducherry Squad Player 9",
-        "Puducherry Squad Player 10",
-        "Puducherry Squad Player 11"
+        "Falcon Risers Hyderabad Squad Player 1",
+        "Falcon Risers Hyderabad Squad Player 2",
+        "Falcon Risers Hyderabad Squad Player 3",
+        "Falcon Risers Hyderabad Squad Player 4",
+        "Falcon Risers Hyderabad Squad Player 5",
+        "Falcon Risers Hyderabad Squad Player 6",
+        "Falcon Risers Hyderabad Squad Player 7",
+        "Falcon Risers Hyderabad Squad Player 8",
+        "Falcon Risers Hyderabad Squad Player 9",
+        "Falcon Risers Hyderabad Squad Player 10",
+        "Falcon Risers Hyderabad Squad Player 11"
       ]
     }
   },
@@ -326,10 +326,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Uttar Pradesh",
-      "short": "UTT",
+      "name": "Abu Dhabi Knight Riders",
+      "short": "ABU",
       "flag": "🏏",
-      "score": "171/10",
+      "score": "220/6",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -337,23 +337,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Keralam/3",
-      "short": "KER",
+      "name": "Gulf Giants",
+      "short": "GUL",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "182/5 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Uttar Pradesh",
-    "currentBatting": "Keralam/3",
-    "situation": "Live in progress: Uttar Pradesh vs Keralam/3",
+    "battingFirst": "Abu Dhabi Knight Riders",
+    "currentBatting": "Gulf Giants",
+    "situation": "Live in progress: Abu Dhabi Knight Riders vs Gulf Giants",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Uttar Pradesh vs Keralam/3 underway",
+    "toss": "Abu Dhabi Knight Riders vs Gulf Giants underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -391,35 +391,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Uttar Pradesh 171/10  v Keralam/3*"
+        "desc": "Match update: Abu Dhabi Knight Riders 220/6  v Gulf Giants 182/5 *"
       }
     ],
     "playingXI": {
       "home": [
-        "Uttar Pradesh Squad Player 1",
-        "Uttar Pradesh Squad Player 2",
-        "Uttar Pradesh Squad Player 3",
-        "Uttar Pradesh Squad Player 4",
-        "Uttar Pradesh Squad Player 5",
-        "Uttar Pradesh Squad Player 6",
-        "Uttar Pradesh Squad Player 7",
-        "Uttar Pradesh Squad Player 8",
-        "Uttar Pradesh Squad Player 9",
-        "Uttar Pradesh Squad Player 10",
-        "Uttar Pradesh Squad Player 11"
+        "Abu Dhabi Knight Riders Squad Player 1",
+        "Abu Dhabi Knight Riders Squad Player 2",
+        "Abu Dhabi Knight Riders Squad Player 3",
+        "Abu Dhabi Knight Riders Squad Player 4",
+        "Abu Dhabi Knight Riders Squad Player 5",
+        "Abu Dhabi Knight Riders Squad Player 6",
+        "Abu Dhabi Knight Riders Squad Player 7",
+        "Abu Dhabi Knight Riders Squad Player 8",
+        "Abu Dhabi Knight Riders Squad Player 9",
+        "Abu Dhabi Knight Riders Squad Player 10",
+        "Abu Dhabi Knight Riders Squad Player 11"
       ],
       "away": [
-        "Keralam/3 Squad Player 1",
-        "Keralam/3 Squad Player 2",
-        "Keralam/3 Squad Player 3",
-        "Keralam/3 Squad Player 4",
-        "Keralam/3 Squad Player 5",
-        "Keralam/3 Squad Player 6",
-        "Keralam/3 Squad Player 7",
-        "Keralam/3 Squad Player 8",
-        "Keralam/3 Squad Player 9",
-        "Keralam/3 Squad Player 10",
-        "Keralam/3 Squad Player 11"
+        "Gulf Giants Squad Player 1",
+        "Gulf Giants Squad Player 2",
+        "Gulf Giants Squad Player 3",
+        "Gulf Giants Squad Player 4",
+        "Gulf Giants Squad Player 5",
+        "Gulf Giants Squad Player 6",
+        "Gulf Giants Squad Player 7",
+        "Gulf Giants Squad Player 8",
+        "Gulf Giants Squad Player 9",
+        "Gulf Giants Squad Player 10",
+        "Gulf Giants Squad Player 11"
       ]
     }
   },
