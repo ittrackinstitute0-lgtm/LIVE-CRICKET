@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "New Zealand",
       "short": "NEW",
       "flag": "🇳🇿",
-      "score": "129 *",
+      "score": "240/4 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Australia v New Zealand 129 *"
+        "desc": "Match update: Australia v New Zealand 240/4 *"
       }
     ],
     "playingXI": {
@@ -121,7 +121,7 @@ const MATCHES_DATA = [
       "name": "Italy",
       "short": "ITA",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "183/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -132,7 +132,7 @@ const MATCHES_DATA = [
       "name": "Kuwait",
       "short": "KUW",
       "flag": "🏏",
-      "score": "75/4 *",
+      "score": "235/8",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -140,7 +140,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Italy",
-    "currentBatting": "Kuwait",
+    "currentBatting": "Italy",
     "situation": "Live in progress: Italy vs Kuwait",
     "crr": "4.25",
     "rrr": "5.10",
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Italy v Kuwait 75/4 *"
+        "desc": "Match update: Italy 183/10 * v Kuwait 235/8 "
       }
     ],
     "playingXI": {
@@ -225,7 +225,7 @@ const MATCHES_DATA = [
       "name": "Canada",
       "short": "CAN",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "228/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -236,7 +236,7 @@ const MATCHES_DATA = [
       "name": "Jersey",
       "short": "JER",
       "flag": "🏏",
-      "score": "92/1 *",
+      "score": "275/7",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -244,7 +244,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Canada",
-    "currentBatting": "Jersey",
+    "currentBatting": "Canada",
     "situation": "Live in progress: Canada vs Jersey",
     "crr": "4.25",
     "rrr": "5.10",
@@ -287,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Canada v Jersey 92/1 *"
+        "desc": "Match update: Canada 228/10 * v Jersey 275/7 "
       }
     ],
     "playingXI": {
@@ -329,7 +329,7 @@ const MATCHES_DATA = [
       "name": "Armed Police Force Women",
       "short": "ARM",
       "flag": "🏏",
-      "score": "17 *",
+      "score": "131/9",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -340,7 +340,7 @@ const MATCHES_DATA = [
       "name": "Tribhuwan Army Club Women",
       "short": "TRI",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "124/8 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -348,7 +348,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Armed Police Force Women",
-    "currentBatting": "Armed Police Force Women",
+    "currentBatting": "Tribhuwan Army Club Women",
     "situation": "Live in progress: Armed Police Force Women vs Tribhuwan Army Club Women",
     "crr": "4.25",
     "rrr": "5.10",
@@ -391,7 +391,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Armed Police Force Women 17 * v Tribhuwan Army Club Women"
+        "desc": "Match update: Armed Police Force Women 131/9  v Tribhuwan Army Club Women 124/8 *"
       }
     ],
     "playingXI": {
