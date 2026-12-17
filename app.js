@@ -10,14 +10,14 @@ const MATCHES_DATA = [
   {
     "id": "live_1",
     "tournament": "International Tour & Series 2026",
-    "format": "T20I",
+    "format": "ODI",
     "status": "live",
     "featured": true,
     "teamHome": {
-      "name": "South Africa Women",
-      "short": "SOU",
-      "flag": "🇿🇦",
-      "score": "206/10 *",
+      "name": "Australia",
+      "short": "AUS",
+      "flag": "🇦🇺",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -25,23 +25,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "India Women",
-      "short": "IND",
-      "flag": "🇮🇳",
-      "score": "286/10",
+      "name": "New Zealand",
+      "short": "NEW",
+      "flag": "🇳🇿",
+      "score": "129 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "South Africa Women",
-    "currentBatting": "South Africa Women",
-    "situation": "Live in progress: South Africa Women vs India Women",
+    "battingFirst": "Australia",
+    "currentBatting": "New Zealand",
+    "situation": "Live in progress: Australia vs New Zealand",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "South Africa Women vs India Women underway",
+    "toss": "Australia vs New Zealand underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -79,35 +79,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: South Africa Women 206/10 * v India Women 286/10 "
+        "desc": "Match update: Australia v New Zealand 129 *"
       }
     ],
     "playingXI": {
       "home": [
-        "South Africa Women Squad Player 1",
-        "South Africa Women Squad Player 2",
-        "South Africa Women Squad Player 3",
-        "South Africa Women Squad Player 4",
-        "South Africa Women Squad Player 5",
-        "South Africa Women Squad Player 6",
-        "South Africa Women Squad Player 7",
-        "South Africa Women Squad Player 8",
-        "South Africa Women Squad Player 9",
-        "South Africa Women Squad Player 10",
-        "South Africa Women Squad Player 11"
+        "Australia Squad Player 1",
+        "Australia Squad Player 2",
+        "Australia Squad Player 3",
+        "Australia Squad Player 4",
+        "Australia Squad Player 5",
+        "Australia Squad Player 6",
+        "Australia Squad Player 7",
+        "Australia Squad Player 8",
+        "Australia Squad Player 9",
+        "Australia Squad Player 10",
+        "Australia Squad Player 11"
       ],
       "away": [
-        "India Women Squad Player 1",
-        "India Women Squad Player 2",
-        "India Women Squad Player 3",
-        "India Women Squad Player 4",
-        "India Women Squad Player 5",
-        "India Women Squad Player 6",
-        "India Women Squad Player 7",
-        "India Women Squad Player 8",
-        "India Women Squad Player 9",
-        "India Women Squad Player 10",
-        "India Women Squad Player 11"
+        "New Zealand Squad Player 1",
+        "New Zealand Squad Player 2",
+        "New Zealand Squad Player 3",
+        "New Zealand Squad Player 4",
+        "New Zealand Squad Player 5",
+        "New Zealand Squad Player 6",
+        "New Zealand Squad Player 7",
+        "New Zealand Squad Player 8",
+        "New Zealand Squad Player 9",
+        "New Zealand Squad Player 10",
+        "New Zealand Squad Player 11"
       ]
     }
   },
@@ -118,10 +118,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "India",
-      "short": "IND",
-      "flag": "🇮🇳",
-      "score": "397/8",
+      "name": "Italy",
+      "short": "ITA",
+      "flag": "🏏",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -129,23 +129,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Sri Lanka",
-      "short": "SRI",
-      "flag": "🇱🇰",
-      "score": "301/10 *",
+      "name": "Kuwait",
+      "short": "KUW",
+      "flag": "🏏",
+      "score": "75/4 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "India",
-    "currentBatting": "Sri Lanka",
-    "situation": "Live in progress: India vs Sri Lanka",
+    "battingFirst": "Italy",
+    "currentBatting": "Kuwait",
+    "situation": "Live in progress: Italy vs Kuwait",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "India vs Sri Lanka underway",
+    "toss": "Italy vs Kuwait underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -183,35 +183,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: India 397/8  v Sri Lanka 301/10 *"
+        "desc": "Match update: Italy v Kuwait 75/4 *"
       }
     ],
     "playingXI": {
       "home": [
-        "India Squad Player 1",
-        "India Squad Player 2",
-        "India Squad Player 3",
-        "India Squad Player 4",
-        "India Squad Player 5",
-        "India Squad Player 6",
-        "India Squad Player 7",
-        "India Squad Player 8",
-        "India Squad Player 9",
-        "India Squad Player 10",
-        "India Squad Player 11"
+        "Italy Squad Player 1",
+        "Italy Squad Player 2",
+        "Italy Squad Player 3",
+        "Italy Squad Player 4",
+        "Italy Squad Player 5",
+        "Italy Squad Player 6",
+        "Italy Squad Player 7",
+        "Italy Squad Player 8",
+        "Italy Squad Player 9",
+        "Italy Squad Player 10",
+        "Italy Squad Player 11"
       ],
       "away": [
-        "Sri Lanka Squad Player 1",
-        "Sri Lanka Squad Player 2",
-        "Sri Lanka Squad Player 3",
-        "Sri Lanka Squad Player 4",
-        "Sri Lanka Squad Player 5",
-        "Sri Lanka Squad Player 6",
-        "Sri Lanka Squad Player 7",
-        "Sri Lanka Squad Player 8",
-        "Sri Lanka Squad Player 9",
-        "Sri Lanka Squad Player 10",
-        "Sri Lanka Squad Player 11"
+        "Kuwait Squad Player 1",
+        "Kuwait Squad Player 2",
+        "Kuwait Squad Player 3",
+        "Kuwait Squad Player 4",
+        "Kuwait Squad Player 5",
+        "Kuwait Squad Player 6",
+        "Kuwait Squad Player 7",
+        "Kuwait Squad Player 8",
+        "Kuwait Squad Player 9",
+        "Kuwait Squad Player 10",
+        "Kuwait Squad Player 11"
       ]
     }
   },
@@ -222,10 +222,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Chennai Singams",
-      "short": "CHE",
+      "name": "Canada",
+      "short": "CAN",
       "flag": "🏏",
-      "score": "70/10",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -233,23 +233,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Falcon Risers Hyderabad",
-      "short": "FAL",
+      "name": "Jersey",
+      "short": "JER",
       "flag": "🏏",
-      "score": "71/4 *",
+      "score": "92/1 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Chennai Singams",
-    "currentBatting": "Falcon Risers Hyderabad",
-    "situation": "Live in progress: Chennai Singams vs Falcon Risers Hyderabad",
+    "battingFirst": "Canada",
+    "currentBatting": "Jersey",
+    "situation": "Live in progress: Canada vs Jersey",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Chennai Singams vs Falcon Risers Hyderabad underway",
+    "toss": "Canada vs Jersey underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -287,49 +287,49 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Chennai Singams 70/10  v Falcon Risers Hyderabad 71/4 *"
+        "desc": "Match update: Canada v Jersey 92/1 *"
       }
     ],
     "playingXI": {
       "home": [
-        "Chennai Singams Squad Player 1",
-        "Chennai Singams Squad Player 2",
-        "Chennai Singams Squad Player 3",
-        "Chennai Singams Squad Player 4",
-        "Chennai Singams Squad Player 5",
-        "Chennai Singams Squad Player 6",
-        "Chennai Singams Squad Player 7",
-        "Chennai Singams Squad Player 8",
-        "Chennai Singams Squad Player 9",
-        "Chennai Singams Squad Player 10",
-        "Chennai Singams Squad Player 11"
+        "Canada Squad Player 1",
+        "Canada Squad Player 2",
+        "Canada Squad Player 3",
+        "Canada Squad Player 4",
+        "Canada Squad Player 5",
+        "Canada Squad Player 6",
+        "Canada Squad Player 7",
+        "Canada Squad Player 8",
+        "Canada Squad Player 9",
+        "Canada Squad Player 10",
+        "Canada Squad Player 11"
       ],
       "away": [
-        "Falcon Risers Hyderabad Squad Player 1",
-        "Falcon Risers Hyderabad Squad Player 2",
-        "Falcon Risers Hyderabad Squad Player 3",
-        "Falcon Risers Hyderabad Squad Player 4",
-        "Falcon Risers Hyderabad Squad Player 5",
-        "Falcon Risers Hyderabad Squad Player 6",
-        "Falcon Risers Hyderabad Squad Player 7",
-        "Falcon Risers Hyderabad Squad Player 8",
-        "Falcon Risers Hyderabad Squad Player 9",
-        "Falcon Risers Hyderabad Squad Player 10",
-        "Falcon Risers Hyderabad Squad Player 11"
+        "Jersey Squad Player 1",
+        "Jersey Squad Player 2",
+        "Jersey Squad Player 3",
+        "Jersey Squad Player 4",
+        "Jersey Squad Player 5",
+        "Jersey Squad Player 6",
+        "Jersey Squad Player 7",
+        "Jersey Squad Player 8",
+        "Jersey Squad Player 9",
+        "Jersey Squad Player 10",
+        "Jersey Squad Player 11"
       ]
     }
   },
   {
     "id": "live_4",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "T20I",
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Abu Dhabi Knight Riders",
-      "short": "ABU",
+      "name": "Armed Police Force Women",
+      "short": "ARM",
       "flag": "🏏",
-      "score": "220/6",
+      "score": "17 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -337,23 +337,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Gulf Giants",
-      "short": "GUL",
+      "name": "Tribhuwan Army Club Women",
+      "short": "TRI",
       "flag": "🏏",
-      "score": "182/5 *",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Abu Dhabi Knight Riders",
-    "currentBatting": "Gulf Giants",
-    "situation": "Live in progress: Abu Dhabi Knight Riders vs Gulf Giants",
+    "battingFirst": "Armed Police Force Women",
+    "currentBatting": "Armed Police Force Women",
+    "situation": "Live in progress: Armed Police Force Women vs Tribhuwan Army Club Women",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Abu Dhabi Knight Riders vs Gulf Giants underway",
+    "toss": "Armed Police Force Women vs Tribhuwan Army Club Women underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -391,35 +391,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Abu Dhabi Knight Riders 220/6  v Gulf Giants 182/5 *"
+        "desc": "Match update: Armed Police Force Women 17 * v Tribhuwan Army Club Women"
       }
     ],
     "playingXI": {
       "home": [
-        "Abu Dhabi Knight Riders Squad Player 1",
-        "Abu Dhabi Knight Riders Squad Player 2",
-        "Abu Dhabi Knight Riders Squad Player 3",
-        "Abu Dhabi Knight Riders Squad Player 4",
-        "Abu Dhabi Knight Riders Squad Player 5",
-        "Abu Dhabi Knight Riders Squad Player 6",
-        "Abu Dhabi Knight Riders Squad Player 7",
-        "Abu Dhabi Knight Riders Squad Player 8",
-        "Abu Dhabi Knight Riders Squad Player 9",
-        "Abu Dhabi Knight Riders Squad Player 10",
-        "Abu Dhabi Knight Riders Squad Player 11"
+        "Armed Police Force Women Squad Player 1",
+        "Armed Police Force Women Squad Player 2",
+        "Armed Police Force Women Squad Player 3",
+        "Armed Police Force Women Squad Player 4",
+        "Armed Police Force Women Squad Player 5",
+        "Armed Police Force Women Squad Player 6",
+        "Armed Police Force Women Squad Player 7",
+        "Armed Police Force Women Squad Player 8",
+        "Armed Police Force Women Squad Player 9",
+        "Armed Police Force Women Squad Player 10",
+        "Armed Police Force Women Squad Player 11"
       ],
       "away": [
-        "Gulf Giants Squad Player 1",
-        "Gulf Giants Squad Player 2",
-        "Gulf Giants Squad Player 3",
-        "Gulf Giants Squad Player 4",
-        "Gulf Giants Squad Player 5",
-        "Gulf Giants Squad Player 6",
-        "Gulf Giants Squad Player 7",
-        "Gulf Giants Squad Player 8",
-        "Gulf Giants Squad Player 9",
-        "Gulf Giants Squad Player 10",
-        "Gulf Giants Squad Player 11"
+        "Tribhuwan Army Club Women Squad Player 1",
+        "Tribhuwan Army Club Women Squad Player 2",
+        "Tribhuwan Army Club Women Squad Player 3",
+        "Tribhuwan Army Club Women Squad Player 4",
+        "Tribhuwan Army Club Women Squad Player 5",
+        "Tribhuwan Army Club Women Squad Player 6",
+        "Tribhuwan Army Club Women Squad Player 7",
+        "Tribhuwan Army Club Women Squad Player 8",
+        "Tribhuwan Army Club Women Squad Player 9",
+        "Tribhuwan Army Club Women Squad Player 10",
+        "Tribhuwan Army Club Women Squad Player 11"
       ]
     }
   },
