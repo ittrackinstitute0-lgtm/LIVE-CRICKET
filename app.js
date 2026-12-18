@@ -17,7 +17,7 @@ const MATCHES_DATA = [
       "name": "Australia",
       "short": "AUS",
       "flag": "🇦🇺",
-      "score": "In Progress",
+      "score": "108/2 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "New Zealand",
       "short": "NEW",
       "flag": "🇳🇿",
-      "score": "336/7 *",
+      "score": "384/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -36,7 +36,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Australia",
-    "currentBatting": "New Zealand",
+    "currentBatting": "Australia",
     "situation": "Live in progress: Australia vs New Zealand",
     "crr": "4.25",
     "rrr": "5.10",
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Australia v New Zealand 336/7 *"
+        "desc": "Match update: Australia 108/2 * v New Zealand 384/10 "
       }
     ],
     "playingXI": {
@@ -132,7 +132,7 @@ const MATCHES_DATA = [
       "name": "Colts Cricket Club",
       "short": "COL",
       "flag": "🏏",
-      "score": "54 *",
+      "score": "383/4 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Badureliya Sports Club 151/10  v Colts Cricket Club 54 *"
+        "desc": "Match update: Badureliya Sports Club 151/10  v Colts Cricket Club 383/4 *"
       }
     ],
     "playingXI": {
@@ -236,7 +236,7 @@ const MATCHES_DATA = [
       "name": "Police Sports Club",
       "short": "POL",
       "flag": "🏏",
-      "score": "282/3 *",
+      "score": "466/6 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -287,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Nondescripts Cricket Club v Police Sports Club 282/3 *"
+        "desc": "Match update: Nondescripts Cricket Club v Police Sports Club 466/6 *"
       }
     ],
     "playingXI": {
@@ -340,7 +340,7 @@ const MATCHES_DATA = [
       "name": "Kurunegala Youth Cricket Club",
       "short": "KUR",
       "flag": "🏏",
-      "score": "116/1 *",
+      "score": "297/6 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -391,7 +391,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Nugegoda Sports Welfare Club 153/10  v Kurunegala Youth Cricket Club 116/1 *"
+        "desc": "Match update: Nugegoda Sports Welfare Club 153/10  v Kurunegala Youth Cricket Club 297/6 *"
       }
     ],
     "playingXI": {
