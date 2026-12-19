@@ -17,7 +17,7 @@ const MATCHES_DATA = [
       "name": "Australia",
       "short": "AUS",
       "flag": "🇦🇺",
-      "score": "108/2 *",
+      "score": "226/4 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Australia 108/2 * v New Zealand 384/10 "
+        "desc": "Match update: Australia 226/4 * v New Zealand 384/10 "
       }
     ],
     "playingXI": {
