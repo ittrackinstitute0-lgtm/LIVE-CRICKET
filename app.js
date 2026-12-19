@@ -121,7 +121,7 @@ const MATCHES_DATA = [
       "name": "Badureliya Sports Club",
       "short": "BAD",
       "flag": "🏏",
-      "score": "50/4 &  151/10 *",
+      "score": "151/10 &  50/4 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Badureliya Sports Club 50/4 &  151/10 * v Colts Cricket Club 416/4 "
+        "desc": "Match update: Badureliya Sports Club 151/10 &  50/4 * v Colts Cricket Club 416/4 "
       }
     ],
     "playingXI": {
