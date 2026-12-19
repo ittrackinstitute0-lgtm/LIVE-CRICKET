@@ -10,14 +10,14 @@ const MATCHES_DATA = [
   {
     "id": "live_1",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "Test",
     "status": "live",
     "featured": true,
     "teamHome": {
       "name": "Australia",
       "short": "AUS",
       "flag": "🇦🇺",
-      "score": "226/4 *",
+      "score": "363/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "New Zealand",
       "short": "NEW",
       "flag": "🇳🇿",
-      "score": "384/10",
+      "score": "384/10 &  25 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -36,7 +36,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Australia",
-    "currentBatting": "Australia",
+    "currentBatting": "New Zealand",
     "situation": "Live in progress: Australia vs New Zealand",
     "crr": "4.25",
     "rrr": "5.10",
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Australia 226/4 * v New Zealand 384/10 "
+        "desc": "Match update: Australia 363/10  v New Zealand 384/10 &  25 *"
       }
     ],
     "playingXI": {
@@ -114,14 +114,14 @@ const MATCHES_DATA = [
   {
     "id": "live_2",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "Test",
     "status": "live",
     "featured": false,
     "teamHome": {
       "name": "Badureliya Sports Club",
       "short": "BAD",
       "flag": "🏏",
-      "score": "151/10",
+      "score": "50/4 &  151/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -132,7 +132,7 @@ const MATCHES_DATA = [
       "name": "Colts Cricket Club",
       "short": "COL",
       "flag": "🏏",
-      "score": "383/4 *",
+      "score": "416/4",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -140,7 +140,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Badureliya Sports Club",
-    "currentBatting": "Colts Cricket Club",
+    "currentBatting": "Badureliya Sports Club",
     "situation": "Live in progress: Badureliya Sports Club vs Colts Cricket Club",
     "crr": "4.25",
     "rrr": "5.10",
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Badureliya Sports Club 151/10  v Colts Cricket Club 383/4 *"
+        "desc": "Match update: Badureliya Sports Club 50/4 &  151/10 * v Colts Cricket Club 416/4 "
       }
     ],
     "playingXI": {
@@ -225,7 +225,7 @@ const MATCHES_DATA = [
       "name": "Nondescripts Cricket Club",
       "short": "NON",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "321/2 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -236,7 +236,7 @@ const MATCHES_DATA = [
       "name": "Police Sports Club",
       "short": "POL",
       "flag": "🏏",
-      "score": "466/6 *",
+      "score": "510/8",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -244,7 +244,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Nondescripts Cricket Club",
-    "currentBatting": "Police Sports Club",
+    "currentBatting": "Nondescripts Cricket Club",
     "situation": "Live in progress: Nondescripts Cricket Club vs Police Sports Club",
     "crr": "4.25",
     "rrr": "5.10",
@@ -287,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Nondescripts Cricket Club v Police Sports Club 466/6 *"
+        "desc": "Match update: Nondescripts Cricket Club 321/2 * v Police Sports Club 510/8 "
       }
     ],
     "playingXI": {
@@ -322,14 +322,14 @@ const MATCHES_DATA = [
   {
     "id": "live_4",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "Test",
     "status": "live",
     "featured": false,
     "teamHome": {
       "name": "Nugegoda Sports Welfare Club",
       "short": "NUG",
       "flag": "🏏",
-      "score": "153/10",
+      "score": "226/4 &  153/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -340,7 +340,7 @@ const MATCHES_DATA = [
       "name": "Kurunegala Youth Cricket Club",
       "short": "KUR",
       "flag": "🏏",
-      "score": "297/6 *",
+      "score": "358/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -348,7 +348,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Nugegoda Sports Welfare Club",
-    "currentBatting": "Kurunegala Youth Cricket Club",
+    "currentBatting": "Nugegoda Sports Welfare Club",
     "situation": "Live in progress: Nugegoda Sports Welfare Club vs Kurunegala Youth Cricket Club",
     "crr": "4.25",
     "rrr": "5.10",
@@ -391,7 +391,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Nugegoda Sports Welfare Club 153/10  v Kurunegala Youth Cricket Club 297/6 *"
+        "desc": "Match update: Nugegoda Sports Welfare Club 226/4 &  153/10 * v Kurunegala Youth Cricket Club 358/10 "
       }
     ],
     "playingXI": {
