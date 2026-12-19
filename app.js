@@ -329,7 +329,7 @@ const MATCHES_DATA = [
       "name": "Nugegoda Sports Welfare Club",
       "short": "NUG",
       "flag": "🏏",
-      "score": "226/4 &  153/10 *",
+      "score": "153/10 &  226/4 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -391,7 +391,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Nugegoda Sports Welfare Club 226/4 &  153/10 * v Kurunegala Youth Cricket Club 358/10 "
+        "desc": "Match update: Nugegoda Sports Welfare Club 153/10 &  226/4 * v Kurunegala Youth Cricket Club 358/10 "
       }
     ],
     "playingXI": {
