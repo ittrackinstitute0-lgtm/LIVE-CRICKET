@@ -17,7 +17,7 @@ const MATCHES_DATA = [
       "name": "Australia",
       "short": "AUS",
       "flag": "🇦🇺",
-      "score": "363/10",
+      "score": "363/10 &  9 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "New Zealand",
       "short": "NEW",
       "flag": "🇳🇿",
-      "score": "384/10 &  131/3 *",
+      "score": "329/8 &  384/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -36,7 +36,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Australia",
-    "currentBatting": "New Zealand",
+    "currentBatting": "Australia",
     "situation": "Live in progress: Australia vs New Zealand",
     "crr": "4.25",
     "rrr": "5.10",
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Australia 363/10  v New Zealand 384/10 &  131/3 *"
+        "desc": "Match update: Australia 363/10 &  9 * v New Zealand 329/8 &  384/10 "
       }
     ],
     "playingXI": {
@@ -121,7 +121,7 @@ const MATCHES_DATA = [
       "name": "Badureliya Sports Club",
       "short": "BAD",
       "flag": "🏏",
-      "score": "151/10 &  50/4 *",
+      "score": "151/10 &  240/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Badureliya Sports Club 151/10 &  50/4 * v Colts Cricket Club 416/4 "
+        "desc": "Match update: Badureliya Sports Club 151/10 &  240/10 * v Colts Cricket Club 416/4 "
       }
     ],
     "playingXI": {
@@ -218,14 +218,14 @@ const MATCHES_DATA = [
   {
     "id": "live_3",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "Test",
     "status": "live",
     "featured": false,
     "teamHome": {
       "name": "Nondescripts Cricket Club",
       "short": "NON",
       "flag": "🏏",
-      "score": "321/2 *",
+      "score": "549/6",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -236,7 +236,7 @@ const MATCHES_DATA = [
       "name": "Police Sports Club",
       "short": "POL",
       "flag": "🏏",
-      "score": "510/8",
+      "score": "129/3 &  510/8 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -244,7 +244,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Nondescripts Cricket Club",
-    "currentBatting": "Nondescripts Cricket Club",
+    "currentBatting": "Police Sports Club",
     "situation": "Live in progress: Nondescripts Cricket Club vs Police Sports Club",
     "crr": "4.25",
     "rrr": "5.10",
@@ -287,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Nondescripts Cricket Club 321/2 * v Police Sports Club 510/8 "
+        "desc": "Match update: Nondescripts Cricket Club 549/6  v Police Sports Club 129/3 &  510/8 *"
       }
     ],
     "playingXI": {
@@ -329,7 +329,7 @@ const MATCHES_DATA = [
       "name": "Nugegoda Sports Welfare Club",
       "short": "NUG",
       "flag": "🏏",
-      "score": "153/10 &  226/4 *",
+      "score": "153/10 &  435/6",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -340,7 +340,7 @@ const MATCHES_DATA = [
       "name": "Kurunegala Youth Cricket Club",
       "short": "KUR",
       "flag": "🏏",
-      "score": "358/10",
+      "score": "358/10 &  182/6 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -348,7 +348,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Nugegoda Sports Welfare Club",
-    "currentBatting": "Nugegoda Sports Welfare Club",
+    "currentBatting": "Kurunegala Youth Cricket Club",
     "situation": "Live in progress: Nugegoda Sports Welfare Club vs Kurunegala Youth Cricket Club",
     "crr": "4.25",
     "rrr": "5.10",
@@ -391,7 +391,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Nugegoda Sports Welfare Club 153/10 &  226/4 * v Kurunegala Youth Cricket Club 358/10 "
+        "desc": "Match update: Nugegoda Sports Welfare Club 153/10 &  435/6  v Kurunegala Youth Cricket Club 358/10 &  182/6 *"
       }
     ],
     "playingXI": {
