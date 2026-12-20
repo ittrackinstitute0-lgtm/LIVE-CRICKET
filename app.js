@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "New Zealand",
       "short": "NEW",
       "flag": "🇳🇿",
-      "score": "329/8 &  384/10",
+      "score": "384/10 &  329/8",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Australia 363/10 &  9 * v New Zealand 329/8 &  384/10 "
+        "desc": "Match update: Australia 363/10 &  9 * v New Zealand 384/10 &  329/8 "
       }
     ],
     "playingXI": {
@@ -236,7 +236,7 @@ const MATCHES_DATA = [
       "name": "Police Sports Club",
       "short": "POL",
       "flag": "🏏",
-      "score": "129/3 &  510/8 *",
+      "score": "510/8 &  129/3 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -287,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Nondescripts Cricket Club 549/6  v Police Sports Club 129/3 &  510/8 *"
+        "desc": "Match update: Nondescripts Cricket Club 549/6  v Police Sports Club 510/8 &  129/3 *"
       }
     ],
     "playingXI": {
@@ -340,7 +340,7 @@ const MATCHES_DATA = [
       "name": "Kurunegala Youth Cricket Club",
       "short": "KUR",
       "flag": "🏏",
-      "score": "358/10 &  182/6 *",
+      "score": "358/10 &  187/6 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -391,7 +391,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Nugegoda Sports Welfare Club 153/10 &  435/6  v Kurunegala Youth Cricket Club 358/10 &  182/6 *"
+        "desc": "Match update: Nugegoda Sports Welfare Club 153/10 &  435/6  v Kurunegala Youth Cricket Club 358/10 &  187/6 *"
       }
     ],
     "playingXI": {
