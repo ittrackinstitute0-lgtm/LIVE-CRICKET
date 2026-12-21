@@ -17,7 +17,7 @@ const MATCHES_DATA = [
       "name": "Australia",
       "short": "AUS",
       "flag": "🇦🇺",
-      "score": "363/10 &  9 *",
+      "score": "363/10 &  121/2 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Australia 363/10 &  9 * v New Zealand 384/10 &  329/8 "
+        "desc": "Match update: Australia 363/10 &  121/2 * v New Zealand 384/10 &  329/8 "
       }
     ],
     "playingXI": {
@@ -114,14 +114,14 @@ const MATCHES_DATA = [
   {
     "id": "live_2",
     "tournament": "International Tour & Series 2026",
-    "format": "Test",
+    "format": "T20I",
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "South Africa",
-      "short": "SOU",
-      "flag": "🇿🇦",
-      "score": "332/10 &  150/10 *",
+      "name": "West Indies Women",
+      "short": "WES",
+      "flag": "🌴",
+      "score": "163/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -129,23 +129,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "England",
-      "short": "ENG",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "score": "372/10 &  328/8",
+      "name": "Pakistan Women",
+      "short": "PAK",
+      "flag": "🇵🇰",
+      "score": "209/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "South Africa",
-    "currentBatting": "South Africa",
-    "situation": "Live in progress: South Africa vs England",
+    "battingFirst": "West Indies Women",
+    "currentBatting": "West Indies Women",
+    "situation": "Live in progress: West Indies Women vs Pakistan Women",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "South Africa vs England underway",
+    "toss": "West Indies Women vs Pakistan Women underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -183,49 +183,49 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: South Africa 332/10 &  150/10 * v England 372/10 &  328/8 "
+        "desc": "Match update: West Indies Women 163/10 * v Pakistan Women 209/10 "
       }
     ],
     "playingXI": {
       "home": [
-        "South Africa Squad Player 1",
-        "South Africa Squad Player 2",
-        "South Africa Squad Player 3",
-        "South Africa Squad Player 4",
-        "South Africa Squad Player 5",
-        "South Africa Squad Player 6",
-        "South Africa Squad Player 7",
-        "South Africa Squad Player 8",
-        "South Africa Squad Player 9",
-        "South Africa Squad Player 10",
-        "South Africa Squad Player 11"
+        "West Indies Women Squad Player 1",
+        "West Indies Women Squad Player 2",
+        "West Indies Women Squad Player 3",
+        "West Indies Women Squad Player 4",
+        "West Indies Women Squad Player 5",
+        "West Indies Women Squad Player 6",
+        "West Indies Women Squad Player 7",
+        "West Indies Women Squad Player 8",
+        "West Indies Women Squad Player 9",
+        "West Indies Women Squad Player 10",
+        "West Indies Women Squad Player 11"
       ],
       "away": [
-        "England Squad Player 1",
-        "England Squad Player 2",
-        "England Squad Player 3",
-        "England Squad Player 4",
-        "England Squad Player 5",
-        "England Squad Player 6",
-        "England Squad Player 7",
-        "England Squad Player 8",
-        "England Squad Player 9",
-        "England Squad Player 10",
-        "England Squad Player 11"
+        "Pakistan Women Squad Player 1",
+        "Pakistan Women Squad Player 2",
+        "Pakistan Women Squad Player 3",
+        "Pakistan Women Squad Player 4",
+        "Pakistan Women Squad Player 5",
+        "Pakistan Women Squad Player 6",
+        "Pakistan Women Squad Player 7",
+        "Pakistan Women Squad Player 8",
+        "Pakistan Women Squad Player 9",
+        "Pakistan Women Squad Player 10",
+        "Pakistan Women Squad Player 11"
       ]
     }
   },
   {
     "id": "live_3",
     "tournament": "International Tour & Series 2026",
-    "format": "Test",
+    "format": "T20I",
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Mountaineers",
-      "short": "MOU",
-      "flag": "🏏",
-      "score": "215/4 &  414/7",
+      "name": "New Zealand Women",
+      "short": "NEW",
+      "flag": "🇳🇿",
+      "score": "73/2 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -233,23 +233,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Mid West Rhinos",
-      "short": "MID",
-      "flag": "🏏",
-      "score": "235/10 &  256/10 *",
+      "name": "Bangladesh Women",
+      "short": "BAN",
+      "flag": "🇧🇩",
+      "score": "194/9",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Mountaineers",
-    "currentBatting": "Mid West Rhinos",
-    "situation": "Live in progress: Mountaineers vs Mid West Rhinos",
+    "battingFirst": "New Zealand Women",
+    "currentBatting": "New Zealand Women",
+    "situation": "Live in progress: New Zealand Women vs Bangladesh Women",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Mountaineers vs Mid West Rhinos underway",
+    "toss": "New Zealand Women vs Bangladesh Women underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -287,49 +287,49 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Mountaineers 215/4 &  414/7  v Mid West Rhinos 235/10 &  256/10 *"
+        "desc": "Match update: New Zealand Women 73/2 * v Bangladesh Women 194/9 "
       }
     ],
     "playingXI": {
       "home": [
-        "Mountaineers Squad Player 1",
-        "Mountaineers Squad Player 2",
-        "Mountaineers Squad Player 3",
-        "Mountaineers Squad Player 4",
-        "Mountaineers Squad Player 5",
-        "Mountaineers Squad Player 6",
-        "Mountaineers Squad Player 7",
-        "Mountaineers Squad Player 8",
-        "Mountaineers Squad Player 9",
-        "Mountaineers Squad Player 10",
-        "Mountaineers Squad Player 11"
+        "New Zealand Women Squad Player 1",
+        "New Zealand Women Squad Player 2",
+        "New Zealand Women Squad Player 3",
+        "New Zealand Women Squad Player 4",
+        "New Zealand Women Squad Player 5",
+        "New Zealand Women Squad Player 6",
+        "New Zealand Women Squad Player 7",
+        "New Zealand Women Squad Player 8",
+        "New Zealand Women Squad Player 9",
+        "New Zealand Women Squad Player 10",
+        "New Zealand Women Squad Player 11"
       ],
       "away": [
-        "Mid West Rhinos Squad Player 1",
-        "Mid West Rhinos Squad Player 2",
-        "Mid West Rhinos Squad Player 3",
-        "Mid West Rhinos Squad Player 4",
-        "Mid West Rhinos Squad Player 5",
-        "Mid West Rhinos Squad Player 6",
-        "Mid West Rhinos Squad Player 7",
-        "Mid West Rhinos Squad Player 8",
-        "Mid West Rhinos Squad Player 9",
-        "Mid West Rhinos Squad Player 10",
-        "Mid West Rhinos Squad Player 11"
+        "Bangladesh Women Squad Player 1",
+        "Bangladesh Women Squad Player 2",
+        "Bangladesh Women Squad Player 3",
+        "Bangladesh Women Squad Player 4",
+        "Bangladesh Women Squad Player 5",
+        "Bangladesh Women Squad Player 6",
+        "Bangladesh Women Squad Player 7",
+        "Bangladesh Women Squad Player 8",
+        "Bangladesh Women Squad Player 9",
+        "Bangladesh Women Squad Player 10",
+        "Bangladesh Women Squad Player 11"
       ]
     }
   },
   {
     "id": "live_4",
     "tournament": "International Tour & Series 2026",
-    "format": "Test",
+    "format": "ODI",
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Matabeleland Tuskers",
-      "short": "MAT",
+      "name": "Nepal",
+      "short": "NEP",
       "flag": "🏏",
-      "score": "106/7 &  416/10 *",
+      "score": "32/2 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -337,23 +337,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Mashonaland Eagles",
-      "short": "MAS",
+      "name": "Kuwait",
+      "short": "KUW",
       "flag": "🏏",
-      "score": "193/10 &  328/10",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Matabeleland Tuskers",
-    "currentBatting": "Matabeleland Tuskers",
-    "situation": "Live in progress: Matabeleland Tuskers vs Mashonaland Eagles",
+    "battingFirst": "Nepal",
+    "currentBatting": "Nepal",
+    "situation": "Live in progress: Nepal vs Kuwait",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Matabeleland Tuskers vs Mashonaland Eagles underway",
+    "toss": "Nepal vs Kuwait underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -391,35 +391,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Matabeleland Tuskers 106/7 &  416/10 * v Mashonaland Eagles 193/10 &  328/10 "
+        "desc": "Match update: Nepal 32/2 * v Kuwait"
       }
     ],
     "playingXI": {
       "home": [
-        "Matabeleland Tuskers Squad Player 1",
-        "Matabeleland Tuskers Squad Player 2",
-        "Matabeleland Tuskers Squad Player 3",
-        "Matabeleland Tuskers Squad Player 4",
-        "Matabeleland Tuskers Squad Player 5",
-        "Matabeleland Tuskers Squad Player 6",
-        "Matabeleland Tuskers Squad Player 7",
-        "Matabeleland Tuskers Squad Player 8",
-        "Matabeleland Tuskers Squad Player 9",
-        "Matabeleland Tuskers Squad Player 10",
-        "Matabeleland Tuskers Squad Player 11"
+        "Nepal Squad Player 1",
+        "Nepal Squad Player 2",
+        "Nepal Squad Player 3",
+        "Nepal Squad Player 4",
+        "Nepal Squad Player 5",
+        "Nepal Squad Player 6",
+        "Nepal Squad Player 7",
+        "Nepal Squad Player 8",
+        "Nepal Squad Player 9",
+        "Nepal Squad Player 10",
+        "Nepal Squad Player 11"
       ],
       "away": [
-        "Mashonaland Eagles Squad Player 1",
-        "Mashonaland Eagles Squad Player 2",
-        "Mashonaland Eagles Squad Player 3",
-        "Mashonaland Eagles Squad Player 4",
-        "Mashonaland Eagles Squad Player 5",
-        "Mashonaland Eagles Squad Player 6",
-        "Mashonaland Eagles Squad Player 7",
-        "Mashonaland Eagles Squad Player 8",
-        "Mashonaland Eagles Squad Player 9",
-        "Mashonaland Eagles Squad Player 10",
-        "Mashonaland Eagles Squad Player 11"
+        "Kuwait Squad Player 1",
+        "Kuwait Squad Player 2",
+        "Kuwait Squad Player 3",
+        "Kuwait Squad Player 4",
+        "Kuwait Squad Player 5",
+        "Kuwait Squad Player 6",
+        "Kuwait Squad Player 7",
+        "Kuwait Squad Player 8",
+        "Kuwait Squad Player 9",
+        "Kuwait Squad Player 10",
+        "Kuwait Squad Player 11"
       ]
     }
   },
