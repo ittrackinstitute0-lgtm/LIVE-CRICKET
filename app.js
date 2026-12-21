@@ -10,326 +10,14 @@ const MATCHES_DATA = [
   {
     "id": "live_1",
     "tournament": "International Tour & Series 2026",
-    "format": "Test",
-    "status": "live",
-    "featured": true,
-    "teamHome": {
-      "name": "Australia",
-      "short": "AUS",
-      "flag": "🇦🇺",
-      "score": "363/10 &  121/2 *",
-      "overs": "Live",
-      "runs": 150,
-      "wickets": 4,
-      "currentOver": 32,
-      "currentBall": 4
-    },
-    "teamAway": {
-      "name": "New Zealand",
-      "short": "NEW",
-      "flag": "🇳🇿",
-      "score": "384/10 &  329/8",
-      "overs": "Live",
-      "runs": 140,
-      "wickets": 3,
-      "currentOver": 28,
-      "currentBall": 2
-    },
-    "battingFirst": "Australia",
-    "currentBatting": "Australia",
-    "situation": "Live in progress: Australia vs New Zealand",
-    "crr": "4.25",
-    "rrr": "5.10",
-    "venue": "Official International Stadium",
-    "toss": "Australia vs New Zealand underway",
-    "pitch": "International standard pitch with competitive bounce",
-    "weather": "25°C Good conditions",
-    "batter1": {
-      "name": "Key Batter",
-      "runs": 45,
-      "balls": 38,
-      "fours": 5,
-      "sixes": 1,
-      "sr": "118.4"
-    },
-    "batter2": {
-      "name": "Support Batter",
-      "runs": 22,
-      "balls": 19,
-      "fours": 2,
-      "sixes": 0,
-      "sr": "115.7"
-    },
-    "bowler": {
-      "name": "Lead Bowler",
-      "overs": "6.4",
-      "maidens": 1,
-      "runs": 28,
-      "wickets": 2,
-      "econ": "4.20"
-    },
-    "recentBalls": [
-      "1",
-      "4",
-      "0",
-      "1",
-      "W",
-      "2"
-    ],
-    "commentary": [
-      {
-        "over": "Live",
-        "desc": "Match update: Australia 363/10 &  121/2 * v New Zealand 384/10 &  329/8 "
-      }
-    ],
-    "playingXI": {
-      "home": [
-        "Australia Squad Player 1",
-        "Australia Squad Player 2",
-        "Australia Squad Player 3",
-        "Australia Squad Player 4",
-        "Australia Squad Player 5",
-        "Australia Squad Player 6",
-        "Australia Squad Player 7",
-        "Australia Squad Player 8",
-        "Australia Squad Player 9",
-        "Australia Squad Player 10",
-        "Australia Squad Player 11"
-      ],
-      "away": [
-        "New Zealand Squad Player 1",
-        "New Zealand Squad Player 2",
-        "New Zealand Squad Player 3",
-        "New Zealand Squad Player 4",
-        "New Zealand Squad Player 5",
-        "New Zealand Squad Player 6",
-        "New Zealand Squad Player 7",
-        "New Zealand Squad Player 8",
-        "New Zealand Squad Player 9",
-        "New Zealand Squad Player 10",
-        "New Zealand Squad Player 11"
-      ]
-    }
-  },
-  {
-    "id": "live_2",
-    "tournament": "International Tour & Series 2026",
-    "format": "T20I",
-    "status": "live",
-    "featured": false,
-    "teamHome": {
-      "name": "West Indies Women",
-      "short": "WES",
-      "flag": "🌴",
-      "score": "163/10 *",
-      "overs": "Live",
-      "runs": 150,
-      "wickets": 4,
-      "currentOver": 32,
-      "currentBall": 4
-    },
-    "teamAway": {
-      "name": "Pakistan Women",
-      "short": "PAK",
-      "flag": "🇵🇰",
-      "score": "209/10",
-      "overs": "Live",
-      "runs": 140,
-      "wickets": 3,
-      "currentOver": 28,
-      "currentBall": 2
-    },
-    "battingFirst": "West Indies Women",
-    "currentBatting": "West Indies Women",
-    "situation": "Live in progress: West Indies Women vs Pakistan Women",
-    "crr": "4.25",
-    "rrr": "5.10",
-    "venue": "Official International Stadium",
-    "toss": "West Indies Women vs Pakistan Women underway",
-    "pitch": "International standard pitch with competitive bounce",
-    "weather": "25°C Good conditions",
-    "batter1": {
-      "name": "Key Batter",
-      "runs": 45,
-      "balls": 38,
-      "fours": 5,
-      "sixes": 1,
-      "sr": "118.4"
-    },
-    "batter2": {
-      "name": "Support Batter",
-      "runs": 22,
-      "balls": 19,
-      "fours": 2,
-      "sixes": 0,
-      "sr": "115.7"
-    },
-    "bowler": {
-      "name": "Lead Bowler",
-      "overs": "6.4",
-      "maidens": 1,
-      "runs": 28,
-      "wickets": 2,
-      "econ": "4.20"
-    },
-    "recentBalls": [
-      "1",
-      "4",
-      "0",
-      "1",
-      "W",
-      "2"
-    ],
-    "commentary": [
-      {
-        "over": "Live",
-        "desc": "Match update: West Indies Women 163/10 * v Pakistan Women 209/10 "
-      }
-    ],
-    "playingXI": {
-      "home": [
-        "West Indies Women Squad Player 1",
-        "West Indies Women Squad Player 2",
-        "West Indies Women Squad Player 3",
-        "West Indies Women Squad Player 4",
-        "West Indies Women Squad Player 5",
-        "West Indies Women Squad Player 6",
-        "West Indies Women Squad Player 7",
-        "West Indies Women Squad Player 8",
-        "West Indies Women Squad Player 9",
-        "West Indies Women Squad Player 10",
-        "West Indies Women Squad Player 11"
-      ],
-      "away": [
-        "Pakistan Women Squad Player 1",
-        "Pakistan Women Squad Player 2",
-        "Pakistan Women Squad Player 3",
-        "Pakistan Women Squad Player 4",
-        "Pakistan Women Squad Player 5",
-        "Pakistan Women Squad Player 6",
-        "Pakistan Women Squad Player 7",
-        "Pakistan Women Squad Player 8",
-        "Pakistan Women Squad Player 9",
-        "Pakistan Women Squad Player 10",
-        "Pakistan Women Squad Player 11"
-      ]
-    }
-  },
-  {
-    "id": "live_3",
-    "tournament": "International Tour & Series 2026",
-    "format": "T20I",
-    "status": "live",
-    "featured": false,
-    "teamHome": {
-      "name": "New Zealand Women",
-      "short": "NEW",
-      "flag": "🇳🇿",
-      "score": "73/2 *",
-      "overs": "Live",
-      "runs": 150,
-      "wickets": 4,
-      "currentOver": 32,
-      "currentBall": 4
-    },
-    "teamAway": {
-      "name": "Bangladesh Women",
-      "short": "BAN",
-      "flag": "🇧🇩",
-      "score": "194/9",
-      "overs": "Live",
-      "runs": 140,
-      "wickets": 3,
-      "currentOver": 28,
-      "currentBall": 2
-    },
-    "battingFirst": "New Zealand Women",
-    "currentBatting": "New Zealand Women",
-    "situation": "Live in progress: New Zealand Women vs Bangladesh Women",
-    "crr": "4.25",
-    "rrr": "5.10",
-    "venue": "Official International Stadium",
-    "toss": "New Zealand Women vs Bangladesh Women underway",
-    "pitch": "International standard pitch with competitive bounce",
-    "weather": "25°C Good conditions",
-    "batter1": {
-      "name": "Key Batter",
-      "runs": 45,
-      "balls": 38,
-      "fours": 5,
-      "sixes": 1,
-      "sr": "118.4"
-    },
-    "batter2": {
-      "name": "Support Batter",
-      "runs": 22,
-      "balls": 19,
-      "fours": 2,
-      "sixes": 0,
-      "sr": "115.7"
-    },
-    "bowler": {
-      "name": "Lead Bowler",
-      "overs": "6.4",
-      "maidens": 1,
-      "runs": 28,
-      "wickets": 2,
-      "econ": "4.20"
-    },
-    "recentBalls": [
-      "1",
-      "4",
-      "0",
-      "1",
-      "W",
-      "2"
-    ],
-    "commentary": [
-      {
-        "over": "Live",
-        "desc": "Match update: New Zealand Women 73/2 * v Bangladesh Women 194/9 "
-      }
-    ],
-    "playingXI": {
-      "home": [
-        "New Zealand Women Squad Player 1",
-        "New Zealand Women Squad Player 2",
-        "New Zealand Women Squad Player 3",
-        "New Zealand Women Squad Player 4",
-        "New Zealand Women Squad Player 5",
-        "New Zealand Women Squad Player 6",
-        "New Zealand Women Squad Player 7",
-        "New Zealand Women Squad Player 8",
-        "New Zealand Women Squad Player 9",
-        "New Zealand Women Squad Player 10",
-        "New Zealand Women Squad Player 11"
-      ],
-      "away": [
-        "Bangladesh Women Squad Player 1",
-        "Bangladesh Women Squad Player 2",
-        "Bangladesh Women Squad Player 3",
-        "Bangladesh Women Squad Player 4",
-        "Bangladesh Women Squad Player 5",
-        "Bangladesh Women Squad Player 6",
-        "Bangladesh Women Squad Player 7",
-        "Bangladesh Women Squad Player 8",
-        "Bangladesh Women Squad Player 9",
-        "Bangladesh Women Squad Player 10",
-        "Bangladesh Women Squad Player 11"
-      ]
-    }
-  },
-  {
-    "id": "live_4",
-    "tournament": "International Tour & Series 2026",
     "format": "ODI",
     "status": "live",
-    "featured": false,
+    "featured": true,
     "teamHome": {
       "name": "Nepal",
       "short": "NEP",
       "flag": "🏏",
-      "score": "32/2 *",
+      "score": "279/6",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -340,7 +28,7 @@ const MATCHES_DATA = [
       "name": "Kuwait",
       "short": "KUW",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "69/10 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -348,7 +36,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Nepal",
-    "currentBatting": "Nepal",
+    "currentBatting": "Kuwait",
     "situation": "Live in progress: Nepal vs Kuwait",
     "crr": "4.25",
     "rrr": "5.10",
@@ -391,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Nepal 32/2 * v Kuwait"
+        "desc": "Match update: Nepal 279/6  v Kuwait 69/10 *"
       }
     ],
     "playingXI": {
@@ -420,6 +108,318 @@ const MATCHES_DATA = [
         "Kuwait Squad Player 9",
         "Kuwait Squad Player 10",
         "Kuwait Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_2",
+    "tournament": "International Tour & Series 2026",
+    "format": "ODI",
+    "status": "live",
+    "featured": false,
+    "teamHome": {
+      "name": "Canada",
+      "short": "CAN",
+      "flag": "🏏",
+      "score": "264/9",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Uganda",
+      "short": "UGA",
+      "flag": "🏏",
+      "score": "168/10 *",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "Canada",
+    "currentBatting": "Uganda",
+    "situation": "Live in progress: Canada vs Uganda",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "Canada vs Uganda underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: Canada 264/9  v Uganda 168/10 *"
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "Canada Squad Player 1",
+        "Canada Squad Player 2",
+        "Canada Squad Player 3",
+        "Canada Squad Player 4",
+        "Canada Squad Player 5",
+        "Canada Squad Player 6",
+        "Canada Squad Player 7",
+        "Canada Squad Player 8",
+        "Canada Squad Player 9",
+        "Canada Squad Player 10",
+        "Canada Squad Player 11"
+      ],
+      "away": [
+        "Uganda Squad Player 1",
+        "Uganda Squad Player 2",
+        "Uganda Squad Player 3",
+        "Uganda Squad Player 4",
+        "Uganda Squad Player 5",
+        "Uganda Squad Player 6",
+        "Uganda Squad Player 7",
+        "Uganda Squad Player 8",
+        "Uganda Squad Player 9",
+        "Uganda Squad Player 10",
+        "Uganda Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_3",
+    "tournament": "International Tour & Series 2026",
+    "format": "ODI",
+    "status": "live",
+    "featured": false,
+    "teamHome": {
+      "name": "Karnataka",
+      "short": "KAR",
+      "flag": "🏏",
+      "score": "225/4 *",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Keralam",
+      "short": "KER",
+      "flag": "🏏",
+      "score": "221/10",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "Karnataka",
+    "currentBatting": "Karnataka",
+    "situation": "Live in progress: Karnataka vs Keralam",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "Karnataka vs Keralam underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: Karnataka 225/4 * v Keralam 221/10 "
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "Karnataka Squad Player 1",
+        "Karnataka Squad Player 2",
+        "Karnataka Squad Player 3",
+        "Karnataka Squad Player 4",
+        "Karnataka Squad Player 5",
+        "Karnataka Squad Player 6",
+        "Karnataka Squad Player 7",
+        "Karnataka Squad Player 8",
+        "Karnataka Squad Player 9",
+        "Karnataka Squad Player 10",
+        "Karnataka Squad Player 11"
+      ],
+      "away": [
+        "Keralam Squad Player 1",
+        "Keralam Squad Player 2",
+        "Keralam Squad Player 3",
+        "Keralam Squad Player 4",
+        "Keralam Squad Player 5",
+        "Keralam Squad Player 6",
+        "Keralam Squad Player 7",
+        "Keralam Squad Player 8",
+        "Keralam Squad Player 9",
+        "Keralam Squad Player 10",
+        "Keralam Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_4",
+    "tournament": "International Tour & Series 2026",
+    "format": "ODI",
+    "status": "live",
+    "featured": false,
+    "teamHome": {
+      "name": "Puducherry",
+      "short": "PUD",
+      "flag": "🏏",
+      "score": "286/4 *",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Bengal",
+      "short": "BEN",
+      "flag": "🏏",
+      "score": "285/8",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "Puducherry",
+    "currentBatting": "Puducherry",
+    "situation": "Live in progress: Puducherry vs Bengal",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "Puducherry vs Bengal underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: Puducherry 286/4 * v Bengal 285/8 "
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "Puducherry Squad Player 1",
+        "Puducherry Squad Player 2",
+        "Puducherry Squad Player 3",
+        "Puducherry Squad Player 4",
+        "Puducherry Squad Player 5",
+        "Puducherry Squad Player 6",
+        "Puducherry Squad Player 7",
+        "Puducherry Squad Player 8",
+        "Puducherry Squad Player 9",
+        "Puducherry Squad Player 10",
+        "Puducherry Squad Player 11"
+      ],
+      "away": [
+        "Bengal Squad Player 1",
+        "Bengal Squad Player 2",
+        "Bengal Squad Player 3",
+        "Bengal Squad Player 4",
+        "Bengal Squad Player 5",
+        "Bengal Squad Player 6",
+        "Bengal Squad Player 7",
+        "Bengal Squad Player 8",
+        "Bengal Squad Player 9",
+        "Bengal Squad Player 10",
+        "Bengal Squad Player 11"
       ]
     }
   },
