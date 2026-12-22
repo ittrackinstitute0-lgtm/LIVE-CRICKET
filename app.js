@@ -14,10 +14,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": true,
     "teamHome": {
-      "name": "Nepal",
-      "short": "NEP",
-      "flag": "🏏",
-      "score": "279/6",
+      "name": "Sydney Sixers",
+      "short": "SYD",
+      "flag": "🇦🇺",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -25,23 +25,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Kuwait",
-      "short": "KUW",
+      "name": "Melbourne Renegades",
+      "short": "MEL",
       "flag": "🏏",
-      "score": "69/10 *",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Nepal",
-    "currentBatting": "Kuwait",
-    "situation": "Live in progress: Nepal vs Kuwait",
+    "battingFirst": "Sydney Sixers",
+    "currentBatting": "Melbourne Renegades",
+    "situation": "Live in progress: Sydney Sixers vs Melbourne Renegades",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Nepal vs Kuwait underway",
+    "toss": "Sydney Sixers vs Melbourne Renegades underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -79,49 +79,49 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Nepal 279/6  v Kuwait 69/10 *"
+        "desc": "Match update: Sydney Sixers v Melbourne Renegades"
       }
     ],
     "playingXI": {
       "home": [
-        "Nepal Squad Player 1",
-        "Nepal Squad Player 2",
-        "Nepal Squad Player 3",
-        "Nepal Squad Player 4",
-        "Nepal Squad Player 5",
-        "Nepal Squad Player 6",
-        "Nepal Squad Player 7",
-        "Nepal Squad Player 8",
-        "Nepal Squad Player 9",
-        "Nepal Squad Player 10",
-        "Nepal Squad Player 11"
+        "Sydney Sixers Squad Player 1",
+        "Sydney Sixers Squad Player 2",
+        "Sydney Sixers Squad Player 3",
+        "Sydney Sixers Squad Player 4",
+        "Sydney Sixers Squad Player 5",
+        "Sydney Sixers Squad Player 6",
+        "Sydney Sixers Squad Player 7",
+        "Sydney Sixers Squad Player 8",
+        "Sydney Sixers Squad Player 9",
+        "Sydney Sixers Squad Player 10",
+        "Sydney Sixers Squad Player 11"
       ],
       "away": [
-        "Kuwait Squad Player 1",
-        "Kuwait Squad Player 2",
-        "Kuwait Squad Player 3",
-        "Kuwait Squad Player 4",
-        "Kuwait Squad Player 5",
-        "Kuwait Squad Player 6",
-        "Kuwait Squad Player 7",
-        "Kuwait Squad Player 8",
-        "Kuwait Squad Player 9",
-        "Kuwait Squad Player 10",
-        "Kuwait Squad Player 11"
+        "Melbourne Renegades Squad Player 1",
+        "Melbourne Renegades Squad Player 2",
+        "Melbourne Renegades Squad Player 3",
+        "Melbourne Renegades Squad Player 4",
+        "Melbourne Renegades Squad Player 5",
+        "Melbourne Renegades Squad Player 6",
+        "Melbourne Renegades Squad Player 7",
+        "Melbourne Renegades Squad Player 8",
+        "Melbourne Renegades Squad Player 9",
+        "Melbourne Renegades Squad Player 10",
+        "Melbourne Renegades Squad Player 11"
       ]
     }
   },
   {
     "id": "live_2",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "T20I",
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Canada",
-      "short": "CAN",
-      "flag": "🏏",
-      "score": "264/9",
+      "name": "South Africa Women",
+      "short": "SOU",
+      "flag": "🇿🇦",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -129,23 +129,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Uganda",
-      "short": "UGA",
-      "flag": "🏏",
-      "score": "168/10 *",
+      "name": "India Women",
+      "short": "IND",
+      "flag": "🇮🇳",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Canada",
-    "currentBatting": "Uganda",
-    "situation": "Live in progress: Canada vs Uganda",
+    "battingFirst": "South Africa Women",
+    "currentBatting": "India Women",
+    "situation": "Live in progress: South Africa Women vs India Women",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Canada vs Uganda underway",
+    "toss": "South Africa Women vs India Women underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -183,35 +183,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Canada 264/9  v Uganda 168/10 *"
+        "desc": "Match update: South Africa Women v India Women"
       }
     ],
     "playingXI": {
       "home": [
-        "Canada Squad Player 1",
-        "Canada Squad Player 2",
-        "Canada Squad Player 3",
-        "Canada Squad Player 4",
-        "Canada Squad Player 5",
-        "Canada Squad Player 6",
-        "Canada Squad Player 7",
-        "Canada Squad Player 8",
-        "Canada Squad Player 9",
-        "Canada Squad Player 10",
-        "Canada Squad Player 11"
+        "South Africa Women Squad Player 1",
+        "South Africa Women Squad Player 2",
+        "South Africa Women Squad Player 3",
+        "South Africa Women Squad Player 4",
+        "South Africa Women Squad Player 5",
+        "South Africa Women Squad Player 6",
+        "South Africa Women Squad Player 7",
+        "South Africa Women Squad Player 8",
+        "South Africa Women Squad Player 9",
+        "South Africa Women Squad Player 10",
+        "South Africa Women Squad Player 11"
       ],
       "away": [
-        "Uganda Squad Player 1",
-        "Uganda Squad Player 2",
-        "Uganda Squad Player 3",
-        "Uganda Squad Player 4",
-        "Uganda Squad Player 5",
-        "Uganda Squad Player 6",
-        "Uganda Squad Player 7",
-        "Uganda Squad Player 8",
-        "Uganda Squad Player 9",
-        "Uganda Squad Player 10",
-        "Uganda Squad Player 11"
+        "India Women Squad Player 1",
+        "India Women Squad Player 2",
+        "India Women Squad Player 3",
+        "India Women Squad Player 4",
+        "India Women Squad Player 5",
+        "India Women Squad Player 6",
+        "India Women Squad Player 7",
+        "India Women Squad Player 8",
+        "India Women Squad Player 9",
+        "India Women Squad Player 10",
+        "India Women Squad Player 11"
       ]
     }
   },
@@ -219,13 +219,13 @@ const MATCHES_DATA = [
     "id": "live_3",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
-    "status": "live",
+    "status": "upcoming",
     "featured": false,
     "teamHome": {
-      "name": "Karnataka",
-      "short": "KAR",
+      "name": "Bengaluru Strikers",
+      "short": "BEN",
       "flag": "🏏",
-      "score": "225/4 *",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -233,23 +233,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Keralam",
-      "short": "KER",
+      "name": "Majhi Mumbai",
+      "short": "MAJ",
       "flag": "🏏",
-      "score": "221/10",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Karnataka",
-    "currentBatting": "Karnataka",
-    "situation": "Live in progress: Karnataka vs Keralam",
+    "battingFirst": "Bengaluru Strikers",
+    "currentBatting": "Majhi Mumbai",
+    "situation": "Live in progress: Bengaluru Strikers vs Majhi Mumbai",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Karnataka vs Keralam underway",
+    "toss": "Bengaluru Strikers vs Majhi Mumbai underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -287,35 +287,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Karnataka 225/4 * v Keralam 221/10 "
+        "desc": "Match update: Bengaluru Strikers v Majhi Mumbai"
       }
     ],
     "playingXI": {
       "home": [
-        "Karnataka Squad Player 1",
-        "Karnataka Squad Player 2",
-        "Karnataka Squad Player 3",
-        "Karnataka Squad Player 4",
-        "Karnataka Squad Player 5",
-        "Karnataka Squad Player 6",
-        "Karnataka Squad Player 7",
-        "Karnataka Squad Player 8",
-        "Karnataka Squad Player 9",
-        "Karnataka Squad Player 10",
-        "Karnataka Squad Player 11"
+        "Bengaluru Strikers Squad Player 1",
+        "Bengaluru Strikers Squad Player 2",
+        "Bengaluru Strikers Squad Player 3",
+        "Bengaluru Strikers Squad Player 4",
+        "Bengaluru Strikers Squad Player 5",
+        "Bengaluru Strikers Squad Player 6",
+        "Bengaluru Strikers Squad Player 7",
+        "Bengaluru Strikers Squad Player 8",
+        "Bengaluru Strikers Squad Player 9",
+        "Bengaluru Strikers Squad Player 10",
+        "Bengaluru Strikers Squad Player 11"
       ],
       "away": [
-        "Keralam Squad Player 1",
-        "Keralam Squad Player 2",
-        "Keralam Squad Player 3",
-        "Keralam Squad Player 4",
-        "Keralam Squad Player 5",
-        "Keralam Squad Player 6",
-        "Keralam Squad Player 7",
-        "Keralam Squad Player 8",
-        "Keralam Squad Player 9",
-        "Keralam Squad Player 10",
-        "Keralam Squad Player 11"
+        "Majhi Mumbai Squad Player 1",
+        "Majhi Mumbai Squad Player 2",
+        "Majhi Mumbai Squad Player 3",
+        "Majhi Mumbai Squad Player 4",
+        "Majhi Mumbai Squad Player 5",
+        "Majhi Mumbai Squad Player 6",
+        "Majhi Mumbai Squad Player 7",
+        "Majhi Mumbai Squad Player 8",
+        "Majhi Mumbai Squad Player 9",
+        "Majhi Mumbai Squad Player 10",
+        "Majhi Mumbai Squad Player 11"
       ]
     }
   },
@@ -323,13 +323,13 @@ const MATCHES_DATA = [
     "id": "live_4",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
-    "status": "live",
+    "status": "upcoming",
     "featured": false,
     "teamHome": {
-      "name": "Puducherry",
-      "short": "PUD",
-      "flag": "🏏",
-      "score": "286/4 *",
+      "name": "India",
+      "short": "IND",
+      "flag": "🇮🇳",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -337,23 +337,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Bengal",
-      "short": "BEN",
-      "flag": "🏏",
-      "score": "285/8",
+      "name": "Sri Lanka",
+      "short": "SRI",
+      "flag": "🇱🇰",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Puducherry",
-    "currentBatting": "Puducherry",
-    "situation": "Live in progress: Puducherry vs Bengal",
+    "battingFirst": "India",
+    "currentBatting": "Sri Lanka",
+    "situation": "Live in progress: India vs Sri Lanka",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Puducherry vs Bengal underway",
+    "toss": "India vs Sri Lanka underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -391,35 +391,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Puducherry 286/4 * v Bengal 285/8 "
+        "desc": "Match update: India v Sri Lanka"
       }
     ],
     "playingXI": {
       "home": [
-        "Puducherry Squad Player 1",
-        "Puducherry Squad Player 2",
-        "Puducherry Squad Player 3",
-        "Puducherry Squad Player 4",
-        "Puducherry Squad Player 5",
-        "Puducherry Squad Player 6",
-        "Puducherry Squad Player 7",
-        "Puducherry Squad Player 8",
-        "Puducherry Squad Player 9",
-        "Puducherry Squad Player 10",
-        "Puducherry Squad Player 11"
+        "India Squad Player 1",
+        "India Squad Player 2",
+        "India Squad Player 3",
+        "India Squad Player 4",
+        "India Squad Player 5",
+        "India Squad Player 6",
+        "India Squad Player 7",
+        "India Squad Player 8",
+        "India Squad Player 9",
+        "India Squad Player 10",
+        "India Squad Player 11"
       ],
       "away": [
-        "Bengal Squad Player 1",
-        "Bengal Squad Player 2",
-        "Bengal Squad Player 3",
-        "Bengal Squad Player 4",
-        "Bengal Squad Player 5",
-        "Bengal Squad Player 6",
-        "Bengal Squad Player 7",
-        "Bengal Squad Player 8",
-        "Bengal Squad Player 9",
-        "Bengal Squad Player 10",
-        "Bengal Squad Player 11"
+        "Sri Lanka Squad Player 1",
+        "Sri Lanka Squad Player 2",
+        "Sri Lanka Squad Player 3",
+        "Sri Lanka Squad Player 4",
+        "Sri Lanka Squad Player 5",
+        "Sri Lanka Squad Player 6",
+        "Sri Lanka Squad Player 7",
+        "Sri Lanka Squad Player 8",
+        "Sri Lanka Squad Player 9",
+        "Sri Lanka Squad Player 10",
+        "Sri Lanka Squad Player 11"
       ]
     }
   },
