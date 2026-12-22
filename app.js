@@ -10,118 +10,14 @@ const MATCHES_DATA = [
   {
     "id": "live_1",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
-    "status": "live",
-    "featured": true,
-    "teamHome": {
-      "name": "Sydney Sixers",
-      "short": "SYD",
-      "flag": "🇦🇺",
-      "score": "In Progress",
-      "overs": "Live",
-      "runs": 150,
-      "wickets": 4,
-      "currentOver": 32,
-      "currentBall": 4
-    },
-    "teamAway": {
-      "name": "Melbourne Renegades",
-      "short": "MEL",
-      "flag": "🏏",
-      "score": "In Progress",
-      "overs": "Live",
-      "runs": 140,
-      "wickets": 3,
-      "currentOver": 28,
-      "currentBall": 2
-    },
-    "battingFirst": "Sydney Sixers",
-    "currentBatting": "Melbourne Renegades",
-    "situation": "Live in progress: Sydney Sixers vs Melbourne Renegades",
-    "crr": "4.25",
-    "rrr": "5.10",
-    "venue": "Official International Stadium",
-    "toss": "Sydney Sixers vs Melbourne Renegades underway",
-    "pitch": "International standard pitch with competitive bounce",
-    "weather": "25°C Good conditions",
-    "batter1": {
-      "name": "Key Batter",
-      "runs": 45,
-      "balls": 38,
-      "fours": 5,
-      "sixes": 1,
-      "sr": "118.4"
-    },
-    "batter2": {
-      "name": "Support Batter",
-      "runs": 22,
-      "balls": 19,
-      "fours": 2,
-      "sixes": 0,
-      "sr": "115.7"
-    },
-    "bowler": {
-      "name": "Lead Bowler",
-      "overs": "6.4",
-      "maidens": 1,
-      "runs": 28,
-      "wickets": 2,
-      "econ": "4.20"
-    },
-    "recentBalls": [
-      "1",
-      "4",
-      "0",
-      "1",
-      "W",
-      "2"
-    ],
-    "commentary": [
-      {
-        "over": "Live",
-        "desc": "Match update: Sydney Sixers v Melbourne Renegades"
-      }
-    ],
-    "playingXI": {
-      "home": [
-        "Sydney Sixers Squad Player 1",
-        "Sydney Sixers Squad Player 2",
-        "Sydney Sixers Squad Player 3",
-        "Sydney Sixers Squad Player 4",
-        "Sydney Sixers Squad Player 5",
-        "Sydney Sixers Squad Player 6",
-        "Sydney Sixers Squad Player 7",
-        "Sydney Sixers Squad Player 8",
-        "Sydney Sixers Squad Player 9",
-        "Sydney Sixers Squad Player 10",
-        "Sydney Sixers Squad Player 11"
-      ],
-      "away": [
-        "Melbourne Renegades Squad Player 1",
-        "Melbourne Renegades Squad Player 2",
-        "Melbourne Renegades Squad Player 3",
-        "Melbourne Renegades Squad Player 4",
-        "Melbourne Renegades Squad Player 5",
-        "Melbourne Renegades Squad Player 6",
-        "Melbourne Renegades Squad Player 7",
-        "Melbourne Renegades Squad Player 8",
-        "Melbourne Renegades Squad Player 9",
-        "Melbourne Renegades Squad Player 10",
-        "Melbourne Renegades Squad Player 11"
-      ]
-    }
-  },
-  {
-    "id": "live_2",
-    "tournament": "International Tour & Series 2026",
     "format": "T20I",
     "status": "live",
-    "featured": false,
+    "featured": true,
     "teamHome": {
       "name": "South Africa Women",
       "short": "SOU",
       "flag": "🇿🇦",
-      "score": "In Progress",
+      "score": "224/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -132,7 +28,7 @@ const MATCHES_DATA = [
       "name": "India Women",
       "short": "IND",
       "flag": "🇮🇳",
-      "score": "In Progress",
+      "score": "378/5",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -140,7 +36,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "South Africa Women",
-    "currentBatting": "India Women",
+    "currentBatting": "South Africa Women",
     "situation": "Live in progress: South Africa Women vs India Women",
     "crr": "4.25",
     "rrr": "5.10",
@@ -183,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: South Africa Women v India Women"
+        "desc": "Match update: South Africa Women 224/10 * v India Women 378/5 "
       }
     ],
     "playingXI": {
@@ -216,120 +112,16 @@ const MATCHES_DATA = [
     }
   },
   {
-    "id": "live_3",
+    "id": "live_2",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
-    "status": "upcoming",
-    "featured": false,
-    "teamHome": {
-      "name": "Bengaluru Strikers",
-      "short": "BEN",
-      "flag": "🏏",
-      "score": "In Progress",
-      "overs": "Live",
-      "runs": 150,
-      "wickets": 4,
-      "currentOver": 32,
-      "currentBall": 4
-    },
-    "teamAway": {
-      "name": "Majhi Mumbai",
-      "short": "MAJ",
-      "flag": "🏏",
-      "score": "In Progress",
-      "overs": "Live",
-      "runs": 140,
-      "wickets": 3,
-      "currentOver": 28,
-      "currentBall": 2
-    },
-    "battingFirst": "Bengaluru Strikers",
-    "currentBatting": "Majhi Mumbai",
-    "situation": "Live in progress: Bengaluru Strikers vs Majhi Mumbai",
-    "crr": "4.25",
-    "rrr": "5.10",
-    "venue": "Official International Stadium",
-    "toss": "Bengaluru Strikers vs Majhi Mumbai underway",
-    "pitch": "International standard pitch with competitive bounce",
-    "weather": "25°C Good conditions",
-    "batter1": {
-      "name": "Key Batter",
-      "runs": 45,
-      "balls": 38,
-      "fours": 5,
-      "sixes": 1,
-      "sr": "118.4"
-    },
-    "batter2": {
-      "name": "Support Batter",
-      "runs": 22,
-      "balls": 19,
-      "fours": 2,
-      "sixes": 0,
-      "sr": "115.7"
-    },
-    "bowler": {
-      "name": "Lead Bowler",
-      "overs": "6.4",
-      "maidens": 1,
-      "runs": 28,
-      "wickets": 2,
-      "econ": "4.20"
-    },
-    "recentBalls": [
-      "1",
-      "4",
-      "0",
-      "1",
-      "W",
-      "2"
-    ],
-    "commentary": [
-      {
-        "over": "Live",
-        "desc": "Match update: Bengaluru Strikers v Majhi Mumbai"
-      }
-    ],
-    "playingXI": {
-      "home": [
-        "Bengaluru Strikers Squad Player 1",
-        "Bengaluru Strikers Squad Player 2",
-        "Bengaluru Strikers Squad Player 3",
-        "Bengaluru Strikers Squad Player 4",
-        "Bengaluru Strikers Squad Player 5",
-        "Bengaluru Strikers Squad Player 6",
-        "Bengaluru Strikers Squad Player 7",
-        "Bengaluru Strikers Squad Player 8",
-        "Bengaluru Strikers Squad Player 9",
-        "Bengaluru Strikers Squad Player 10",
-        "Bengaluru Strikers Squad Player 11"
-      ],
-      "away": [
-        "Majhi Mumbai Squad Player 1",
-        "Majhi Mumbai Squad Player 2",
-        "Majhi Mumbai Squad Player 3",
-        "Majhi Mumbai Squad Player 4",
-        "Majhi Mumbai Squad Player 5",
-        "Majhi Mumbai Squad Player 6",
-        "Majhi Mumbai Squad Player 7",
-        "Majhi Mumbai Squad Player 8",
-        "Majhi Mumbai Squad Player 9",
-        "Majhi Mumbai Squad Player 10",
-        "Majhi Mumbai Squad Player 11"
-      ]
-    }
-  },
-  {
-    "id": "live_4",
-    "tournament": "International Tour & Series 2026",
-    "format": "ODI",
-    "status": "upcoming",
+    "status": "live",
     "featured": false,
     "teamHome": {
       "name": "India",
       "short": "IND",
       "flag": "🇮🇳",
-      "score": "In Progress",
+      "score": "169/5 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -340,7 +132,7 @@ const MATCHES_DATA = [
       "name": "Sri Lanka",
       "short": "SRI",
       "flag": "🇱🇰",
-      "score": "In Progress",
+      "score": "168/8",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -348,7 +140,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "India",
-    "currentBatting": "Sri Lanka",
+    "currentBatting": "India",
     "situation": "Live in progress: India vs Sri Lanka",
     "crr": "4.25",
     "rrr": "5.10",
@@ -391,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: India v Sri Lanka"
+        "desc": "Match update: India 169/5 * v Sri Lanka 168/8 "
       }
     ],
     "playingXI": {
@@ -420,6 +212,214 @@ const MATCHES_DATA = [
         "Sri Lanka Squad Player 9",
         "Sri Lanka Squad Player 10",
         "Sri Lanka Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_3",
+    "tournament": "International Tour & Series 2026",
+    "format": "ODI",
+    "status": "live",
+    "featured": false,
+    "teamHome": {
+      "name": "Delhi Superheros",
+      "short": "DEL",
+      "flag": "🏏",
+      "score": "88/8 *",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Tiigers Of Kolkata",
+      "short": "TII",
+      "flag": "🏏",
+      "score": "92/9",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "Delhi Superheros",
+    "currentBatting": "Delhi Superheros",
+    "situation": "Live in progress: Delhi Superheros vs Tiigers Of Kolkata",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "Delhi Superheros vs Tiigers Of Kolkata underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: Delhi Superheros 88/8 * v Tiigers Of Kolkata 92/9 "
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "Delhi Superheros Squad Player 1",
+        "Delhi Superheros Squad Player 2",
+        "Delhi Superheros Squad Player 3",
+        "Delhi Superheros Squad Player 4",
+        "Delhi Superheros Squad Player 5",
+        "Delhi Superheros Squad Player 6",
+        "Delhi Superheros Squad Player 7",
+        "Delhi Superheros Squad Player 8",
+        "Delhi Superheros Squad Player 9",
+        "Delhi Superheros Squad Player 10",
+        "Delhi Superheros Squad Player 11"
+      ],
+      "away": [
+        "Tiigers Of Kolkata Squad Player 1",
+        "Tiigers Of Kolkata Squad Player 2",
+        "Tiigers Of Kolkata Squad Player 3",
+        "Tiigers Of Kolkata Squad Player 4",
+        "Tiigers Of Kolkata Squad Player 5",
+        "Tiigers Of Kolkata Squad Player 6",
+        "Tiigers Of Kolkata Squad Player 7",
+        "Tiigers Of Kolkata Squad Player 8",
+        "Tiigers Of Kolkata Squad Player 9",
+        "Tiigers Of Kolkata Squad Player 10",
+        "Tiigers Of Kolkata Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_4",
+    "tournament": "International Tour & Series 2026",
+    "format": "T20I",
+    "status": "upcoming",
+    "featured": false,
+    "teamHome": {
+      "name": "New Zealand Women",
+      "short": "NEW",
+      "flag": "🇳🇿",
+      "score": "In Progress",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Bangladesh Women",
+      "short": "BAN",
+      "flag": "🇧🇩",
+      "score": "In Progress",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "New Zealand Women",
+    "currentBatting": "Bangladesh Women",
+    "situation": "Live in progress: New Zealand Women vs Bangladesh Women",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "New Zealand Women vs Bangladesh Women underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: New Zealand Women v Bangladesh Women"
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "New Zealand Women Squad Player 1",
+        "New Zealand Women Squad Player 2",
+        "New Zealand Women Squad Player 3",
+        "New Zealand Women Squad Player 4",
+        "New Zealand Women Squad Player 5",
+        "New Zealand Women Squad Player 6",
+        "New Zealand Women Squad Player 7",
+        "New Zealand Women Squad Player 8",
+        "New Zealand Women Squad Player 9",
+        "New Zealand Women Squad Player 10",
+        "New Zealand Women Squad Player 11"
+      ],
+      "away": [
+        "Bangladesh Women Squad Player 1",
+        "Bangladesh Women Squad Player 2",
+        "Bangladesh Women Squad Player 3",
+        "Bangladesh Women Squad Player 4",
+        "Bangladesh Women Squad Player 5",
+        "Bangladesh Women Squad Player 6",
+        "Bangladesh Women Squad Player 7",
+        "Bangladesh Women Squad Player 8",
+        "Bangladesh Women Squad Player 9",
+        "Bangladesh Women Squad Player 10",
+        "Bangladesh Women Squad Player 11"
       ]
     }
   },
