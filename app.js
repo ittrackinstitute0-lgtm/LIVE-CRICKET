@@ -10,118 +10,14 @@ const MATCHES_DATA = [
   {
     "id": "live_1",
     "tournament": "International Tour & Series 2026",
-    "format": "T20I",
-    "status": "live",
-    "featured": true,
-    "teamHome": {
-      "name": "New Zealand Women",
-      "short": "NEW",
-      "flag": "🇳🇿",
-      "score": "163/5 *",
-      "overs": "Live",
-      "runs": 150,
-      "wickets": 4,
-      "currentOver": 32,
-      "currentBall": 4
-    },
-    "teamAway": {
-      "name": "Bangladesh Women",
-      "short": "BAN",
-      "flag": "🇧🇩",
-      "score": "162/10",
-      "overs": "Live",
-      "runs": 140,
-      "wickets": 3,
-      "currentOver": 28,
-      "currentBall": 2
-    },
-    "battingFirst": "New Zealand Women",
-    "currentBatting": "New Zealand Women",
-    "situation": "Live in progress: New Zealand Women vs Bangladesh Women",
-    "crr": "4.25",
-    "rrr": "5.10",
-    "venue": "Official International Stadium",
-    "toss": "New Zealand Women vs Bangladesh Women underway",
-    "pitch": "International standard pitch with competitive bounce",
-    "weather": "25°C Good conditions",
-    "batter1": {
-      "name": "Key Batter",
-      "runs": 45,
-      "balls": 38,
-      "fours": 5,
-      "sixes": 1,
-      "sr": "118.4"
-    },
-    "batter2": {
-      "name": "Support Batter",
-      "runs": 22,
-      "balls": 19,
-      "fours": 2,
-      "sixes": 0,
-      "sr": "115.7"
-    },
-    "bowler": {
-      "name": "Lead Bowler",
-      "overs": "6.4",
-      "maidens": 1,
-      "runs": 28,
-      "wickets": 2,
-      "econ": "4.20"
-    },
-    "recentBalls": [
-      "1",
-      "4",
-      "0",
-      "1",
-      "W",
-      "2"
-    ],
-    "commentary": [
-      {
-        "over": "Live",
-        "desc": "Match update: New Zealand Women 163/5 * v Bangladesh Women 162/10 "
-      }
-    ],
-    "playingXI": {
-      "home": [
-        "New Zealand Women Squad Player 1",
-        "New Zealand Women Squad Player 2",
-        "New Zealand Women Squad Player 3",
-        "New Zealand Women Squad Player 4",
-        "New Zealand Women Squad Player 5",
-        "New Zealand Women Squad Player 6",
-        "New Zealand Women Squad Player 7",
-        "New Zealand Women Squad Player 8",
-        "New Zealand Women Squad Player 9",
-        "New Zealand Women Squad Player 10",
-        "New Zealand Women Squad Player 11"
-      ],
-      "away": [
-        "Bangladesh Women Squad Player 1",
-        "Bangladesh Women Squad Player 2",
-        "Bangladesh Women Squad Player 3",
-        "Bangladesh Women Squad Player 4",
-        "Bangladesh Women Squad Player 5",
-        "Bangladesh Women Squad Player 6",
-        "Bangladesh Women Squad Player 7",
-        "Bangladesh Women Squad Player 8",
-        "Bangladesh Women Squad Player 9",
-        "Bangladesh Women Squad Player 10",
-        "Bangladesh Women Squad Player 11"
-      ]
-    }
-  },
-  {
-    "id": "live_2",
-    "tournament": "International Tour & Series 2026",
     "format": "ODI",
     "status": "live",
-    "featured": false,
+    "featured": true,
     "teamHome": {
       "name": "Adelaide Strikers",
       "short": "ADE",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "135/6 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -132,7 +28,7 @@ const MATCHES_DATA = [
       "name": "Sydney Thunder",
       "short": "SYD",
       "flag": "🇦🇺",
-      "score": "In Progress",
+      "score": "133/9",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -140,7 +36,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Adelaide Strikers",
-    "currentBatting": "Sydney Thunder",
+    "currentBatting": "Adelaide Strikers",
     "situation": "Live in progress: Adelaide Strikers vs Sydney Thunder",
     "crr": "4.25",
     "rrr": "5.10",
@@ -183,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Adelaide Strikers v Sydney Thunder"
+        "desc": "Match update: Adelaide Strikers 135/6 * v Sydney Thunder 133/9 "
       }
     ],
     "playingXI": {
@@ -216,16 +112,16 @@ const MATCHES_DATA = [
     }
   },
   {
-    "id": "live_3",
+    "id": "live_2",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
-    "status": "upcoming",
+    "status": "live",
     "featured": false,
     "teamHome": {
       "name": "Ahmedabad Lions",
       "short": "AHM",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "92/5 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -244,7 +140,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Ahmedabad Lions",
-    "currentBatting": "Chennai Singams",
+    "currentBatting": "Ahmedabad Lions",
     "situation": "Live in progress: Ahmedabad Lions vs Chennai Singams",
     "crr": "4.25",
     "rrr": "5.10",
@@ -287,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Ahmedabad Lions v Chennai Singams"
+        "desc": "Match update: Ahmedabad Lions 92/5 * v Chennai Singams"
       }
     ],
     "playingXI": {
@@ -320,7 +216,7 @@ const MATCHES_DATA = [
     }
   },
   {
-    "id": "live_4",
+    "id": "live_3",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
     "status": "upcoming",
