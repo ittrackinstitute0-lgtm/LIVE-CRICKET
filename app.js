@@ -17,7 +17,7 @@ const MATCHES_DATA = [
       "name": "Bengal",
       "short": "BEN",
       "flag": "🏏",
-      "score": "130/2 *",
+      "score": "424/8",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "Keralam",
       "short": "KER",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "276/10 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -36,7 +36,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Bengal",
-    "currentBatting": "Bengal",
+    "currentBatting": "Keralam",
     "situation": "Live in progress: Bengal vs Keralam",
     "crr": "4.25",
     "rrr": "5.10",
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Bengal 130/2 * v Keralam"
+        "desc": "Match update: Bengal 424/8  v Keralam 276/10 *"
       }
     ],
     "playingXI": {
@@ -121,7 +121,7 @@ const MATCHES_DATA = [
       "name": "Karnataka",
       "short": "KAR",
       "flag": "🏏",
-      "score": "117/1 *",
+      "score": "371/5",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -132,7 +132,7 @@ const MATCHES_DATA = [
       "name": "Puducherry",
       "short": "PUD",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "316/8 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -140,7 +140,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Karnataka",
-    "currentBatting": "Karnataka",
+    "currentBatting": "Puducherry",
     "situation": "Live in progress: Karnataka vs Puducherry",
     "crr": "4.25",
     "rrr": "5.10",
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Karnataka 117/1 * v Puducherry"
+        "desc": "Match update: Karnataka 371/5  v Puducherry 316/8 *"
       }
     ],
     "playingXI": {
@@ -225,7 +225,7 @@ const MATCHES_DATA = [
       "name": "Tripura",
       "short": "TRI",
       "flag": "🏏",
-      "score": "91/1 *",
+      "score": "321/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -236,7 +236,7 @@ const MATCHES_DATA = [
       "name": "Odisha",
       "short": "ODI",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "296/10 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -244,7 +244,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Tripura",
-    "currentBatting": "Tripura",
+    "currentBatting": "Odisha",
     "situation": "Live in progress: Tripura vs Odisha",
     "crr": "4.25",
     "rrr": "5.10",
@@ -287,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Tripura 91/1 * v Odisha"
+        "desc": "Match update: Tripura 321/10  v Odisha 296/10 *"
       }
     ],
     "playingXI": {
@@ -329,7 +329,7 @@ const MATCHES_DATA = [
       "name": "Uttar Pradesh",
       "short": "UTT",
       "flag": "🏏",
-      "score": "71/4 *",
+      "score": "326/8",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -340,7 +340,7 @@ const MATCHES_DATA = [
       "name": "Assam",
       "short": "ASS",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "274/10 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -348,7 +348,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Uttar Pradesh",
-    "currentBatting": "Uttar Pradesh",
+    "currentBatting": "Assam",
     "situation": "Live in progress: Uttar Pradesh vs Assam",
     "crr": "4.25",
     "rrr": "5.10",
@@ -391,7 +391,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Uttar Pradesh 71/4 * v Assam"
+        "desc": "Match update: Uttar Pradesh 326/8  v Assam 274/10 *"
       }
     ],
     "playingXI": {
