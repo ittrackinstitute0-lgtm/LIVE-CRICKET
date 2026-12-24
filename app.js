@@ -17,7 +17,7 @@ const MATCHES_DATA = [
       "name": "Bengal",
       "short": "BEN",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "130/2 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -36,7 +36,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Bengal",
-    "currentBatting": "Keralam",
+    "currentBatting": "Bengal",
     "situation": "Live in progress: Bengal vs Keralam",
     "crr": "4.25",
     "rrr": "5.10",
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Bengal v Keralam"
+        "desc": "Match update: Bengal 130/2 * v Keralam"
       }
     ],
     "playingXI": {
@@ -121,7 +121,7 @@ const MATCHES_DATA = [
       "name": "Karnataka",
       "short": "KAR",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "117/1 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -140,7 +140,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Karnataka",
-    "currentBatting": "Puducherry",
+    "currentBatting": "Karnataka",
     "situation": "Live in progress: Karnataka vs Puducherry",
     "crr": "4.25",
     "rrr": "5.10",
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Karnataka v Puducherry"
+        "desc": "Match update: Karnataka 117/1 * v Puducherry"
       }
     ],
     "playingXI": {
@@ -219,13 +219,13 @@ const MATCHES_DATA = [
     "id": "live_3",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
-    "status": "upcoming",
+    "status": "live",
     "featured": false,
     "teamHome": {
       "name": "Tripura",
       "short": "TRI",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "91/1 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -244,7 +244,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Tripura",
-    "currentBatting": "Odisha",
+    "currentBatting": "Tripura",
     "situation": "Live in progress: Tripura vs Odisha",
     "crr": "4.25",
     "rrr": "5.10",
@@ -287,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Tripura v Odisha"
+        "desc": "Match update: Tripura 91/1 * v Odisha"
       }
     ],
     "playingXI": {
@@ -323,13 +323,13 @@ const MATCHES_DATA = [
     "id": "live_4",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
-    "status": "upcoming",
+    "status": "live",
     "featured": false,
     "teamHome": {
       "name": "Uttar Pradesh",
       "short": "UTT",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "71/4 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -348,7 +348,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Uttar Pradesh",
-    "currentBatting": "Assam",
+    "currentBatting": "Uttar Pradesh",
     "situation": "Live in progress: Uttar Pradesh vs Assam",
     "crr": "4.25",
     "rrr": "5.10",
@@ -391,7 +391,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Uttar Pradesh v Assam"
+        "desc": "Match update: Uttar Pradesh 71/4 * v Assam"
       }
     ],
     "playingXI": {
