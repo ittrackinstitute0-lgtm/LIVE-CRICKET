@@ -8,11 +8,427 @@
 // ==========================================
 const MATCHES_DATA = [
   {
+    "id": "live_1",
+    "tournament": "International Tour & Series 2026",
+    "format": "ODI",
+    "status": "live",
+    "featured": true,
+    "teamHome": {
+      "name": "Australia",
+      "short": "AUS",
+      "flag": "🇦🇺",
+      "score": "In Progress",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "New Zealand",
+      "short": "NEW",
+      "flag": "🇳🇿",
+      "score": "In Progress",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "Australia",
+    "currentBatting": "New Zealand",
+    "situation": "Live in progress: Australia vs New Zealand",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "Australia vs New Zealand underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: Australia v New Zealand"
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "Australia Squad Player 1",
+        "Australia Squad Player 2",
+        "Australia Squad Player 3",
+        "Australia Squad Player 4",
+        "Australia Squad Player 5",
+        "Australia Squad Player 6",
+        "Australia Squad Player 7",
+        "Australia Squad Player 8",
+        "Australia Squad Player 9",
+        "Australia Squad Player 10",
+        "Australia Squad Player 11"
+      ],
+      "away": [
+        "New Zealand Squad Player 1",
+        "New Zealand Squad Player 2",
+        "New Zealand Squad Player 3",
+        "New Zealand Squad Player 4",
+        "New Zealand Squad Player 5",
+        "New Zealand Squad Player 6",
+        "New Zealand Squad Player 7",
+        "New Zealand Squad Player 8",
+        "New Zealand Squad Player 9",
+        "New Zealand Squad Player 10",
+        "New Zealand Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_2",
+    "tournament": "International Tour & Series 2026",
+    "format": "ODI",
+    "status": "live",
+    "featured": false,
+    "teamHome": {
+      "name": "Sydney Sixers",
+      "short": "SYD",
+      "flag": "🇦🇺",
+      "score": "In Progress",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Brisbane Heat",
+      "short": "BRI",
+      "flag": "🏏",
+      "score": "In Progress",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "Sydney Sixers",
+    "currentBatting": "Brisbane Heat",
+    "situation": "Live in progress: Sydney Sixers vs Brisbane Heat",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "Sydney Sixers vs Brisbane Heat underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: Sydney Sixers v Brisbane Heat"
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "Sydney Sixers Squad Player 1",
+        "Sydney Sixers Squad Player 2",
+        "Sydney Sixers Squad Player 3",
+        "Sydney Sixers Squad Player 4",
+        "Sydney Sixers Squad Player 5",
+        "Sydney Sixers Squad Player 6",
+        "Sydney Sixers Squad Player 7",
+        "Sydney Sixers Squad Player 8",
+        "Sydney Sixers Squad Player 9",
+        "Sydney Sixers Squad Player 10",
+        "Sydney Sixers Squad Player 11"
+      ],
+      "away": [
+        "Brisbane Heat Squad Player 1",
+        "Brisbane Heat Squad Player 2",
+        "Brisbane Heat Squad Player 3",
+        "Brisbane Heat Squad Player 4",
+        "Brisbane Heat Squad Player 5",
+        "Brisbane Heat Squad Player 6",
+        "Brisbane Heat Squad Player 7",
+        "Brisbane Heat Squad Player 8",
+        "Brisbane Heat Squad Player 9",
+        "Brisbane Heat Squad Player 10",
+        "Brisbane Heat Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_3",
+    "tournament": "International Tour & Series 2026",
+    "format": "ODI",
+    "status": "upcoming",
+    "featured": false,
+    "teamHome": {
+      "name": "South Africa",
+      "short": "SOU",
+      "flag": "🇿🇦",
+      "score": "In Progress",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "England",
+      "short": "ENG",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "score": "In Progress",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "South Africa",
+    "currentBatting": "England",
+    "situation": "Live in progress: South Africa vs England",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "South Africa vs England underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: South Africa v England"
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "South Africa Squad Player 1",
+        "South Africa Squad Player 2",
+        "South Africa Squad Player 3",
+        "South Africa Squad Player 4",
+        "South Africa Squad Player 5",
+        "South Africa Squad Player 6",
+        "South Africa Squad Player 7",
+        "South Africa Squad Player 8",
+        "South Africa Squad Player 9",
+        "South Africa Squad Player 10",
+        "South Africa Squad Player 11"
+      ],
+      "away": [
+        "England Squad Player 1",
+        "England Squad Player 2",
+        "England Squad Player 3",
+        "England Squad Player 4",
+        "England Squad Player 5",
+        "England Squad Player 6",
+        "England Squad Player 7",
+        "England Squad Player 8",
+        "England Squad Player 9",
+        "England Squad Player 10",
+        "England Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_4",
+    "tournament": "International Tour & Series 2026",
+    "format": "ODI",
+    "status": "upcoming",
+    "featured": false,
+    "teamHome": {
+      "name": "Perth Scorchers",
+      "short": "PER",
+      "flag": "🏏",
+      "score": "In Progress",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Melbourne Stars",
+      "short": "MEL",
+      "flag": "🇦🇺",
+      "score": "In Progress",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "Perth Scorchers",
+    "currentBatting": "Melbourne Stars",
+    "situation": "Live in progress: Perth Scorchers vs Melbourne Stars",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "Perth Scorchers vs Melbourne Stars underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: Perth Scorchers v Melbourne Stars"
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "Perth Scorchers Squad Player 1",
+        "Perth Scorchers Squad Player 2",
+        "Perth Scorchers Squad Player 3",
+        "Perth Scorchers Squad Player 4",
+        "Perth Scorchers Squad Player 5",
+        "Perth Scorchers Squad Player 6",
+        "Perth Scorchers Squad Player 7",
+        "Perth Scorchers Squad Player 8",
+        "Perth Scorchers Squad Player 9",
+        "Perth Scorchers Squad Player 10",
+        "Perth Scorchers Squad Player 11"
+      ],
+      "away": [
+        "Melbourne Stars Squad Player 1",
+        "Melbourne Stars Squad Player 2",
+        "Melbourne Stars Squad Player 3",
+        "Melbourne Stars Squad Player 4",
+        "Melbourne Stars Squad Player 5",
+        "Melbourne Stars Squad Player 6",
+        "Melbourne Stars Squad Player 7",
+        "Melbourne Stars Squad Player 8",
+        "Melbourne Stars Squad Player 9",
+        "Melbourne Stars Squad Player 10",
+        "Melbourne Stars Squad Player 11"
+      ]
+    }
+  },
+  {
     "id": "m_bgt_1",
     "tournament": "Border-Gavaskar Trophy - 1st Test (Perth Stadium)",
     "format": "Test",
     "status": "recent",
-    "featured": true,
+    "featured": false,
     "teamHome": {
       "name": "India",
       "short": "IND",
