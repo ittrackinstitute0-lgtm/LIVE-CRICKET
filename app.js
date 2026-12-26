@@ -17,7 +17,7 @@ const MATCHES_DATA = [
       "name": "Australia",
       "short": "AUS",
       "flag": "🇦🇺",
-      "score": "In Progress",
+      "score": "81/3 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -36,7 +36,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Australia",
-    "currentBatting": "New Zealand",
+    "currentBatting": "Australia",
     "situation": "Live in progress: Australia vs New Zealand",
     "crr": "4.25",
     "rrr": "5.10",
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Australia v New Zealand"
+        "desc": "Match update: Australia 81/3 * v New Zealand"
       }
     ],
     "playingXI": {
