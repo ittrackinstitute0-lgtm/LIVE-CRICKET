@@ -121,7 +121,7 @@ const MATCHES_DATA = [
       "name": "Sydney Sixers",
       "short": "SYD",
       "flag": "🇦🇺",
-      "score": "In Progress",
+      "score": "169/7",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -132,7 +132,7 @@ const MATCHES_DATA = [
       "name": "Brisbane Heat",
       "short": "BRI",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "142/6 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Sydney Sixers v Brisbane Heat"
+        "desc": "Match update: Sydney Sixers 169/7  v Brisbane Heat 142/6 *"
       }
     ],
     "playingXI": {
@@ -219,13 +219,13 @@ const MATCHES_DATA = [
     "id": "live_3",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
-    "status": "upcoming",
+    "status": "live",
     "featured": false,
     "teamHome": {
       "name": "South Africa",
       "short": "SOU",
       "flag": "🇿🇦",
-      "score": "In Progress",
+      "score": "140/4 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -244,7 +244,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "South Africa",
-    "currentBatting": "England",
+    "currentBatting": "South Africa",
     "situation": "Live in progress: South Africa vs England",
     "crr": "4.25",
     "rrr": "5.10",
@@ -287,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: South Africa v England"
+        "desc": "Match update: South Africa 140/4 * v England"
       }
     ],
     "playingXI": {
@@ -323,7 +323,7 @@ const MATCHES_DATA = [
     "id": "live_4",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
-    "status": "upcoming",
+    "status": "live",
     "featured": false,
     "teamHome": {
       "name": "Perth Scorchers",
@@ -340,7 +340,7 @@ const MATCHES_DATA = [
       "name": "Melbourne Stars",
       "short": "MEL",
       "flag": "🇦🇺",
-      "score": "In Progress",
+      "score": "179/9 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -391,7 +391,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Perth Scorchers v Melbourne Stars"
+        "desc": "Match update: Perth Scorchers v Melbourne Stars 179/9 *"
       }
     ],
     "playingXI": {
