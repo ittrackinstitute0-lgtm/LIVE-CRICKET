@@ -118,114 +118,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Sydney Sixers",
-      "short": "SYD",
-      "flag": "🇦🇺",
-      "score": "169/7",
-      "overs": "Live",
-      "runs": 150,
-      "wickets": 4,
-      "currentOver": 32,
-      "currentBall": 4
-    },
-    "teamAway": {
-      "name": "Brisbane Heat",
-      "short": "BRI",
-      "flag": "🏏",
-      "score": "142/6 *",
-      "overs": "Live",
-      "runs": 140,
-      "wickets": 3,
-      "currentOver": 28,
-      "currentBall": 2
-    },
-    "battingFirst": "Sydney Sixers",
-    "currentBatting": "Brisbane Heat",
-    "situation": "Live in progress: Sydney Sixers vs Brisbane Heat",
-    "crr": "4.25",
-    "rrr": "5.10",
-    "venue": "Official International Stadium",
-    "toss": "Sydney Sixers vs Brisbane Heat underway",
-    "pitch": "International standard pitch with competitive bounce",
-    "weather": "25°C Good conditions",
-    "batter1": {
-      "name": "Key Batter",
-      "runs": 45,
-      "balls": 38,
-      "fours": 5,
-      "sixes": 1,
-      "sr": "118.4"
-    },
-    "batter2": {
-      "name": "Support Batter",
-      "runs": 22,
-      "balls": 19,
-      "fours": 2,
-      "sixes": 0,
-      "sr": "115.7"
-    },
-    "bowler": {
-      "name": "Lead Bowler",
-      "overs": "6.4",
-      "maidens": 1,
-      "runs": 28,
-      "wickets": 2,
-      "econ": "4.20"
-    },
-    "recentBalls": [
-      "1",
-      "4",
-      "0",
-      "1",
-      "W",
-      "2"
-    ],
-    "commentary": [
-      {
-        "over": "Live",
-        "desc": "Match update: Sydney Sixers 169/7  v Brisbane Heat 142/6 *"
-      }
-    ],
-    "playingXI": {
-      "home": [
-        "Sydney Sixers Squad Player 1",
-        "Sydney Sixers Squad Player 2",
-        "Sydney Sixers Squad Player 3",
-        "Sydney Sixers Squad Player 4",
-        "Sydney Sixers Squad Player 5",
-        "Sydney Sixers Squad Player 6",
-        "Sydney Sixers Squad Player 7",
-        "Sydney Sixers Squad Player 8",
-        "Sydney Sixers Squad Player 9",
-        "Sydney Sixers Squad Player 10",
-        "Sydney Sixers Squad Player 11"
-      ],
-      "away": [
-        "Brisbane Heat Squad Player 1",
-        "Brisbane Heat Squad Player 2",
-        "Brisbane Heat Squad Player 3",
-        "Brisbane Heat Squad Player 4",
-        "Brisbane Heat Squad Player 5",
-        "Brisbane Heat Squad Player 6",
-        "Brisbane Heat Squad Player 7",
-        "Brisbane Heat Squad Player 8",
-        "Brisbane Heat Squad Player 9",
-        "Brisbane Heat Squad Player 10",
-        "Brisbane Heat Squad Player 11"
-      ]
-    }
-  },
-  {
-    "id": "live_3",
-    "tournament": "International Tour & Series 2026",
-    "format": "ODI",
-    "status": "live",
-    "featured": false,
-    "teamHome": {
       "name": "South Africa",
       "short": "SOU",
       "flag": "🇿🇦",
-      "score": "140/4 *",
+      "score": "247/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -236,7 +132,7 @@ const MATCHES_DATA = [
       "name": "England",
       "short": "ENG",
       "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "score": "In Progress",
+      "score": "8 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -244,7 +140,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "South Africa",
-    "currentBatting": "South Africa",
+    "currentBatting": "England",
     "situation": "Live in progress: South Africa vs England",
     "crr": "4.25",
     "rrr": "5.10",
@@ -287,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: South Africa 140/4 * v England"
+        "desc": "Match update: South Africa 247/10  v England 8 *"
       }
     ],
     "playingXI": {
@@ -320,16 +216,16 @@ const MATCHES_DATA = [
     }
   },
   {
-    "id": "live_4",
+    "id": "live_3",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Perth Scorchers",
-      "short": "PER",
+      "name": "Bengaluru Strikers",
+      "short": "BEN",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "66/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -337,23 +233,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Melbourne Stars",
-      "short": "MEL",
-      "flag": "🇦🇺",
-      "score": "179/9 *",
+      "name": "Srinagar Ke Veer",
+      "short": "SRI",
+      "flag": "🏏",
+      "score": "72/7 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Perth Scorchers",
-    "currentBatting": "Melbourne Stars",
-    "situation": "Live in progress: Perth Scorchers vs Melbourne Stars",
+    "battingFirst": "Bengaluru Strikers",
+    "currentBatting": "Srinagar Ke Veer",
+    "situation": "Live in progress: Bengaluru Strikers vs Srinagar Ke Veer",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Perth Scorchers vs Melbourne Stars underway",
+    "toss": "Bengaluru Strikers vs Srinagar Ke Veer underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -391,35 +287,139 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Perth Scorchers v Melbourne Stars 179/9 *"
+        "desc": "Match update: Bengaluru Strikers 66/10  v Srinagar Ke Veer 72/7 *"
       }
     ],
     "playingXI": {
       "home": [
-        "Perth Scorchers Squad Player 1",
-        "Perth Scorchers Squad Player 2",
-        "Perth Scorchers Squad Player 3",
-        "Perth Scorchers Squad Player 4",
-        "Perth Scorchers Squad Player 5",
-        "Perth Scorchers Squad Player 6",
-        "Perth Scorchers Squad Player 7",
-        "Perth Scorchers Squad Player 8",
-        "Perth Scorchers Squad Player 9",
-        "Perth Scorchers Squad Player 10",
-        "Perth Scorchers Squad Player 11"
+        "Bengaluru Strikers Squad Player 1",
+        "Bengaluru Strikers Squad Player 2",
+        "Bengaluru Strikers Squad Player 3",
+        "Bengaluru Strikers Squad Player 4",
+        "Bengaluru Strikers Squad Player 5",
+        "Bengaluru Strikers Squad Player 6",
+        "Bengaluru Strikers Squad Player 7",
+        "Bengaluru Strikers Squad Player 8",
+        "Bengaluru Strikers Squad Player 9",
+        "Bengaluru Strikers Squad Player 10",
+        "Bengaluru Strikers Squad Player 11"
       ],
       "away": [
-        "Melbourne Stars Squad Player 1",
-        "Melbourne Stars Squad Player 2",
-        "Melbourne Stars Squad Player 3",
-        "Melbourne Stars Squad Player 4",
-        "Melbourne Stars Squad Player 5",
-        "Melbourne Stars Squad Player 6",
-        "Melbourne Stars Squad Player 7",
-        "Melbourne Stars Squad Player 8",
-        "Melbourne Stars Squad Player 9",
-        "Melbourne Stars Squad Player 10",
-        "Melbourne Stars Squad Player 11"
+        "Srinagar Ke Veer Squad Player 1",
+        "Srinagar Ke Veer Squad Player 2",
+        "Srinagar Ke Veer Squad Player 3",
+        "Srinagar Ke Veer Squad Player 4",
+        "Srinagar Ke Veer Squad Player 5",
+        "Srinagar Ke Veer Squad Player 6",
+        "Srinagar Ke Veer Squad Player 7",
+        "Srinagar Ke Veer Squad Player 8",
+        "Srinagar Ke Veer Squad Player 9",
+        "Srinagar Ke Veer Squad Player 10",
+        "Srinagar Ke Veer Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_4",
+    "tournament": "International Tour & Series 2026",
+    "format": "T20I",
+    "status": "live",
+    "featured": false,
+    "teamHome": {
+      "name": "South Africa Women",
+      "short": "SOU",
+      "flag": "🇿🇦",
+      "score": "157/9",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "India Women",
+      "short": "IND",
+      "flag": "🇮🇳",
+      "score": "159/5 *",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "South Africa Women",
+    "currentBatting": "India Women",
+    "situation": "Live in progress: South Africa Women vs India Women",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "South Africa Women vs India Women underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: South Africa Women 157/9  v India Women 159/5 *"
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "South Africa Women Squad Player 1",
+        "South Africa Women Squad Player 2",
+        "South Africa Women Squad Player 3",
+        "South Africa Women Squad Player 4",
+        "South Africa Women Squad Player 5",
+        "South Africa Women Squad Player 6",
+        "South Africa Women Squad Player 7",
+        "South Africa Women Squad Player 8",
+        "South Africa Women Squad Player 9",
+        "South Africa Women Squad Player 10",
+        "South Africa Women Squad Player 11"
+      ],
+      "away": [
+        "India Women Squad Player 1",
+        "India Women Squad Player 2",
+        "India Women Squad Player 3",
+        "India Women Squad Player 4",
+        "India Women Squad Player 5",
+        "India Women Squad Player 6",
+        "India Women Squad Player 7",
+        "India Women Squad Player 8",
+        "India Women Squad Player 9",
+        "India Women Squad Player 10",
+        "India Women Squad Player 11"
       ]
     }
   },
