@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "New Zealand",
       "short": "NEW",
       "flag": "🇳🇿",
-      "score": "26 *",
+      "score": "109/3 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Australia 228/10  v New Zealand 26 *"
+        "desc": "Match update: Australia 228/10  v New Zealand 109/3 *"
       }
     ],
     "playingXI": {
@@ -132,7 +132,7 @@ const MATCHES_DATA = [
       "name": "England",
       "short": "ENG",
       "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "score": "8 *",
+      "score": "232/7 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: South Africa 247/10  v England 8 *"
+        "desc": "Match update: South Africa 247/10  v England 232/7 *"
       }
     ],
     "playingXI": {
@@ -222,114 +222,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Central Districts",
-      "short": "CEN",
-      "flag": "🏏",
-      "score": "188/4 *",
-      "overs": "Live",
-      "runs": 150,
-      "wickets": 4,
-      "currentOver": 32,
-      "currentBall": 4
-    },
-    "teamAway": {
-      "name": "Wellington",
-      "short": "WEL",
-      "flag": "🏏",
-      "score": "In Progress",
-      "overs": "Live",
-      "runs": 140,
-      "wickets": 3,
-      "currentOver": 28,
-      "currentBall": 2
-    },
-    "battingFirst": "Central Districts",
-    "currentBatting": "Central Districts",
-    "situation": "Live in progress: Central Districts vs Wellington",
-    "crr": "4.25",
-    "rrr": "5.10",
-    "venue": "Official International Stadium",
-    "toss": "Central Districts vs Wellington underway",
-    "pitch": "International standard pitch with competitive bounce",
-    "weather": "25°C Good conditions",
-    "batter1": {
-      "name": "Key Batter",
-      "runs": 45,
-      "balls": 38,
-      "fours": 5,
-      "sixes": 1,
-      "sr": "118.4"
-    },
-    "batter2": {
-      "name": "Support Batter",
-      "runs": 22,
-      "balls": 19,
-      "fours": 2,
-      "sixes": 0,
-      "sr": "115.7"
-    },
-    "bowler": {
-      "name": "Lead Bowler",
-      "overs": "6.4",
-      "maidens": 1,
-      "runs": 28,
-      "wickets": 2,
-      "econ": "4.20"
-    },
-    "recentBalls": [
-      "1",
-      "4",
-      "0",
-      "1",
-      "W",
-      "2"
-    ],
-    "commentary": [
-      {
-        "over": "Live",
-        "desc": "Match update: Central Districts 188/4 * v Wellington"
-      }
-    ],
-    "playingXI": {
-      "home": [
-        "Central Districts Squad Player 1",
-        "Central Districts Squad Player 2",
-        "Central Districts Squad Player 3",
-        "Central Districts Squad Player 4",
-        "Central Districts Squad Player 5",
-        "Central Districts Squad Player 6",
-        "Central Districts Squad Player 7",
-        "Central Districts Squad Player 8",
-        "Central Districts Squad Player 9",
-        "Central Districts Squad Player 10",
-        "Central Districts Squad Player 11"
-      ],
-      "away": [
-        "Wellington Squad Player 1",
-        "Wellington Squad Player 2",
-        "Wellington Squad Player 3",
-        "Wellington Squad Player 4",
-        "Wellington Squad Player 5",
-        "Wellington Squad Player 6",
-        "Wellington Squad Player 7",
-        "Wellington Squad Player 8",
-        "Wellington Squad Player 9",
-        "Wellington Squad Player 10",
-        "Wellington Squad Player 11"
-      ]
-    }
-  },
-  {
-    "id": "live_4",
-    "tournament": "International Tour & Series 2026",
-    "format": "ODI",
-    "status": "live",
-    "featured": false,
-    "teamHome": {
       "name": "Karnataka",
       "short": "KAR",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "268/6 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -340,7 +236,7 @@ const MATCHES_DATA = [
       "name": "Uttar Pradesh",
       "short": "UTT",
       "flag": "🏏",
-      "score": "21 *",
+      "score": "263/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -348,7 +244,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Karnataka",
-    "currentBatting": "Uttar Pradesh",
+    "currentBatting": "Karnataka",
     "situation": "Live in progress: Karnataka vs Uttar Pradesh",
     "crr": "4.25",
     "rrr": "5.10",
@@ -391,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Karnataka v Uttar Pradesh 21 *"
+        "desc": "Match update: Karnataka 268/6 * v Uttar Pradesh 263/10 "
       }
     ],
     "playingXI": {
@@ -420,6 +316,110 @@ const MATCHES_DATA = [
         "Uttar Pradesh Squad Player 9",
         "Uttar Pradesh Squad Player 10",
         "Uttar Pradesh Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_4",
+    "tournament": "International Tour & Series 2026",
+    "format": "ODI",
+    "status": "live",
+    "featured": false,
+    "teamHome": {
+      "name": "Keralam",
+      "short": "KER",
+      "flag": "🏏",
+      "score": "203/10",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Odisha",
+      "short": "ODI",
+      "flag": "🏏",
+      "score": "206/3 *",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "Keralam",
+    "currentBatting": "Odisha",
+    "situation": "Live in progress: Keralam vs Odisha",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "Keralam vs Odisha underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: Keralam 203/10  v Odisha 206/3 *"
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "Keralam Squad Player 1",
+        "Keralam Squad Player 2",
+        "Keralam Squad Player 3",
+        "Keralam Squad Player 4",
+        "Keralam Squad Player 5",
+        "Keralam Squad Player 6",
+        "Keralam Squad Player 7",
+        "Keralam Squad Player 8",
+        "Keralam Squad Player 9",
+        "Keralam Squad Player 10",
+        "Keralam Squad Player 11"
+      ],
+      "away": [
+        "Odisha Squad Player 1",
+        "Odisha Squad Player 2",
+        "Odisha Squad Player 3",
+        "Odisha Squad Player 4",
+        "Odisha Squad Player 5",
+        "Odisha Squad Player 6",
+        "Odisha Squad Player 7",
+        "Odisha Squad Player 8",
+        "Odisha Squad Player 9",
+        "Odisha Squad Player 10",
+        "Odisha Squad Player 11"
       ]
     }
   },
