@@ -114,14 +114,14 @@ const MATCHES_DATA = [
   {
     "id": "live_2",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "Test",
     "status": "live",
     "featured": false,
     "teamHome": {
       "name": "South Africa",
       "short": "SOU",
       "flag": "🇿🇦",
-      "score": "247/10",
+      "score": "83/2 &  247/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -132,7 +132,7 @@ const MATCHES_DATA = [
       "name": "England",
       "short": "ENG",
       "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "score": "232/7 *",
+      "score": "267/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -140,7 +140,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "South Africa",
-    "currentBatting": "England",
+    "currentBatting": "South Africa",
     "situation": "Live in progress: South Africa vs England",
     "crr": "4.25",
     "rrr": "5.10",
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: South Africa 247/10  v England 232/7 *"
+        "desc": "Match update: South Africa 83/2 &  247/10 * v England 267/10 "
       }
     ],
     "playingXI": {
@@ -222,10 +222,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Karnataka",
-      "short": "KAR",
+      "name": "Burgher Recreation Club",
+      "short": "BUR",
       "flag": "🏏",
-      "score": "268/6 *",
+      "score": "142/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -233,23 +233,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Uttar Pradesh",
-      "short": "UTT",
+      "name": "Badureliya Sports Club",
+      "short": "BAD",
       "flag": "🏏",
-      "score": "263/10",
+      "score": "77/6 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Karnataka",
-    "currentBatting": "Karnataka",
-    "situation": "Live in progress: Karnataka vs Uttar Pradesh",
+    "battingFirst": "Burgher Recreation Club",
+    "currentBatting": "Badureliya Sports Club",
+    "situation": "Live in progress: Burgher Recreation Club vs Badureliya Sports Club",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Karnataka vs Uttar Pradesh underway",
+    "toss": "Burgher Recreation Club vs Badureliya Sports Club underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -287,35 +287,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Karnataka 268/6 * v Uttar Pradesh 263/10 "
+        "desc": "Match update: Burgher Recreation Club 142/10  v Badureliya Sports Club 77/6 *"
       }
     ],
     "playingXI": {
       "home": [
-        "Karnataka Squad Player 1",
-        "Karnataka Squad Player 2",
-        "Karnataka Squad Player 3",
-        "Karnataka Squad Player 4",
-        "Karnataka Squad Player 5",
-        "Karnataka Squad Player 6",
-        "Karnataka Squad Player 7",
-        "Karnataka Squad Player 8",
-        "Karnataka Squad Player 9",
-        "Karnataka Squad Player 10",
-        "Karnataka Squad Player 11"
+        "Burgher Recreation Club Squad Player 1",
+        "Burgher Recreation Club Squad Player 2",
+        "Burgher Recreation Club Squad Player 3",
+        "Burgher Recreation Club Squad Player 4",
+        "Burgher Recreation Club Squad Player 5",
+        "Burgher Recreation Club Squad Player 6",
+        "Burgher Recreation Club Squad Player 7",
+        "Burgher Recreation Club Squad Player 8",
+        "Burgher Recreation Club Squad Player 9",
+        "Burgher Recreation Club Squad Player 10",
+        "Burgher Recreation Club Squad Player 11"
       ],
       "away": [
-        "Uttar Pradesh Squad Player 1",
-        "Uttar Pradesh Squad Player 2",
-        "Uttar Pradesh Squad Player 3",
-        "Uttar Pradesh Squad Player 4",
-        "Uttar Pradesh Squad Player 5",
-        "Uttar Pradesh Squad Player 6",
-        "Uttar Pradesh Squad Player 7",
-        "Uttar Pradesh Squad Player 8",
-        "Uttar Pradesh Squad Player 9",
-        "Uttar Pradesh Squad Player 10",
-        "Uttar Pradesh Squad Player 11"
+        "Badureliya Sports Club Squad Player 1",
+        "Badureliya Sports Club Squad Player 2",
+        "Badureliya Sports Club Squad Player 3",
+        "Badureliya Sports Club Squad Player 4",
+        "Badureliya Sports Club Squad Player 5",
+        "Badureliya Sports Club Squad Player 6",
+        "Badureliya Sports Club Squad Player 7",
+        "Badureliya Sports Club Squad Player 8",
+        "Badureliya Sports Club Squad Player 9",
+        "Badureliya Sports Club Squad Player 10",
+        "Badureliya Sports Club Squad Player 11"
       ]
     }
   },
@@ -326,10 +326,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Keralam",
-      "short": "KER",
+      "name": "Colts Cricket Club",
+      "short": "COL",
       "flag": "🏏",
-      "score": "203/10",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -337,23 +337,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Odisha",
-      "short": "ODI",
+      "name": "Kurunegala Youth Cricket Club",
+      "short": "KUR",
       "flag": "🏏",
-      "score": "206/3 *",
+      "score": "286/9 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Keralam",
-    "currentBatting": "Odisha",
-    "situation": "Live in progress: Keralam vs Odisha",
+    "battingFirst": "Colts Cricket Club",
+    "currentBatting": "Kurunegala Youth Cricket Club",
+    "situation": "Live in progress: Colts Cricket Club vs Kurunegala Youth Cricket Club",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Keralam vs Odisha underway",
+    "toss": "Colts Cricket Club vs Kurunegala Youth Cricket Club underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -391,35 +391,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Keralam 203/10  v Odisha 206/3 *"
+        "desc": "Match update: Colts Cricket Club v Kurunegala Youth Cricket Club 286/9 *"
       }
     ],
     "playingXI": {
       "home": [
-        "Keralam Squad Player 1",
-        "Keralam Squad Player 2",
-        "Keralam Squad Player 3",
-        "Keralam Squad Player 4",
-        "Keralam Squad Player 5",
-        "Keralam Squad Player 6",
-        "Keralam Squad Player 7",
-        "Keralam Squad Player 8",
-        "Keralam Squad Player 9",
-        "Keralam Squad Player 10",
-        "Keralam Squad Player 11"
+        "Colts Cricket Club Squad Player 1",
+        "Colts Cricket Club Squad Player 2",
+        "Colts Cricket Club Squad Player 3",
+        "Colts Cricket Club Squad Player 4",
+        "Colts Cricket Club Squad Player 5",
+        "Colts Cricket Club Squad Player 6",
+        "Colts Cricket Club Squad Player 7",
+        "Colts Cricket Club Squad Player 8",
+        "Colts Cricket Club Squad Player 9",
+        "Colts Cricket Club Squad Player 10",
+        "Colts Cricket Club Squad Player 11"
       ],
       "away": [
-        "Odisha Squad Player 1",
-        "Odisha Squad Player 2",
-        "Odisha Squad Player 3",
-        "Odisha Squad Player 4",
-        "Odisha Squad Player 5",
-        "Odisha Squad Player 6",
-        "Odisha Squad Player 7",
-        "Odisha Squad Player 8",
-        "Odisha Squad Player 9",
-        "Odisha Squad Player 10",
-        "Odisha Squad Player 11"
+        "Kurunegala Youth Cricket Club Squad Player 1",
+        "Kurunegala Youth Cricket Club Squad Player 2",
+        "Kurunegala Youth Cricket Club Squad Player 3",
+        "Kurunegala Youth Cricket Club Squad Player 4",
+        "Kurunegala Youth Cricket Club Squad Player 5",
+        "Kurunegala Youth Cricket Club Squad Player 6",
+        "Kurunegala Youth Cricket Club Squad Player 7",
+        "Kurunegala Youth Cricket Club Squad Player 8",
+        "Kurunegala Youth Cricket Club Squad Player 9",
+        "Kurunegala Youth Cricket Club Squad Player 10",
+        "Kurunegala Youth Cricket Club Squad Player 11"
       ]
     }
   },
