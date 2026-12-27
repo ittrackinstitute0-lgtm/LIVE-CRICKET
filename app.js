@@ -17,7 +17,7 @@ const MATCHES_DATA = [
       "name": "Australia",
       "short": "AUS",
       "flag": "🇦🇺",
-      "score": "81/3 *",
+      "score": "228/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "New Zealand",
       "short": "NEW",
       "flag": "🇳🇿",
-      "score": "In Progress",
+      "score": "26 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -36,7 +36,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Australia",
-    "currentBatting": "Australia",
+    "currentBatting": "New Zealand",
     "situation": "Live in progress: Australia vs New Zealand",
     "crr": "4.25",
     "rrr": "5.10",
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Australia 81/3 * v New Zealand"
+        "desc": "Match update: Australia 228/10  v New Zealand 26 *"
       }
     ],
     "playingXI": {
@@ -222,10 +222,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Bengaluru Strikers",
-      "short": "BEN",
+      "name": "Central Districts",
+      "short": "CEN",
       "flag": "🏏",
-      "score": "66/10",
+      "score": "188/4 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -233,23 +233,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Srinagar Ke Veer",
-      "short": "SRI",
+      "name": "Wellington",
+      "short": "WEL",
       "flag": "🏏",
-      "score": "72/7 *",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Bengaluru Strikers",
-    "currentBatting": "Srinagar Ke Veer",
-    "situation": "Live in progress: Bengaluru Strikers vs Srinagar Ke Veer",
+    "battingFirst": "Central Districts",
+    "currentBatting": "Central Districts",
+    "situation": "Live in progress: Central Districts vs Wellington",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Bengaluru Strikers vs Srinagar Ke Veer underway",
+    "toss": "Central Districts vs Wellington underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -287,49 +287,49 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Bengaluru Strikers 66/10  v Srinagar Ke Veer 72/7 *"
+        "desc": "Match update: Central Districts 188/4 * v Wellington"
       }
     ],
     "playingXI": {
       "home": [
-        "Bengaluru Strikers Squad Player 1",
-        "Bengaluru Strikers Squad Player 2",
-        "Bengaluru Strikers Squad Player 3",
-        "Bengaluru Strikers Squad Player 4",
-        "Bengaluru Strikers Squad Player 5",
-        "Bengaluru Strikers Squad Player 6",
-        "Bengaluru Strikers Squad Player 7",
-        "Bengaluru Strikers Squad Player 8",
-        "Bengaluru Strikers Squad Player 9",
-        "Bengaluru Strikers Squad Player 10",
-        "Bengaluru Strikers Squad Player 11"
+        "Central Districts Squad Player 1",
+        "Central Districts Squad Player 2",
+        "Central Districts Squad Player 3",
+        "Central Districts Squad Player 4",
+        "Central Districts Squad Player 5",
+        "Central Districts Squad Player 6",
+        "Central Districts Squad Player 7",
+        "Central Districts Squad Player 8",
+        "Central Districts Squad Player 9",
+        "Central Districts Squad Player 10",
+        "Central Districts Squad Player 11"
       ],
       "away": [
-        "Srinagar Ke Veer Squad Player 1",
-        "Srinagar Ke Veer Squad Player 2",
-        "Srinagar Ke Veer Squad Player 3",
-        "Srinagar Ke Veer Squad Player 4",
-        "Srinagar Ke Veer Squad Player 5",
-        "Srinagar Ke Veer Squad Player 6",
-        "Srinagar Ke Veer Squad Player 7",
-        "Srinagar Ke Veer Squad Player 8",
-        "Srinagar Ke Veer Squad Player 9",
-        "Srinagar Ke Veer Squad Player 10",
-        "Srinagar Ke Veer Squad Player 11"
+        "Wellington Squad Player 1",
+        "Wellington Squad Player 2",
+        "Wellington Squad Player 3",
+        "Wellington Squad Player 4",
+        "Wellington Squad Player 5",
+        "Wellington Squad Player 6",
+        "Wellington Squad Player 7",
+        "Wellington Squad Player 8",
+        "Wellington Squad Player 9",
+        "Wellington Squad Player 10",
+        "Wellington Squad Player 11"
       ]
     }
   },
   {
     "id": "live_4",
     "tournament": "International Tour & Series 2026",
-    "format": "T20I",
+    "format": "ODI",
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "South Africa Women",
-      "short": "SOU",
-      "flag": "🇿🇦",
-      "score": "157/9",
+      "name": "Karnataka",
+      "short": "KAR",
+      "flag": "🏏",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -337,23 +337,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "India Women",
-      "short": "IND",
-      "flag": "🇮🇳",
-      "score": "159/5 *",
+      "name": "Uttar Pradesh",
+      "short": "UTT",
+      "flag": "🏏",
+      "score": "21 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "South Africa Women",
-    "currentBatting": "India Women",
-    "situation": "Live in progress: South Africa Women vs India Women",
+    "battingFirst": "Karnataka",
+    "currentBatting": "Uttar Pradesh",
+    "situation": "Live in progress: Karnataka vs Uttar Pradesh",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "South Africa Women vs India Women underway",
+    "toss": "Karnataka vs Uttar Pradesh underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -391,35 +391,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: South Africa Women 157/9  v India Women 159/5 *"
+        "desc": "Match update: Karnataka v Uttar Pradesh 21 *"
       }
     ],
     "playingXI": {
       "home": [
-        "South Africa Women Squad Player 1",
-        "South Africa Women Squad Player 2",
-        "South Africa Women Squad Player 3",
-        "South Africa Women Squad Player 4",
-        "South Africa Women Squad Player 5",
-        "South Africa Women Squad Player 6",
-        "South Africa Women Squad Player 7",
-        "South Africa Women Squad Player 8",
-        "South Africa Women Squad Player 9",
-        "South Africa Women Squad Player 10",
-        "South Africa Women Squad Player 11"
+        "Karnataka Squad Player 1",
+        "Karnataka Squad Player 2",
+        "Karnataka Squad Player 3",
+        "Karnataka Squad Player 4",
+        "Karnataka Squad Player 5",
+        "Karnataka Squad Player 6",
+        "Karnataka Squad Player 7",
+        "Karnataka Squad Player 8",
+        "Karnataka Squad Player 9",
+        "Karnataka Squad Player 10",
+        "Karnataka Squad Player 11"
       ],
       "away": [
-        "India Women Squad Player 1",
-        "India Women Squad Player 2",
-        "India Women Squad Player 3",
-        "India Women Squad Player 4",
-        "India Women Squad Player 5",
-        "India Women Squad Player 6",
-        "India Women Squad Player 7",
-        "India Women Squad Player 8",
-        "India Women Squad Player 9",
-        "India Women Squad Player 10",
-        "India Women Squad Player 11"
+        "Uttar Pradesh Squad Player 1",
+        "Uttar Pradesh Squad Player 2",
+        "Uttar Pradesh Squad Player 3",
+        "Uttar Pradesh Squad Player 4",
+        "Uttar Pradesh Squad Player 5",
+        "Uttar Pradesh Squad Player 6",
+        "Uttar Pradesh Squad Player 7",
+        "Uttar Pradesh Squad Player 8",
+        "Uttar Pradesh Squad Player 9",
+        "Uttar Pradesh Squad Player 10",
+        "Uttar Pradesh Squad Player 11"
       ]
     }
   },
