@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "New Zealand",
       "short": "NEW",
       "flag": "🇳🇿",
-      "score": "260/5 *",
+      "score": "346/7 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Australia 228/10  v New Zealand 260/5 *"
+        "desc": "Match update: Australia 228/10  v New Zealand 346/7 *"
       }
     ],
     "playingXI": {
@@ -121,7 +121,7 @@ const MATCHES_DATA = [
       "name": "South Africa",
       "short": "SOU",
       "flag": "🇿🇦",
-      "score": "83/2 &  247/10 *",
+      "score": "402/9 &  247/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: South Africa 83/2 &  247/10 * v England 267/10 "
+        "desc": "Match update: South Africa 402/9 &  247/10 * v England 267/10 "
       }
     ],
     "playingXI": {
@@ -218,14 +218,14 @@ const MATCHES_DATA = [
   {
     "id": "live_3",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "Test",
     "status": "live",
     "featured": false,
     "teamHome": {
       "name": "Burgher Recreation Club",
       "short": "BUR",
       "flag": "🏏",
-      "score": "142/10",
+      "score": "111/4 &  142/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -236,7 +236,7 @@ const MATCHES_DATA = [
       "name": "Badureliya Sports Club",
       "short": "BAD",
       "flag": "🏏",
-      "score": "77/6 *",
+      "score": "179/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -244,7 +244,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Burgher Recreation Club",
-    "currentBatting": "Badureliya Sports Club",
+    "currentBatting": "Burgher Recreation Club",
     "situation": "Live in progress: Burgher Recreation Club vs Badureliya Sports Club",
     "crr": "4.25",
     "rrr": "5.10",
@@ -287,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Burgher Recreation Club 142/10  v Badureliya Sports Club 77/6 *"
+        "desc": "Match update: Burgher Recreation Club 111/4 &  142/10 * v Badureliya Sports Club 179/10 "
       }
     ],
     "playingXI": {
@@ -329,7 +329,7 @@ const MATCHES_DATA = [
       "name": "Colts Cricket Club",
       "short": "COL",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "329/5 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -340,7 +340,7 @@ const MATCHES_DATA = [
       "name": "Kurunegala Youth Cricket Club",
       "short": "KUR",
       "flag": "🏏",
-      "score": "289/9 *",
+      "score": "292/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -348,7 +348,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Colts Cricket Club",
-    "currentBatting": "Kurunegala Youth Cricket Club",
+    "currentBatting": "Colts Cricket Club",
     "situation": "Live in progress: Colts Cricket Club vs Kurunegala Youth Cricket Club",
     "crr": "4.25",
     "rrr": "5.10",
@@ -391,7 +391,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Colts Cricket Club v Kurunegala Youth Cricket Club 289/9 *"
+        "desc": "Match update: Colts Cricket Club 329/5 * v Kurunegala Youth Cricket Club 292/10 "
       }
     ],
     "playingXI": {
