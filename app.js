@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "New Zealand",
       "short": "NEW",
       "flag": "🇳🇿",
-      "score": "109/3 *",
+      "score": "260/5 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Australia 228/10  v New Zealand 109/3 *"
+        "desc": "Match update: Australia 228/10  v New Zealand 260/5 *"
       }
     ],
     "playingXI": {
@@ -340,7 +340,7 @@ const MATCHES_DATA = [
       "name": "Kurunegala Youth Cricket Club",
       "short": "KUR",
       "flag": "🏏",
-      "score": "286/9 *",
+      "score": "289/9 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -391,7 +391,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Colts Cricket Club v Kurunegala Youth Cricket Club 286/9 *"
+        "desc": "Match update: Colts Cricket Club v Kurunegala Youth Cricket Club 289/9 *"
       }
     ],
     "playingXI": {
