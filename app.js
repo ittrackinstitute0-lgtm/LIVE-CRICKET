@@ -17,7 +17,7 @@ const MATCHES_DATA = [
       "name": "Australia",
       "short": "AUS",
       "flag": "🇦🇺",
-      "score": "228/10 &  80/1 *",
+      "score": "233/4 &  228/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Australia 228/10 &  80/1 * v New Zealand 374/10 "
+        "desc": "Match update: Australia 233/4 &  228/10 * v New Zealand 374/10 "
       }
     ],
     "playingXI": {
@@ -121,7 +121,7 @@ const MATCHES_DATA = [
       "name": "South Africa",
       "short": "SOU",
       "flag": "🇿🇦",
-      "score": "247/10 &  405/9 *",
+      "score": "247/10 &  428/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -132,7 +132,7 @@ const MATCHES_DATA = [
       "name": "England",
       "short": "ENG",
       "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "score": "267/10",
+      "score": "267/10 &  217/10 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -140,7 +140,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "South Africa",
-    "currentBatting": "South Africa",
+    "currentBatting": "England",
     "situation": "Live in progress: South Africa vs England",
     "crr": "4.25",
     "rrr": "5.10",
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: South Africa 247/10 &  405/9 * v England 267/10 "
+        "desc": "Match update: South Africa 247/10 &  428/10  v England 267/10 &  217/10 *"
       }
     ],
     "playingXI": {
@@ -225,7 +225,7 @@ const MATCHES_DATA = [
       "name": "Burgher Recreation Club",
       "short": "BUR",
       "flag": "🏏",
-      "score": "142/10 &  111/4 *",
+      "score": "369/7 &  142/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -236,7 +236,7 @@ const MATCHES_DATA = [
       "name": "Badureliya Sports Club",
       "short": "BAD",
       "flag": "🏏",
-      "score": "179/10",
+      "score": "49 &  179/10 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -244,7 +244,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Burgher Recreation Club",
-    "currentBatting": "Burgher Recreation Club",
+    "currentBatting": "Badureliya Sports Club",
     "situation": "Live in progress: Burgher Recreation Club vs Badureliya Sports Club",
     "crr": "4.25",
     "rrr": "5.10",
@@ -287,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Burgher Recreation Club 142/10 &  111/4 * v Badureliya Sports Club 179/10 "
+        "desc": "Match update: Burgher Recreation Club 369/7 &  142/10  v Badureliya Sports Club 49 &  179/10 *"
       }
     ],
     "playingXI": {
@@ -322,14 +322,14 @@ const MATCHES_DATA = [
   {
     "id": "live_4",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "Test",
     "status": "live",
     "featured": false,
     "teamHome": {
       "name": "Colts Cricket Club",
       "short": "COL",
       "flag": "🏏",
-      "score": "329/5 *",
+      "score": "470/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -340,7 +340,7 @@ const MATCHES_DATA = [
       "name": "Kurunegala Youth Cricket Club",
       "short": "KUR",
       "flag": "🏏",
-      "score": "292/10",
+      "score": "187/6 &  292/10 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -348,7 +348,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Colts Cricket Club",
-    "currentBatting": "Colts Cricket Club",
+    "currentBatting": "Kurunegala Youth Cricket Club",
     "situation": "Live in progress: Colts Cricket Club vs Kurunegala Youth Cricket Club",
     "crr": "4.25",
     "rrr": "5.10",
@@ -391,7 +391,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Colts Cricket Club 329/5 * v Kurunegala Youth Cricket Club 292/10 "
+        "desc": "Match update: Colts Cricket Club 470/10  v Kurunegala Youth Cricket Club 187/6 &  292/10 *"
       }
     ],
     "playingXI": {
