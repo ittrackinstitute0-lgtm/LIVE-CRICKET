@@ -10,14 +10,14 @@ const MATCHES_DATA = [
   {
     "id": "live_1",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "Test",
     "status": "live",
     "featured": true,
     "teamHome": {
       "name": "Australia",
       "short": "AUS",
       "flag": "🇦🇺",
-      "score": "228/10",
+      "score": "228/10 &  80/1 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "New Zealand",
       "short": "NEW",
       "flag": "🇳🇿",
-      "score": "346/7 *",
+      "score": "374/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -36,7 +36,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Australia",
-    "currentBatting": "New Zealand",
+    "currentBatting": "Australia",
     "situation": "Live in progress: Australia vs New Zealand",
     "crr": "4.25",
     "rrr": "5.10",
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Australia 228/10  v New Zealand 346/7 *"
+        "desc": "Match update: Australia 228/10 &  80/1 * v New Zealand 374/10 "
       }
     ],
     "playingXI": {
@@ -121,7 +121,7 @@ const MATCHES_DATA = [
       "name": "South Africa",
       "short": "SOU",
       "flag": "🇿🇦",
-      "score": "402/9 &  247/10 *",
+      "score": "247/10 &  405/9 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: South Africa 402/9 &  247/10 * v England 267/10 "
+        "desc": "Match update: South Africa 247/10 &  405/9 * v England 267/10 "
       }
     ],
     "playingXI": {
@@ -225,7 +225,7 @@ const MATCHES_DATA = [
       "name": "Burgher Recreation Club",
       "short": "BUR",
       "flag": "🏏",
-      "score": "111/4 &  142/10 *",
+      "score": "142/10 &  111/4 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -287,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Burgher Recreation Club 111/4 &  142/10 * v Badureliya Sports Club 179/10 "
+        "desc": "Match update: Burgher Recreation Club 142/10 &  111/4 * v Badureliya Sports Club 179/10 "
       }
     ],
     "playingXI": {
