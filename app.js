@@ -17,7 +17,7 @@ const MATCHES_DATA = [
       "name": "Australia",
       "short": "AUS",
       "flag": "🇦🇺",
-      "score": "233/4 &  228/10 *",
+      "score": "228/10 &  233/4 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Australia 233/4 &  228/10 * v New Zealand 374/10 "
+        "desc": "Match update: Australia 228/10 &  233/4 * v New Zealand 374/10 "
       }
     ],
     "playingXI": {
@@ -118,114 +118,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "South Africa",
-      "short": "SOU",
-      "flag": "🇿🇦",
-      "score": "247/10 &  428/10",
-      "overs": "Live",
-      "runs": 150,
-      "wickets": 4,
-      "currentOver": 32,
-      "currentBall": 4
-    },
-    "teamAway": {
-      "name": "England",
-      "short": "ENG",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "score": "267/10 &  217/10 *",
-      "overs": "Live",
-      "runs": 140,
-      "wickets": 3,
-      "currentOver": 28,
-      "currentBall": 2
-    },
-    "battingFirst": "South Africa",
-    "currentBatting": "England",
-    "situation": "Live in progress: South Africa vs England",
-    "crr": "4.25",
-    "rrr": "5.10",
-    "venue": "Official International Stadium",
-    "toss": "South Africa vs England underway",
-    "pitch": "International standard pitch with competitive bounce",
-    "weather": "25°C Good conditions",
-    "batter1": {
-      "name": "Key Batter",
-      "runs": 45,
-      "balls": 38,
-      "fours": 5,
-      "sixes": 1,
-      "sr": "118.4"
-    },
-    "batter2": {
-      "name": "Support Batter",
-      "runs": 22,
-      "balls": 19,
-      "fours": 2,
-      "sixes": 0,
-      "sr": "115.7"
-    },
-    "bowler": {
-      "name": "Lead Bowler",
-      "overs": "6.4",
-      "maidens": 1,
-      "runs": 28,
-      "wickets": 2,
-      "econ": "4.20"
-    },
-    "recentBalls": [
-      "1",
-      "4",
-      "0",
-      "1",
-      "W",
-      "2"
-    ],
-    "commentary": [
-      {
-        "over": "Live",
-        "desc": "Match update: South Africa 247/10 &  428/10  v England 267/10 &  217/10 *"
-      }
-    ],
-    "playingXI": {
-      "home": [
-        "South Africa Squad Player 1",
-        "South Africa Squad Player 2",
-        "South Africa Squad Player 3",
-        "South Africa Squad Player 4",
-        "South Africa Squad Player 5",
-        "South Africa Squad Player 6",
-        "South Africa Squad Player 7",
-        "South Africa Squad Player 8",
-        "South Africa Squad Player 9",
-        "South Africa Squad Player 10",
-        "South Africa Squad Player 11"
-      ],
-      "away": [
-        "England Squad Player 1",
-        "England Squad Player 2",
-        "England Squad Player 3",
-        "England Squad Player 4",
-        "England Squad Player 5",
-        "England Squad Player 6",
-        "England Squad Player 7",
-        "England Squad Player 8",
-        "England Squad Player 9",
-        "England Squad Player 10",
-        "England Squad Player 11"
-      ]
-    }
-  },
-  {
-    "id": "live_3",
-    "tournament": "International Tour & Series 2026",
-    "format": "Test",
-    "status": "live",
-    "featured": false,
-    "teamHome": {
       "name": "Burgher Recreation Club",
       "short": "BUR",
       "flag": "🏏",
-      "score": "369/7 &  142/10",
+      "score": "142/10 &  369/7",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -287,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Burgher Recreation Club 369/7 &  142/10  v Badureliya Sports Club 49 &  179/10 *"
+        "desc": "Match update: Burgher Recreation Club 142/10 &  369/7  v Badureliya Sports Club 49 &  179/10 *"
       }
     ],
     "playingXI": {
@@ -320,7 +216,7 @@ const MATCHES_DATA = [
     }
   },
   {
-    "id": "live_4",
+    "id": "live_3",
     "tournament": "International Tour & Series 2026",
     "format": "Test",
     "status": "live",
@@ -420,6 +316,110 @@ const MATCHES_DATA = [
         "Kurunegala Youth Cricket Club Squad Player 9",
         "Kurunegala Youth Cricket Club Squad Player 10",
         "Kurunegala Youth Cricket Club Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_4",
+    "tournament": "International Tour & Series 2026",
+    "format": "Test",
+    "status": "live",
+    "featured": false,
+    "teamHome": {
+      "name": "Police Sports Club",
+      "short": "POL",
+      "flag": "🏏",
+      "score": "47/3 &  176/10 *",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Nugegoda Sports Welfare Club",
+      "short": "NUG",
+      "flag": "🏏",
+      "score": "193/6 &  428/10",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "Police Sports Club",
+    "currentBatting": "Police Sports Club",
+    "situation": "Live in progress: Police Sports Club vs Nugegoda Sports Welfare Club",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "Police Sports Club vs Nugegoda Sports Welfare Club underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: Police Sports Club 47/3 &  176/10 * v Nugegoda Sports Welfare Club 193/6 &  428/10 "
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "Police Sports Club Squad Player 1",
+        "Police Sports Club Squad Player 2",
+        "Police Sports Club Squad Player 3",
+        "Police Sports Club Squad Player 4",
+        "Police Sports Club Squad Player 5",
+        "Police Sports Club Squad Player 6",
+        "Police Sports Club Squad Player 7",
+        "Police Sports Club Squad Player 8",
+        "Police Sports Club Squad Player 9",
+        "Police Sports Club Squad Player 10",
+        "Police Sports Club Squad Player 11"
+      ],
+      "away": [
+        "Nugegoda Sports Welfare Club Squad Player 1",
+        "Nugegoda Sports Welfare Club Squad Player 2",
+        "Nugegoda Sports Welfare Club Squad Player 3",
+        "Nugegoda Sports Welfare Club Squad Player 4",
+        "Nugegoda Sports Welfare Club Squad Player 5",
+        "Nugegoda Sports Welfare Club Squad Player 6",
+        "Nugegoda Sports Welfare Club Squad Player 7",
+        "Nugegoda Sports Welfare Club Squad Player 8",
+        "Nugegoda Sports Welfare Club Squad Player 9",
+        "Nugegoda Sports Welfare Club Squad Player 10",
+        "Nugegoda Sports Welfare Club Squad Player 11"
       ]
     }
   },
