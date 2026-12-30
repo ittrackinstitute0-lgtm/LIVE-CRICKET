@@ -14,114 +14,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": true,
     "teamHome": {
-      "name": "Australia",
-      "short": "AUS",
-      "flag": "🇦🇺",
-      "score": "346/10 &  228/10",
-      "overs": "Live",
-      "runs": 150,
-      "wickets": 4,
-      "currentOver": 32,
-      "currentBall": 4
-    },
-    "teamAway": {
-      "name": "New Zealand",
-      "short": "NEW",
-      "flag": "🇳🇿",
-      "score": "27/1 &  374/10 *",
-      "overs": "Live",
-      "runs": 140,
-      "wickets": 3,
-      "currentOver": 28,
-      "currentBall": 2
-    },
-    "battingFirst": "Australia",
-    "currentBatting": "New Zealand",
-    "situation": "Live in progress: Australia vs New Zealand",
-    "crr": "4.25",
-    "rrr": "5.10",
-    "venue": "Official International Stadium",
-    "toss": "Australia vs New Zealand underway",
-    "pitch": "International standard pitch with competitive bounce",
-    "weather": "25°C Good conditions",
-    "batter1": {
-      "name": "Key Batter",
-      "runs": 45,
-      "balls": 38,
-      "fours": 5,
-      "sixes": 1,
-      "sr": "118.4"
-    },
-    "batter2": {
-      "name": "Support Batter",
-      "runs": 22,
-      "balls": 19,
-      "fours": 2,
-      "sixes": 0,
-      "sr": "115.7"
-    },
-    "bowler": {
-      "name": "Lead Bowler",
-      "overs": "6.4",
-      "maidens": 1,
-      "runs": 28,
-      "wickets": 2,
-      "econ": "4.20"
-    },
-    "recentBalls": [
-      "1",
-      "4",
-      "0",
-      "1",
-      "W",
-      "2"
-    ],
-    "commentary": [
-      {
-        "over": "Live",
-        "desc": "Match update: Australia 346/10 &  228/10  v New Zealand 27/1 &  374/10 *"
-      }
-    ],
-    "playingXI": {
-      "home": [
-        "Australia Squad Player 1",
-        "Australia Squad Player 2",
-        "Australia Squad Player 3",
-        "Australia Squad Player 4",
-        "Australia Squad Player 5",
-        "Australia Squad Player 6",
-        "Australia Squad Player 7",
-        "Australia Squad Player 8",
-        "Australia Squad Player 9",
-        "Australia Squad Player 10",
-        "Australia Squad Player 11"
-      ],
-      "away": [
-        "New Zealand Squad Player 1",
-        "New Zealand Squad Player 2",
-        "New Zealand Squad Player 3",
-        "New Zealand Squad Player 4",
-        "New Zealand Squad Player 5",
-        "New Zealand Squad Player 6",
-        "New Zealand Squad Player 7",
-        "New Zealand Squad Player 8",
-        "New Zealand Squad Player 9",
-        "New Zealand Squad Player 10",
-        "New Zealand Squad Player 11"
-      ]
-    }
-  },
-  {
-    "id": "live_2",
-    "tournament": "International Tour & Series 2026",
-    "format": "Test",
-    "status": "live",
-    "featured": false,
-    "teamHome": {
       "name": "Burgher Recreation Club",
       "short": "BUR",
       "flag": "🏏",
-      "score": "369/7 &  142/10",
+      "score": "142/10 &  369/7",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -132,7 +28,7 @@ const MATCHES_DATA = [
       "name": "Badureliya Sports Club",
       "short": "BAD",
       "flag": "🏏",
-      "score": "67 &  179/10 *",
+      "score": "335/3 &  179/10 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -183,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Burgher Recreation Club 369/7 &  142/10  v Badureliya Sports Club 67 &  179/10 *"
+        "desc": "Match update: Burgher Recreation Club 142/10 &  369/7  v Badureliya Sports Club 335/3 &  179/10 *"
       }
     ],
     "playingXI": {
@@ -216,7 +112,7 @@ const MATCHES_DATA = [
     }
   },
   {
-    "id": "live_3",
+    "id": "live_2",
     "tournament": "International Tour & Series 2026",
     "format": "Test",
     "status": "live",
@@ -225,7 +121,7 @@ const MATCHES_DATA = [
       "name": "Colts Cricket Club",
       "short": "COL",
       "flag": "🏏",
-      "score": "470/10",
+      "score": "470/10 &  116/1 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -236,7 +132,7 @@ const MATCHES_DATA = [
       "name": "Kurunegala Youth Cricket Club",
       "short": "KUR",
       "flag": "🏏",
-      "score": "292/10 &  195/6 *",
+      "score": "292/10 &  293/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -244,7 +140,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Colts Cricket Club",
-    "currentBatting": "Kurunegala Youth Cricket Club",
+    "currentBatting": "Colts Cricket Club",
     "situation": "Live in progress: Colts Cricket Club vs Kurunegala Youth Cricket Club",
     "crr": "4.25",
     "rrr": "5.10",
@@ -287,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Colts Cricket Club 470/10  v Kurunegala Youth Cricket Club 292/10 &  195/6 *"
+        "desc": "Match update: Colts Cricket Club 470/10 &  116/1 * v Kurunegala Youth Cricket Club 292/10 &  293/10 "
       }
     ],
     "playingXI": {
@@ -320,7 +216,7 @@ const MATCHES_DATA = [
     }
   },
   {
-    "id": "live_4",
+    "id": "live_3",
     "tournament": "International Tour & Series 2026",
     "format": "Test",
     "status": "live",
@@ -329,7 +225,7 @@ const MATCHES_DATA = [
       "name": "Police Sports Club",
       "short": "POL",
       "flag": "🏏",
-      "score": "176/10 &  58/3 *",
+      "score": "176/10 &  227/10 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -391,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Police Sports Club 176/10 &  58/3 * v Nugegoda Sports Welfare Club 428/10 &  193/6 "
+        "desc": "Match update: Police Sports Club 176/10 &  227/10 * v Nugegoda Sports Welfare Club 428/10 &  193/6 "
       }
     ],
     "playingXI": {
@@ -420,6 +316,110 @@ const MATCHES_DATA = [
         "Nugegoda Sports Welfare Club Squad Player 9",
         "Nugegoda Sports Welfare Club Squad Player 10",
         "Nugegoda Sports Welfare Club Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_4",
+    "tournament": "International Tour & Series 2026",
+    "format": "Test",
+    "status": "live",
+    "featured": false,
+    "teamHome": {
+      "name": "Colombo Cricket Club",
+      "short": "COL",
+      "flag": "🏏",
+      "score": "609/5",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Sinhalese Sports Club",
+      "short": "SIN",
+      "flag": "🏏",
+      "score": "280/10 &  292/5 *",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "Colombo Cricket Club",
+    "currentBatting": "Sinhalese Sports Club",
+    "situation": "Live in progress: Colombo Cricket Club vs Sinhalese Sports Club",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "Colombo Cricket Club vs Sinhalese Sports Club underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: Colombo Cricket Club 609/5  v Sinhalese Sports Club 280/10 &  292/5 *"
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "Colombo Cricket Club Squad Player 1",
+        "Colombo Cricket Club Squad Player 2",
+        "Colombo Cricket Club Squad Player 3",
+        "Colombo Cricket Club Squad Player 4",
+        "Colombo Cricket Club Squad Player 5",
+        "Colombo Cricket Club Squad Player 6",
+        "Colombo Cricket Club Squad Player 7",
+        "Colombo Cricket Club Squad Player 8",
+        "Colombo Cricket Club Squad Player 9",
+        "Colombo Cricket Club Squad Player 10",
+        "Colombo Cricket Club Squad Player 11"
+      ],
+      "away": [
+        "Sinhalese Sports Club Squad Player 1",
+        "Sinhalese Sports Club Squad Player 2",
+        "Sinhalese Sports Club Squad Player 3",
+        "Sinhalese Sports Club Squad Player 4",
+        "Sinhalese Sports Club Squad Player 5",
+        "Sinhalese Sports Club Squad Player 6",
+        "Sinhalese Sports Club Squad Player 7",
+        "Sinhalese Sports Club Squad Player 8",
+        "Sinhalese Sports Club Squad Player 9",
+        "Sinhalese Sports Club Squad Player 10",
+        "Sinhalese Sports Club Squad Player 11"
       ]
     }
   },
