@@ -17,7 +17,7 @@ const MATCHES_DATA = [
       "name": "Australia",
       "short": "AUS",
       "flag": "🇦🇺",
-      "score": "228/10 &  233/4 *",
+      "score": "346/10 &  228/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "New Zealand",
       "short": "NEW",
       "flag": "🇳🇿",
-      "score": "374/10",
+      "score": "27/1 &  374/10 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -36,7 +36,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Australia",
-    "currentBatting": "Australia",
+    "currentBatting": "New Zealand",
     "situation": "Live in progress: Australia vs New Zealand",
     "crr": "4.25",
     "rrr": "5.10",
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Australia 228/10 &  233/4 * v New Zealand 374/10 "
+        "desc": "Match update: Australia 346/10 &  228/10  v New Zealand 27/1 &  374/10 *"
       }
     ],
     "playingXI": {
@@ -121,7 +121,7 @@ const MATCHES_DATA = [
       "name": "Burgher Recreation Club",
       "short": "BUR",
       "flag": "🏏",
-      "score": "142/10 &  369/7",
+      "score": "369/7 &  142/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -132,7 +132,7 @@ const MATCHES_DATA = [
       "name": "Badureliya Sports Club",
       "short": "BAD",
       "flag": "🏏",
-      "score": "49 &  179/10 *",
+      "score": "67 &  179/10 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Burgher Recreation Club 142/10 &  369/7  v Badureliya Sports Club 49 &  179/10 *"
+        "desc": "Match update: Burgher Recreation Club 369/7 &  142/10  v Badureliya Sports Club 67 &  179/10 *"
       }
     ],
     "playingXI": {
@@ -236,7 +236,7 @@ const MATCHES_DATA = [
       "name": "Kurunegala Youth Cricket Club",
       "short": "KUR",
       "flag": "🏏",
-      "score": "187/6 &  292/10 *",
+      "score": "292/10 &  195/6 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -287,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Colts Cricket Club 470/10  v Kurunegala Youth Cricket Club 187/6 &  292/10 *"
+        "desc": "Match update: Colts Cricket Club 470/10  v Kurunegala Youth Cricket Club 292/10 &  195/6 *"
       }
     ],
     "playingXI": {
@@ -329,7 +329,7 @@ const MATCHES_DATA = [
       "name": "Police Sports Club",
       "short": "POL",
       "flag": "🏏",
-      "score": "47/3 &  176/10 *",
+      "score": "176/10 &  58/3 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -340,7 +340,7 @@ const MATCHES_DATA = [
       "name": "Nugegoda Sports Welfare Club",
       "short": "NUG",
       "flag": "🏏",
-      "score": "193/6 &  428/10",
+      "score": "428/10 &  193/6",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -391,7 +391,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Police Sports Club 47/3 &  176/10 * v Nugegoda Sports Welfare Club 193/6 &  428/10 "
+        "desc": "Match update: Police Sports Club 176/10 &  58/3 * v Nugegoda Sports Welfare Club 428/10 &  193/6 "
       }
     ],
     "playingXI": {
