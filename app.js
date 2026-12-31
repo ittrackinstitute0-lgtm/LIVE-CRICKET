@@ -17,7 +17,7 @@ const MATCHES_DATA = [
       "name": "Adelaide Strikers",
       "short": "ADE",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "167/5",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "Melbourne Stars",
       "short": "MEL",
       "flag": "🇦🇺",
-      "score": "In Progress",
+      "score": "103/10 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Adelaide Strikers v Melbourne Stars"
+        "desc": "Match update: Adelaide Strikers 167/5  v Melbourne Stars 103/10 *"
       }
     ],
     "playingXI": {
@@ -108,6 +108,110 @@ const MATCHES_DATA = [
         "Melbourne Stars Squad Player 9",
         "Melbourne Stars Squad Player 10",
         "Melbourne Stars Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_2",
+    "tournament": "International Tour & Series 2026",
+    "format": "ODI",
+    "status": "live",
+    "featured": false,
+    "teamHome": {
+      "name": "Melbourne Renegades",
+      "short": "MEL",
+      "flag": "🏏",
+      "score": "In Progress",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Sydney Sixers",
+      "short": "SYD",
+      "flag": "🇦🇺",
+      "score": "In Progress",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "Melbourne Renegades",
+    "currentBatting": "Sydney Sixers",
+    "situation": "Live in progress: Melbourne Renegades vs Sydney Sixers",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "Melbourne Renegades vs Sydney Sixers underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: Melbourne Renegades v Sydney Sixers"
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "Melbourne Renegades Squad Player 1",
+        "Melbourne Renegades Squad Player 2",
+        "Melbourne Renegades Squad Player 3",
+        "Melbourne Renegades Squad Player 4",
+        "Melbourne Renegades Squad Player 5",
+        "Melbourne Renegades Squad Player 6",
+        "Melbourne Renegades Squad Player 7",
+        "Melbourne Renegades Squad Player 8",
+        "Melbourne Renegades Squad Player 9",
+        "Melbourne Renegades Squad Player 10",
+        "Melbourne Renegades Squad Player 11"
+      ],
+      "away": [
+        "Sydney Sixers Squad Player 1",
+        "Sydney Sixers Squad Player 2",
+        "Sydney Sixers Squad Player 3",
+        "Sydney Sixers Squad Player 4",
+        "Sydney Sixers Squad Player 5",
+        "Sydney Sixers Squad Player 6",
+        "Sydney Sixers Squad Player 7",
+        "Sydney Sixers Squad Player 8",
+        "Sydney Sixers Squad Player 9",
+        "Sydney Sixers Squad Player 10",
+        "Sydney Sixers Squad Player 11"
       ]
     }
   },
