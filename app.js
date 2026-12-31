@@ -14,10 +14,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": true,
     "teamHome": {
-      "name": "Adelaide Strikers",
-      "short": "ADE",
+      "name": "Madhesh Province",
+      "short": "MAD",
       "flag": "🏏",
-      "score": "167/5",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -25,23 +25,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Melbourne Stars",
-      "short": "MEL",
-      "flag": "🇦🇺",
-      "score": "103/10 *",
+      "name": "Nepal Police Club",
+      "short": "NEP",
+      "flag": "🏏",
+      "score": "In Progress",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Adelaide Strikers",
-    "currentBatting": "Melbourne Stars",
-    "situation": "Live in progress: Adelaide Strikers vs Melbourne Stars",
+    "battingFirst": "Madhesh Province",
+    "currentBatting": "Nepal Police Club",
+    "situation": "Live in progress: Madhesh Province vs Nepal Police Club",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Adelaide Strikers vs Melbourne Stars underway",
+    "toss": "Madhesh Province vs Nepal Police Club underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -79,35 +79,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Adelaide Strikers 167/5  v Melbourne Stars 103/10 *"
+        "desc": "Match update: Madhesh Province v Nepal Police Club"
       }
     ],
     "playingXI": {
       "home": [
-        "Adelaide Strikers Squad Player 1",
-        "Adelaide Strikers Squad Player 2",
-        "Adelaide Strikers Squad Player 3",
-        "Adelaide Strikers Squad Player 4",
-        "Adelaide Strikers Squad Player 5",
-        "Adelaide Strikers Squad Player 6",
-        "Adelaide Strikers Squad Player 7",
-        "Adelaide Strikers Squad Player 8",
-        "Adelaide Strikers Squad Player 9",
-        "Adelaide Strikers Squad Player 10",
-        "Adelaide Strikers Squad Player 11"
+        "Madhesh Province Squad Player 1",
+        "Madhesh Province Squad Player 2",
+        "Madhesh Province Squad Player 3",
+        "Madhesh Province Squad Player 4",
+        "Madhesh Province Squad Player 5",
+        "Madhesh Province Squad Player 6",
+        "Madhesh Province Squad Player 7",
+        "Madhesh Province Squad Player 8",
+        "Madhesh Province Squad Player 9",
+        "Madhesh Province Squad Player 10",
+        "Madhesh Province Squad Player 11"
       ],
       "away": [
-        "Melbourne Stars Squad Player 1",
-        "Melbourne Stars Squad Player 2",
-        "Melbourne Stars Squad Player 3",
-        "Melbourne Stars Squad Player 4",
-        "Melbourne Stars Squad Player 5",
-        "Melbourne Stars Squad Player 6",
-        "Melbourne Stars Squad Player 7",
-        "Melbourne Stars Squad Player 8",
-        "Melbourne Stars Squad Player 9",
-        "Melbourne Stars Squad Player 10",
-        "Melbourne Stars Squad Player 11"
+        "Nepal Police Club Squad Player 1",
+        "Nepal Police Club Squad Player 2",
+        "Nepal Police Club Squad Player 3",
+        "Nepal Police Club Squad Player 4",
+        "Nepal Police Club Squad Player 5",
+        "Nepal Police Club Squad Player 6",
+        "Nepal Police Club Squad Player 7",
+        "Nepal Police Club Squad Player 8",
+        "Nepal Police Club Squad Player 9",
+        "Nepal Police Club Squad Player 10",
+        "Nepal Police Club Squad Player 11"
       ]
     }
   },
@@ -116,6 +116,110 @@ const MATCHES_DATA = [
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
     "status": "live",
+    "featured": false,
+    "teamHome": {
+      "name": "Lumbini Province",
+      "short": "LUM",
+      "flag": "🏏",
+      "score": "In Progress",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Nepal APF Club",
+      "short": "NEP",
+      "flag": "🏏",
+      "score": "In Progress",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "Lumbini Province",
+    "currentBatting": "Nepal APF Club",
+    "situation": "Live in progress: Lumbini Province vs Nepal APF Club",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "Lumbini Province vs Nepal APF Club underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: Lumbini Province v Nepal APF Club"
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "Lumbini Province Squad Player 1",
+        "Lumbini Province Squad Player 2",
+        "Lumbini Province Squad Player 3",
+        "Lumbini Province Squad Player 4",
+        "Lumbini Province Squad Player 5",
+        "Lumbini Province Squad Player 6",
+        "Lumbini Province Squad Player 7",
+        "Lumbini Province Squad Player 8",
+        "Lumbini Province Squad Player 9",
+        "Lumbini Province Squad Player 10",
+        "Lumbini Province Squad Player 11"
+      ],
+      "away": [
+        "Nepal APF Club Squad Player 1",
+        "Nepal APF Club Squad Player 2",
+        "Nepal APF Club Squad Player 3",
+        "Nepal APF Club Squad Player 4",
+        "Nepal APF Club Squad Player 5",
+        "Nepal APF Club Squad Player 6",
+        "Nepal APF Club Squad Player 7",
+        "Nepal APF Club Squad Player 8",
+        "Nepal APF Club Squad Player 9",
+        "Nepal APF Club Squad Player 10",
+        "Nepal APF Club Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_3",
+    "tournament": "International Tour & Series 2026",
+    "format": "ODI",
+    "status": "upcoming",
     "featured": false,
     "teamHome": {
       "name": "Melbourne Renegades",
@@ -212,6 +316,110 @@ const MATCHES_DATA = [
         "Sydney Sixers Squad Player 9",
         "Sydney Sixers Squad Player 10",
         "Sydney Sixers Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_4",
+    "tournament": "International Tour & Series 2026",
+    "format": "ODI",
+    "status": "upcoming",
+    "featured": false,
+    "teamHome": {
+      "name": "Brisbane Heat",
+      "short": "BRI",
+      "flag": "🏏",
+      "score": "In Progress",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Hobart Hurricanes",
+      "short": "HOB",
+      "flag": "🏏",
+      "score": "In Progress",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "Brisbane Heat",
+    "currentBatting": "Hobart Hurricanes",
+    "situation": "Live in progress: Brisbane Heat vs Hobart Hurricanes",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "Brisbane Heat vs Hobart Hurricanes underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: Brisbane Heat v Hobart Hurricanes"
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "Brisbane Heat Squad Player 1",
+        "Brisbane Heat Squad Player 2",
+        "Brisbane Heat Squad Player 3",
+        "Brisbane Heat Squad Player 4",
+        "Brisbane Heat Squad Player 5",
+        "Brisbane Heat Squad Player 6",
+        "Brisbane Heat Squad Player 7",
+        "Brisbane Heat Squad Player 8",
+        "Brisbane Heat Squad Player 9",
+        "Brisbane Heat Squad Player 10",
+        "Brisbane Heat Squad Player 11"
+      ],
+      "away": [
+        "Hobart Hurricanes Squad Player 1",
+        "Hobart Hurricanes Squad Player 2",
+        "Hobart Hurricanes Squad Player 3",
+        "Hobart Hurricanes Squad Player 4",
+        "Hobart Hurricanes Squad Player 5",
+        "Hobart Hurricanes Squad Player 6",
+        "Hobart Hurricanes Squad Player 7",
+        "Hobart Hurricanes Squad Player 8",
+        "Hobart Hurricanes Squad Player 9",
+        "Hobart Hurricanes Squad Player 10",
+        "Hobart Hurricanes Squad Player 11"
       ]
     }
   },
