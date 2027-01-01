@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "Nepal Police Club",
       "short": "NEP",
       "flag": "🏏",
-      "score": "32 *",
+      "score": "233/3 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Madhesh Province v Nepal Police Club 32 *"
+        "desc": "Match update: Madhesh Province v Nepal Police Club 233/3 *"
       }
     ],
     "playingXI": {
@@ -121,7 +121,7 @@ const MATCHES_DATA = [
       "name": "Lumbini Province",
       "short": "LUM",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "83/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -132,7 +132,7 @@ const MATCHES_DATA = [
       "name": "Nepal APF Club",
       "short": "NEP",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "42/1 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Lumbini Province v Nepal APF Club"
+        "desc": "Match update: Lumbini Province 83/10  v Nepal APF Club 42/1 *"
       }
     ],
     "playingXI": {
@@ -222,114 +222,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Melbourne Renegades",
-      "short": "MEL",
-      "flag": "🏏",
-      "score": "In Progress",
-      "overs": "Live",
-      "runs": 150,
-      "wickets": 4,
-      "currentOver": 32,
-      "currentBall": 4
-    },
-    "teamAway": {
-      "name": "Sydney Sixers",
-      "short": "SYD",
-      "flag": "🇦🇺",
-      "score": "16/1 *",
-      "overs": "Live",
-      "runs": 140,
-      "wickets": 3,
-      "currentOver": 28,
-      "currentBall": 2
-    },
-    "battingFirst": "Melbourne Renegades",
-    "currentBatting": "Sydney Sixers",
-    "situation": "Live in progress: Melbourne Renegades vs Sydney Sixers",
-    "crr": "4.25",
-    "rrr": "5.10",
-    "venue": "Official International Stadium",
-    "toss": "Melbourne Renegades vs Sydney Sixers underway",
-    "pitch": "International standard pitch with competitive bounce",
-    "weather": "25°C Good conditions",
-    "batter1": {
-      "name": "Key Batter",
-      "runs": 45,
-      "balls": 38,
-      "fours": 5,
-      "sixes": 1,
-      "sr": "118.4"
-    },
-    "batter2": {
-      "name": "Support Batter",
-      "runs": 22,
-      "balls": 19,
-      "fours": 2,
-      "sixes": 0,
-      "sr": "115.7"
-    },
-    "bowler": {
-      "name": "Lead Bowler",
-      "overs": "6.4",
-      "maidens": 1,
-      "runs": 28,
-      "wickets": 2,
-      "econ": "4.20"
-    },
-    "recentBalls": [
-      "1",
-      "4",
-      "0",
-      "1",
-      "W",
-      "2"
-    ],
-    "commentary": [
-      {
-        "over": "Live",
-        "desc": "Match update: Melbourne Renegades v Sydney Sixers 16/1 *"
-      }
-    ],
-    "playingXI": {
-      "home": [
-        "Melbourne Renegades Squad Player 1",
-        "Melbourne Renegades Squad Player 2",
-        "Melbourne Renegades Squad Player 3",
-        "Melbourne Renegades Squad Player 4",
-        "Melbourne Renegades Squad Player 5",
-        "Melbourne Renegades Squad Player 6",
-        "Melbourne Renegades Squad Player 7",
-        "Melbourne Renegades Squad Player 8",
-        "Melbourne Renegades Squad Player 9",
-        "Melbourne Renegades Squad Player 10",
-        "Melbourne Renegades Squad Player 11"
-      ],
-      "away": [
-        "Sydney Sixers Squad Player 1",
-        "Sydney Sixers Squad Player 2",
-        "Sydney Sixers Squad Player 3",
-        "Sydney Sixers Squad Player 4",
-        "Sydney Sixers Squad Player 5",
-        "Sydney Sixers Squad Player 6",
-        "Sydney Sixers Squad Player 7",
-        "Sydney Sixers Squad Player 8",
-        "Sydney Sixers Squad Player 9",
-        "Sydney Sixers Squad Player 10",
-        "Sydney Sixers Squad Player 11"
-      ]
-    }
-  },
-  {
-    "id": "live_4",
-    "tournament": "International Tour & Series 2026",
-    "format": "ODI",
-    "status": "upcoming",
-    "featured": false,
-    "teamHome": {
       "name": "Brisbane Heat",
       "short": "BRI",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "159/2 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -340,7 +236,7 @@ const MATCHES_DATA = [
       "name": "Hobart Hurricanes",
       "short": "HOB",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "155/7",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -348,7 +244,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Brisbane Heat",
-    "currentBatting": "Hobart Hurricanes",
+    "currentBatting": "Brisbane Heat",
     "situation": "Live in progress: Brisbane Heat vs Hobart Hurricanes",
     "crr": "4.25",
     "rrr": "5.10",
@@ -391,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Brisbane Heat v Hobart Hurricanes"
+        "desc": "Match update: Brisbane Heat 159/2 * v Hobart Hurricanes 155/7 "
       }
     ],
     "playingXI": {
@@ -420,6 +316,110 @@ const MATCHES_DATA = [
         "Hobart Hurricanes Squad Player 9",
         "Hobart Hurricanes Squad Player 10",
         "Hobart Hurricanes Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_4",
+    "tournament": "International Tour & Series 2026",
+    "format": "ODI",
+    "status": "upcoming",
+    "featured": false,
+    "teamHome": {
+      "name": "Central Districts",
+      "short": "CEN",
+      "flag": "🏏",
+      "score": "In Progress",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Canterbury",
+      "short": "CAN",
+      "flag": "🏏",
+      "score": "In Progress",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "Central Districts",
+    "currentBatting": "Canterbury",
+    "situation": "Live in progress: Central Districts vs Canterbury",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "Central Districts vs Canterbury underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: Central Districts v Canterbury"
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "Central Districts Squad Player 1",
+        "Central Districts Squad Player 2",
+        "Central Districts Squad Player 3",
+        "Central Districts Squad Player 4",
+        "Central Districts Squad Player 5",
+        "Central Districts Squad Player 6",
+        "Central Districts Squad Player 7",
+        "Central Districts Squad Player 8",
+        "Central Districts Squad Player 9",
+        "Central Districts Squad Player 10",
+        "Central Districts Squad Player 11"
+      ],
+      "away": [
+        "Canterbury Squad Player 1",
+        "Canterbury Squad Player 2",
+        "Canterbury Squad Player 3",
+        "Canterbury Squad Player 4",
+        "Canterbury Squad Player 5",
+        "Canterbury Squad Player 6",
+        "Canterbury Squad Player 7",
+        "Canterbury Squad Player 8",
+        "Canterbury Squad Player 9",
+        "Canterbury Squad Player 10",
+        "Canterbury Squad Player 11"
       ]
     }
   },
