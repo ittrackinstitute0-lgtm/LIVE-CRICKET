@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "Nepal Police Club",
       "short": "NEP",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "32 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Madhesh Province v Nepal Police Club"
+        "desc": "Match update: Madhesh Province v Nepal Police Club 32 *"
       }
     ],
     "playingXI": {
@@ -219,7 +219,7 @@ const MATCHES_DATA = [
     "id": "live_3",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
-    "status": "upcoming",
+    "status": "live",
     "featured": false,
     "teamHome": {
       "name": "Melbourne Renegades",
@@ -236,7 +236,7 @@ const MATCHES_DATA = [
       "name": "Sydney Sixers",
       "short": "SYD",
       "flag": "🇦🇺",
-      "score": "In Progress",
+      "score": "16/1 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -287,7 +287,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Melbourne Renegades v Sydney Sixers"
+        "desc": "Match update: Melbourne Renegades v Sydney Sixers 16/1 *"
       }
     ],
     "playingXI": {
