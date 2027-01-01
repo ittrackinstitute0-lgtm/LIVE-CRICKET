@@ -219,110 +219,6 @@ const MATCHES_DATA = [
     "id": "live_3",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
-    "status": "live",
-    "featured": false,
-    "teamHome": {
-      "name": "Brisbane Heat",
-      "short": "BRI",
-      "flag": "🏏",
-      "score": "159/2 *",
-      "overs": "Live",
-      "runs": 150,
-      "wickets": 4,
-      "currentOver": 32,
-      "currentBall": 4
-    },
-    "teamAway": {
-      "name": "Hobart Hurricanes",
-      "short": "HOB",
-      "flag": "🏏",
-      "score": "155/7",
-      "overs": "Live",
-      "runs": 140,
-      "wickets": 3,
-      "currentOver": 28,
-      "currentBall": 2
-    },
-    "battingFirst": "Brisbane Heat",
-    "currentBatting": "Brisbane Heat",
-    "situation": "Live in progress: Brisbane Heat vs Hobart Hurricanes",
-    "crr": "4.25",
-    "rrr": "5.10",
-    "venue": "Official International Stadium",
-    "toss": "Brisbane Heat vs Hobart Hurricanes underway",
-    "pitch": "International standard pitch with competitive bounce",
-    "weather": "25°C Good conditions",
-    "batter1": {
-      "name": "Key Batter",
-      "runs": 45,
-      "balls": 38,
-      "fours": 5,
-      "sixes": 1,
-      "sr": "118.4"
-    },
-    "batter2": {
-      "name": "Support Batter",
-      "runs": 22,
-      "balls": 19,
-      "fours": 2,
-      "sixes": 0,
-      "sr": "115.7"
-    },
-    "bowler": {
-      "name": "Lead Bowler",
-      "overs": "6.4",
-      "maidens": 1,
-      "runs": 28,
-      "wickets": 2,
-      "econ": "4.20"
-    },
-    "recentBalls": [
-      "1",
-      "4",
-      "0",
-      "1",
-      "W",
-      "2"
-    ],
-    "commentary": [
-      {
-        "over": "Live",
-        "desc": "Match update: Brisbane Heat 159/2 * v Hobart Hurricanes 155/7 "
-      }
-    ],
-    "playingXI": {
-      "home": [
-        "Brisbane Heat Squad Player 1",
-        "Brisbane Heat Squad Player 2",
-        "Brisbane Heat Squad Player 3",
-        "Brisbane Heat Squad Player 4",
-        "Brisbane Heat Squad Player 5",
-        "Brisbane Heat Squad Player 6",
-        "Brisbane Heat Squad Player 7",
-        "Brisbane Heat Squad Player 8",
-        "Brisbane Heat Squad Player 9",
-        "Brisbane Heat Squad Player 10",
-        "Brisbane Heat Squad Player 11"
-      ],
-      "away": [
-        "Hobart Hurricanes Squad Player 1",
-        "Hobart Hurricanes Squad Player 2",
-        "Hobart Hurricanes Squad Player 3",
-        "Hobart Hurricanes Squad Player 4",
-        "Hobart Hurricanes Squad Player 5",
-        "Hobart Hurricanes Squad Player 6",
-        "Hobart Hurricanes Squad Player 7",
-        "Hobart Hurricanes Squad Player 8",
-        "Hobart Hurricanes Squad Player 9",
-        "Hobart Hurricanes Squad Player 10",
-        "Hobart Hurricanes Squad Player 11"
-      ]
-    }
-  },
-  {
-    "id": "live_4",
-    "tournament": "International Tour & Series 2026",
-    "format": "ODI",
     "status": "upcoming",
     "featured": false,
     "teamHome": {
@@ -420,6 +316,110 @@ const MATCHES_DATA = [
         "Canterbury Squad Player 9",
         "Canterbury Squad Player 10",
         "Canterbury Squad Player 11"
+      ]
+    }
+  },
+  {
+    "id": "live_4",
+    "tournament": "International Tour & Series 2026",
+    "format": "ODI",
+    "status": "upcoming",
+    "featured": false,
+    "teamHome": {
+      "name": "Northern Districts",
+      "short": "NOR",
+      "flag": "🏏",
+      "score": "In Progress",
+      "overs": "Live",
+      "runs": 150,
+      "wickets": 4,
+      "currentOver": 32,
+      "currentBall": 4
+    },
+    "teamAway": {
+      "name": "Auckland",
+      "short": "AUC",
+      "flag": "🏏",
+      "score": "In Progress",
+      "overs": "Live",
+      "runs": 140,
+      "wickets": 3,
+      "currentOver": 28,
+      "currentBall": 2
+    },
+    "battingFirst": "Northern Districts",
+    "currentBatting": "Auckland",
+    "situation": "Live in progress: Northern Districts vs Auckland",
+    "crr": "4.25",
+    "rrr": "5.10",
+    "venue": "Official International Stadium",
+    "toss": "Northern Districts vs Auckland underway",
+    "pitch": "International standard pitch with competitive bounce",
+    "weather": "25°C Good conditions",
+    "batter1": {
+      "name": "Key Batter",
+      "runs": 45,
+      "balls": 38,
+      "fours": 5,
+      "sixes": 1,
+      "sr": "118.4"
+    },
+    "batter2": {
+      "name": "Support Batter",
+      "runs": 22,
+      "balls": 19,
+      "fours": 2,
+      "sixes": 0,
+      "sr": "115.7"
+    },
+    "bowler": {
+      "name": "Lead Bowler",
+      "overs": "6.4",
+      "maidens": 1,
+      "runs": 28,
+      "wickets": 2,
+      "econ": "4.20"
+    },
+    "recentBalls": [
+      "1",
+      "4",
+      "0",
+      "1",
+      "W",
+      "2"
+    ],
+    "commentary": [
+      {
+        "over": "Live",
+        "desc": "Match update: Northern Districts v Auckland"
+      }
+    ],
+    "playingXI": {
+      "home": [
+        "Northern Districts Squad Player 1",
+        "Northern Districts Squad Player 2",
+        "Northern Districts Squad Player 3",
+        "Northern Districts Squad Player 4",
+        "Northern Districts Squad Player 5",
+        "Northern Districts Squad Player 6",
+        "Northern Districts Squad Player 7",
+        "Northern Districts Squad Player 8",
+        "Northern Districts Squad Player 9",
+        "Northern Districts Squad Player 10",
+        "Northern Districts Squad Player 11"
+      ],
+      "away": [
+        "Auckland Squad Player 1",
+        "Auckland Squad Player 2",
+        "Auckland Squad Player 3",
+        "Auckland Squad Player 4",
+        "Auckland Squad Player 5",
+        "Auckland Squad Player 6",
+        "Auckland Squad Player 7",
+        "Auckland Squad Player 8",
+        "Auckland Squad Player 9",
+        "Auckland Squad Player 10",
+        "Auckland Squad Player 11"
       ]
     }
   },
