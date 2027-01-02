@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "Nepal Police Club",
       "short": "NEP",
       "flag": "🏏",
-      "score": "233/3 *",
+      "score": "317/4 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Madhesh Province v Nepal Police Club 233/3 *"
+        "desc": "Match update: Madhesh Province v Nepal Police Club 317/4 *"
       }
     ],
     "playingXI": {
@@ -132,7 +132,7 @@ const MATCHES_DATA = [
       "name": "Nepal APF Club",
       "short": "NEP",
       "flag": "🏏",
-      "score": "42/1 *",
+      "score": "79/2 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Lumbini Province 83/10  v Nepal APF Club 42/1 *"
+        "desc": "Match update: Lumbini Province 83/10  v Nepal APF Club 79/2 *"
       }
     ],
     "playingXI": {
@@ -323,13 +323,13 @@ const MATCHES_DATA = [
     "id": "live_4",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
-    "status": "upcoming",
+    "status": "live",
     "featured": false,
     "teamHome": {
       "name": "Northern Districts",
       "short": "NOR",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "34/2 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -340,7 +340,7 @@ const MATCHES_DATA = [
       "name": "Auckland",
       "short": "AUC",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "224/7",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -348,7 +348,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Northern Districts",
-    "currentBatting": "Auckland",
+    "currentBatting": "Northern Districts",
     "situation": "Live in progress: Northern Districts vs Auckland",
     "crr": "4.25",
     "rrr": "5.10",
@@ -391,7 +391,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Northern Districts v Auckland"
+        "desc": "Match update: Northern Districts 34/2 * v Auckland 224/7 "
       }
     ],
     "playingXI": {
