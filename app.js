@@ -10,14 +10,14 @@ const MATCHES_DATA = [
   {
     "id": "live_1",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "Test",
     "status": "live",
     "featured": true,
     "teamHome": {
       "name": "Madhesh Province",
       "short": "MAD",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "170/10",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -28,7 +28,7 @@ const MATCHES_DATA = [
       "name": "Nepal Police Club",
       "short": "NEP",
       "flag": "🏏",
-      "score": "317/4 *",
+      "score": "75/3 &  317/8 *",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -79,7 +79,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Madhesh Province v Nepal Police Club 317/4 *"
+        "desc": "Match update: Madhesh Province 170/10  v Nepal Police Club 75/3 &  317/8 *"
       }
     ],
     "playingXI": {
@@ -114,14 +114,14 @@ const MATCHES_DATA = [
   {
     "id": "live_2",
     "tournament": "International Tour & Series 2026",
-    "format": "ODI",
+    "format": "Test",
     "status": "live",
     "featured": false,
     "teamHome": {
       "name": "Lumbini Province",
       "short": "LUM",
       "flag": "🏏",
-      "score": "83/10",
+      "score": "83/10 &  104/7 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -132,7 +132,7 @@ const MATCHES_DATA = [
       "name": "Nepal APF Club",
       "short": "NEP",
       "flag": "🏏",
-      "score": "79/2 *",
+      "score": "187/10",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
@@ -140,7 +140,7 @@ const MATCHES_DATA = [
       "currentBall": 2
     },
     "battingFirst": "Lumbini Province",
-    "currentBatting": "Nepal APF Club",
+    "currentBatting": "Lumbini Province",
     "situation": "Live in progress: Lumbini Province vs Nepal APF Club",
     "crr": "4.25",
     "rrr": "5.10",
@@ -183,7 +183,7 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Lumbini Province 83/10  v Nepal APF Club 79/2 *"
+        "desc": "Match update: Lumbini Province 83/10 &  104/7 * v Nepal APF Club 187/10 "
       }
     ],
     "playingXI": {
@@ -219,13 +219,13 @@ const MATCHES_DATA = [
     "id": "live_3",
     "tournament": "International Tour & Series 2026",
     "format": "ODI",
-    "status": "upcoming",
+    "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Central Districts",
-      "short": "CEN",
+      "name": "Vidarbha",
+      "short": "VID",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "263/4 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -233,23 +233,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Canterbury",
-      "short": "CAN",
+      "name": "Chhattisgarh",
+      "short": "CHH",
       "flag": "🏏",
-      "score": "In Progress",
+      "score": "260/9",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Central Districts",
-    "currentBatting": "Canterbury",
-    "situation": "Live in progress: Central Districts vs Canterbury",
+    "battingFirst": "Vidarbha",
+    "currentBatting": "Vidarbha",
+    "situation": "Live in progress: Vidarbha vs Chhattisgarh",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Central Districts vs Canterbury underway",
+    "toss": "Vidarbha vs Chhattisgarh underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -287,35 +287,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Central Districts v Canterbury"
+        "desc": "Match update: Vidarbha 263/4 * v Chhattisgarh 260/9 "
       }
     ],
     "playingXI": {
       "home": [
-        "Central Districts Squad Player 1",
-        "Central Districts Squad Player 2",
-        "Central Districts Squad Player 3",
-        "Central Districts Squad Player 4",
-        "Central Districts Squad Player 5",
-        "Central Districts Squad Player 6",
-        "Central Districts Squad Player 7",
-        "Central Districts Squad Player 8",
-        "Central Districts Squad Player 9",
-        "Central Districts Squad Player 10",
-        "Central Districts Squad Player 11"
+        "Vidarbha Squad Player 1",
+        "Vidarbha Squad Player 2",
+        "Vidarbha Squad Player 3",
+        "Vidarbha Squad Player 4",
+        "Vidarbha Squad Player 5",
+        "Vidarbha Squad Player 6",
+        "Vidarbha Squad Player 7",
+        "Vidarbha Squad Player 8",
+        "Vidarbha Squad Player 9",
+        "Vidarbha Squad Player 10",
+        "Vidarbha Squad Player 11"
       ],
       "away": [
-        "Canterbury Squad Player 1",
-        "Canterbury Squad Player 2",
-        "Canterbury Squad Player 3",
-        "Canterbury Squad Player 4",
-        "Canterbury Squad Player 5",
-        "Canterbury Squad Player 6",
-        "Canterbury Squad Player 7",
-        "Canterbury Squad Player 8",
-        "Canterbury Squad Player 9",
-        "Canterbury Squad Player 10",
-        "Canterbury Squad Player 11"
+        "Chhattisgarh Squad Player 1",
+        "Chhattisgarh Squad Player 2",
+        "Chhattisgarh Squad Player 3",
+        "Chhattisgarh Squad Player 4",
+        "Chhattisgarh Squad Player 5",
+        "Chhattisgarh Squad Player 6",
+        "Chhattisgarh Squad Player 7",
+        "Chhattisgarh Squad Player 8",
+        "Chhattisgarh Squad Player 9",
+        "Chhattisgarh Squad Player 10",
+        "Chhattisgarh Squad Player 11"
       ]
     }
   },
@@ -326,10 +326,10 @@ const MATCHES_DATA = [
     "status": "live",
     "featured": false,
     "teamHome": {
-      "name": "Northern Districts",
-      "short": "NOR",
+      "name": "Mumbai",
+      "short": "MUM",
       "flag": "🏏",
-      "score": "34/2 *",
+      "score": "330/4 *",
       "overs": "Live",
       "runs": 150,
       "wickets": 4,
@@ -337,23 +337,23 @@ const MATCHES_DATA = [
       "currentBall": 4
     },
     "teamAway": {
-      "name": "Auckland",
-      "short": "AUC",
+      "name": "Uttar Pradesh",
+      "short": "UTT",
       "flag": "🏏",
-      "score": "224/7",
+      "score": "327/8",
       "overs": "Live",
       "runs": 140,
       "wickets": 3,
       "currentOver": 28,
       "currentBall": 2
     },
-    "battingFirst": "Northern Districts",
-    "currentBatting": "Northern Districts",
-    "situation": "Live in progress: Northern Districts vs Auckland",
+    "battingFirst": "Mumbai",
+    "currentBatting": "Mumbai",
+    "situation": "Live in progress: Mumbai vs Uttar Pradesh",
     "crr": "4.25",
     "rrr": "5.10",
     "venue": "Official International Stadium",
-    "toss": "Northern Districts vs Auckland underway",
+    "toss": "Mumbai vs Uttar Pradesh underway",
     "pitch": "International standard pitch with competitive bounce",
     "weather": "25°C Good conditions",
     "batter1": {
@@ -391,35 +391,35 @@ const MATCHES_DATA = [
     "commentary": [
       {
         "over": "Live",
-        "desc": "Match update: Northern Districts 34/2 * v Auckland 224/7 "
+        "desc": "Match update: Mumbai 330/4 * v Uttar Pradesh 327/8 "
       }
     ],
     "playingXI": {
       "home": [
-        "Northern Districts Squad Player 1",
-        "Northern Districts Squad Player 2",
-        "Northern Districts Squad Player 3",
-        "Northern Districts Squad Player 4",
-        "Northern Districts Squad Player 5",
-        "Northern Districts Squad Player 6",
-        "Northern Districts Squad Player 7",
-        "Northern Districts Squad Player 8",
-        "Northern Districts Squad Player 9",
-        "Northern Districts Squad Player 10",
-        "Northern Districts Squad Player 11"
+        "Mumbai Squad Player 1",
+        "Mumbai Squad Player 2",
+        "Mumbai Squad Player 3",
+        "Mumbai Squad Player 4",
+        "Mumbai Squad Player 5",
+        "Mumbai Squad Player 6",
+        "Mumbai Squad Player 7",
+        "Mumbai Squad Player 8",
+        "Mumbai Squad Player 9",
+        "Mumbai Squad Player 10",
+        "Mumbai Squad Player 11"
       ],
       "away": [
-        "Auckland Squad Player 1",
-        "Auckland Squad Player 2",
-        "Auckland Squad Player 3",
-        "Auckland Squad Player 4",
-        "Auckland Squad Player 5",
-        "Auckland Squad Player 6",
-        "Auckland Squad Player 7",
-        "Auckland Squad Player 8",
-        "Auckland Squad Player 9",
-        "Auckland Squad Player 10",
-        "Auckland Squad Player 11"
+        "Uttar Pradesh Squad Player 1",
+        "Uttar Pradesh Squad Player 2",
+        "Uttar Pradesh Squad Player 3",
+        "Uttar Pradesh Squad Player 4",
+        "Uttar Pradesh Squad Player 5",
+        "Uttar Pradesh Squad Player 6",
+        "Uttar Pradesh Squad Player 7",
+        "Uttar Pradesh Squad Player 8",
+        "Uttar Pradesh Squad Player 9",
+        "Uttar Pradesh Squad Player 10",
+        "Uttar Pradesh Squad Player 11"
       ]
     }
   },
